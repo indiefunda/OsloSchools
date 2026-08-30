@@ -27,8 +27,9 @@ This is the honest, current state of what has been built in the bronze layer.
 | **Grunnskolepoeng** | **USS API** | `grunnskolepoeng/*.json` (6 years) | Average grunnskolepoeng per school |
 | **Nasjonale prøver (school level)** | **USS API** | `nasjonale_proever_skole/*.json` (6y × 3 subjects) | Regning/Lesing/Engelsk per school |
 | **Lærer kompetanse (with/without studies)** | **USS API** | `laerer_kompetanse/*.json` (6 years) | Share of teaching by competent teachers |
-| School↔county mapping | NSR + statistikkbank | `skole_fylke_mapping.json` | Handles old Viken (30) vs new Akershus (32) |
-| School org-number list | NSR | `oslo_akershus_orgs.json` | 1973 schools |
+| School↔county mapping | NSR + statistikkbank | `skole_fylke_mapping.json` | **578 real schools** (240 Oslo + 338 Akershus) |
+| USS skole_id↔org mapping | USS filterVerdier | `uss_skole_id_mapping.json` | **Join key**: maps USS `skole_id` → NSR `organisasjonsnummer` |
+| School org-number list | NSR | `oslo_akershus_orgs.json` | 578 real schools (excludes gyms/companies) |
 | Counties & municipalities | SSB Klass | `fylker.json`, `kommuner.json` | 17 counties, 361 municipalities |
 
 **❌ NOT YET IMPLEMENTED (gaps to address):**
@@ -40,6 +41,20 @@ This is the honest, current state of what has been built in the bronze layer.
 **The safety data you specifically asked about (drugs, knives, fights):**
 - **Knives/weapons & fights/violence** — ✅ available in `gs_vold_*.json` (Tema table 149, "Trygt miljø" theme, question 388 = "angrepet med våpen").
 - **Drugs** — ❌ **NOT a topic in the Elevundersøkelsen.** The student survey does not ask about drugs/narcotics. There is no drug data in any of these sources.
+
+### ⚠️ IMPORTANT: Real school counts (the NSR "ErSkole" filter includes JUNK)
+The NSR `ErSkole == true` filter returns **not just schools but also school-owner companies, gyms, padel courts, and consulting firms** that happen to be registered as school units. In Oslo this inflated the count to 1306 "units", but only **240 are real schools** (171 grunnskoler + 80 videregående).
+
+**The correct filter for REAL schools is:**
+```
+ErSkole == true AND (ErGrunnskole == true OR ErVideregaaendeSkole == true)
+```
+This keeps public + private schools but excludes the junk (gyms, companies). Real counts:
+- **Oslo**: 240 real schools (171 grunnskoler + 80 videregående; 203 public + 37 private)
+- **Akershus**: 338 real schools (293 grunnskoler + 55 videregående; 303 public + 35 private)
+
+### ⚠️ IMPORTANT: Join key between USS data and NSR data
+The **USS API** (grades, grunnskolepoeng, national tests, teacher competence) uses an **internal `skole_id`** (e.g. `6047`), NOT the NSR organisation number (e.g. `974589648`). To join USS data to the NSR school master data (locations, student counts, etc.), use the **`bronze/nsr/uss_skole_id_mapping.json`** which maps `skole_id` → `organisasjonsnummer`. All USS-derived bronze files now include the `organisasjonsnummer` field.
 
 ## Architecture
 
@@ -567,8 +582,9 @@ Reference/geography data used to build the **area dimension** (county → munici
 ```
 /bronze/
   /nsr/
-    skole_fylke_mapping.json        # school ↔ county mapping (handles Viken/Akershus)
-    oslo_akershus_orgs.json         # 1973 school org numbers
+    skole_fylke_mapping.json        # 578 real schools ↔ county (Viken/Akershus codes)
+    uss_skole_id_mapping.json       # USS skole_id → org number (join key)
+    oslo_akershus_orgs.json         # 578 real school org numbers
   /elevundersokelsen/
     gs_mobbing_*.json               # Mobbing table 150, per year (grunnskole)
     gs_vold_*.json                  # Violence table 149, per year (grunnskole)
@@ -591,19 +607,22 @@ Reference/geography data used to build the **area dimension** (county → munici
 
 ## How to run the ingestion
 ```bash
-# 1. Build the school↔county mapping (handles old Viken / new Akershus codes)
+# 1. Build the school↔county mapping (real schools only, handles Viken/Akershus codes)
 python scripts/build_skole_fylke_mapping.py
 
-# 2. Fetch Elevundersøkelsen (bullying + violence) — incremental, skips existing files
+# 2. Build the USS skole_id → org number mapping (join key for USS data)
+python scripts/build_uss_skole_id_mapping.py
+
+# 3. Fetch Elevundersøkelsen (bullying + violence) — incremental, skips existing files
 python scripts/ingest_elevundersokelsen.py
 
-# 3. Fetch Grunnskole grades (karakterer) from USS API — incremental
+# 4. Fetch Grunnskole grades (karakterer) from USS API — incremental
 python scripts/ingest_karakterer.py
 
-# 4. Fetch grunnskolepoeng + national tests + teacher competence from USS API
+# 5. Fetch grunnskolepoeng + national tests + teacher competence from USS API
 python scripts/ingest_ressurser.py
 
-# 5. Fetch geography reference
+# 6. Fetch geography reference
 python scripts/ingest_geografi.py
 ```
 

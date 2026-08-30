@@ -3,6 +3,7 @@
     "skole_navn": "Abildsø skole ",
     "kommune": "Oslo",
     "skole_id": "6047",
+    "organisasjonsnummer": "974589648",
     "verdier": [
       "52",
       "2,3",
@@ -14,6 +15,7 @@
     "skole_navn": "Akademiet realfagsskole Oslo AS ",
     "kommune": "Oslo",
     "skole_id": "20989",
+    "organisasjonsnummer": "919233532",
     "verdier": [
       "60",
       "2,5",
@@ -25,6 +27,7 @@
     "skole_navn": "Apalløkka skole ",
     "kommune": "Oslo",
     "skole_id": "6380",
+    "organisasjonsnummer": "982254701",
     "verdier": [
       "50",
       "1,6",
@@ -36,6 +39,7 @@
     "skole_navn": "Bentsebrua skole ",
     "kommune": "Oslo",
     "skole_id": "39714",
+    "organisasjonsnummer": "",
     "verdier": [
       "53",
       "1,9",
@@ -47,6 +51,7 @@
     "skole_navn": "Bjørnholt ungdomsskole ",
     "kommune": "Oslo",
     "skole_id": "7011",
+    "organisasjonsnummer": "980953602",
     "verdier": [
       "46",
       "2,0",
@@ -58,6 +63,7 @@
     "skole_navn": "Bjørnsletta skole ",
     "kommune": "Oslo",
     "skole_id": "7013",
+    "organisasjonsnummer": "974590603",
     "verdier": [
       "54",
       "1,7",
@@ -69,6 +75,7 @@
     "skole_navn": "Bjøråsen skole ",
     "kommune": "Oslo",
     "skole_id": "7017",
+    "organisasjonsnummer": "974590441",
     "verdier": [
       "46",
       "2,2",
@@ -80,6 +87,7 @@
     "skole_navn": "Brannfjell skole ",
     "kommune": "Oslo",
     "skole_id": "7134",
+    "organisasjonsnummer": "974590581",
     "verdier": [
       "55",
       "1,2",
@@ -91,6 +99,7 @@
     "skole_navn": "Bøler skole ",
     "kommune": "Oslo",
     "skole_id": "7382",
+    "organisasjonsnummer": "974589737",
     "verdier": [
       "54",
       "2,1",
@@ -102,6 +111,7 @@
     "skole_navn": "Ellingsrud skole ",
     "kommune": "Oslo",
     "skole_id": "7896",
+    "organisasjonsnummer": "974590530",
     "verdier": [
       "50",
       "2,0",
@@ -113,6 +123,7 @@
     "skole_navn": "Engebråten skole ",
     "kommune": "Oslo",
     "skole_id": "7936",
+    "organisasjonsnummer": "979127642",
     "verdier": [
       "55",
       "1,6",
@@ -124,6 +135,7 @@
     "skole_navn": "Fagerborg skole ",
     "kommune": "Oslo",
     "skole_id": "16276",
+    "organisasjonsnummer": "913511204",
     "verdier": [
       "53",
       "1,7",
@@ -135,6 +147,7 @@
     "skole_navn": "Frydenberg skole ",
     "kommune": "Oslo",
     "skole_id": "8761",
+    "organisasjonsnummer": "996377210",
     "verdier": [
       "51",
       "1,5",
@@ -146,6 +159,7 @@
     "skole_navn": "Fyrstikkalleen skole ",
     "kommune": "Oslo",
     "skole_id": "8840",
+    "organisasjonsnummer": "995821664",
     "verdier": [
       "51",
       "1,8",
@@ -157,6 +171,7 @@
     "skole_navn": "Granstangen skole ",
     "kommune": "Oslo",
     "skole_id": "16277",
+    "organisasjonsnummer": "913511085",
     "verdier": [
       "48",
       "1,7",
@@ -168,6 +183,7 @@
     "skole_navn": "Groruddalen skole ",
     "kommune": "Oslo",
     "skole_id": "9125",
+    "organisasjonsnummer": "979125917",
     "verdier": [
       "48",
       "2,0",
@@ -179,6 +195,7 @@
     "skole_navn": "Haugenstua skole ",
     "kommune": "Oslo",
     "skole_id": "9431",
+    "organisasjonsnummer": "974590549",
     "verdier": [
       "46",
       "1,4",
@@ -190,6 +207,7 @@
     "skole_navn": "Haugerud skole ",
     "kommune": "Oslo",
     "skole_id": "9433",
+    "organisasjonsnummer": "974590557",
     "verdier": [
       "48",
       "1,6",
@@ -201,6 +219,7 @@
     "skole_navn": "Hauketo skole ",
     "kommune": "Oslo",
     "skole_id": "9459",
+    "organisasjonsnummer": "974590565",
     "verdier": [
       "47",
       "2,0",
@@ -212,6 +231,7 @@
     "skole_navn": "Haukåsen skole ",
     "kommune": "Oslo",
     "skole_id": "9464",
+    "organisasjonsnummer": "974590670",
     "verdier": [
       "",
       "",
@@ -223,6 +243,7 @@
     "skole_navn": "Holmlia skole ",
     "kommune": "Oslo",
     "skole_id": "9741",
+    "organisasjonsnummer": "874589772",
     "verdier": [
       "49",
       "1,9",
@@ -234,6 +255,7 @@
     "skole_navn": "Hovseter skole ",
     "kommune": "Oslo",
     "skole_id": "9829",
+    "organisasjonsnummer": "874590592",
     "verdier": [
       "55",
       "1,4",
@@ -245,6 +267,7 @@
     "skole_navn": "Humanistskolen ",
     "kommune": "Oslo",
     "skole_id": "19488",
+    "organisasjonsnummer": "914415942",
     "verdier": [
       "",
       "",
@@ -256,6 +279,7 @@
     "skole_navn": "Høyenhall skole ",
     "kommune": "Oslo",
     "skole_id": "10123",
+    "organisasjonsnummer": "974589850",
     "verdier": [
       "53",
       "2,7",
@@ -267,6 +291,7 @@
     "skole_navn": "Jordal skole ",
     "kommune": "Oslo",
     "skole_id": "10455",
+    "organisasjonsnummer": "880954342",
     "verdier": [
       "51",
       "1,5",
@@ -278,6 +303,7 @@
     "skole_navn": "Karlsrud skole ",
     "kommune": "Oslo",
     "skole_id": "10565",
+    "organisasjonsnummer": "979126743",
     "verdier": [
       "52",
       "2,3",
@@ -289,6 +315,7 @@
     "skole_navn": "Kastellet skole ",
     "kommune": "Oslo",
     "skole_id": "10583",
+    "organisasjonsnummer": "987131780",
     "verdier": [
       "53",
       "2,6",
@@ -300,6 +327,7 @@
     "skole_navn": "Kristelig gymnasium AS grunnskole ",
     "kommune": "Oslo",
     "skole_id": "10946",
+    "organisasjonsnummer": "975013286",
     "verdier": [
       "57",
       "1,6",
@@ -311,6 +339,7 @@
     "skole_navn": "Lambertseter skole ",
     "kommune": "Oslo",
     "skole_id": "11253",
+    "organisasjonsnummer": "974589931",
     "verdier": [
       "47",
       "3,1",
@@ -322,6 +351,7 @@
     "skole_navn": "Lindeberg skole ",
     "kommune": "Oslo",
     "skole_id": "11485",
+    "organisasjonsnummer": "974590468",
     "verdier": [
       "47",
       "2,0",
@@ -333,6 +363,7 @@
     "skole_navn": "Linderud skole ",
     "kommune": "Oslo",
     "skole_id": "11487",
+    "organisasjonsnummer": "974589966",
     "verdier": [
       "43",
       "2,3",
@@ -344,6 +375,7 @@
     "skole_navn": "Ljabruskolen - steinerskole for Elever Med Spesielle Behov Sti ",
     "kommune": "Oslo",
     "skole_id": "11535",
+    "organisasjonsnummer": "",
     "verdier": [
       "",
       "",
@@ -355,6 +387,7 @@
     "skole_navn": "Lofsrud skole ",
     "kommune": "Oslo",
     "skole_id": "11549",
+    "organisasjonsnummer": "974590794",
     "verdier": [
       "48",
       "1,6",
@@ -366,6 +399,7 @@
     "skole_navn": "Lycee Francais Rene Cassin Doslo ",
     "kommune": "Oslo",
     "skole_id": "11650",
+    "organisasjonsnummer": "976939190",
     "verdier": [
       "53",
       "2,8",
@@ -377,6 +411,7 @@
     "skole_navn": "Lønnebakken skole ",
     "kommune": "Oslo",
     "skole_id": "11733",
+    "organisasjonsnummer": "974590786",
     "verdier": [
       "*",
       "*",
@@ -388,6 +423,7 @@
     "skole_navn": "Majorstuen skole ",
     "kommune": "Oslo",
     "skole_id": "11782",
+    "organisasjonsnummer": "974589990",
     "verdier": [
       "54",
       "1,9",
@@ -399,6 +435,7 @@
     "skole_navn": "Manglerud skole ",
     "kommune": "Oslo",
     "skole_id": "11810",
+    "organisasjonsnummer": "874590002",
     "verdier": [
       "53",
       "1,7",
@@ -410,6 +447,7 @@
     "skole_navn": "Marienlyst skole ",
     "kommune": "Oslo",
     "skole_id": "11830",
+    "organisasjonsnummer": "974590026",
     "verdier": [
       "56",
       "1,7",
@@ -421,6 +459,7 @@
     "skole_navn": "Midtstuen skole ",
     "kommune": "Oslo",
     "skole_id": "27",
+    "organisasjonsnummer": "974590808",
     "verdier": [
       "57",
       "1,2",
@@ -432,6 +471,7 @@
     "skole_navn": "Morellbakken skole ",
     "kommune": "Oslo",
     "skole_id": "156",
+    "organisasjonsnummer": "998469635",
     "verdier": [
       "56",
       "1,6",
@@ -443,6 +483,7 @@
     "skole_navn": "Nordberg skole ",
     "kommune": "Oslo",
     "skole_id": "538",
+    "organisasjonsnummer": "979120087",
     "verdier": [
       "56",
       "1,6",
@@ -454,6 +495,7 @@
     "skole_navn": "Nordpolen skole ",
     "kommune": "Oslo",
     "skole_id": "643",
+    "organisasjonsnummer": "997621506",
     "verdier": [
       "54",
       "3,8",
@@ -465,6 +507,7 @@
     "skole_navn": "Nordseter skole ",
     "kommune": "Oslo",
     "skole_id": "657",
+    "organisasjonsnummer": "974590611",
     "verdier": [
       "54",
       "1,4",
@@ -476,6 +519,7 @@
     "skole_navn": "Nordstrand ungdomsskole ",
     "kommune": "Oslo",
     "skole_id": "38323",
+    "organisasjonsnummer": "926000705",
     "verdier": [
       "55",
       "1,8",
@@ -487,6 +531,7 @@
     "skole_navn": "Nordvoll skole ",
     "kommune": "Oslo",
     "skole_id": "677",
+    "organisasjonsnummer": "",
     "verdier": [
       "",
       "",
@@ -498,6 +543,7 @@
     "skole_navn": "Norlights International School Oslo AS ",
     "kommune": "Oslo",
     "skole_id": "19849",
+    "organisasjonsnummer": "",
     "verdier": [
       "*",
       "*",
@@ -509,6 +555,7 @@
     "skole_navn": "Nyskolen i Oslo grunnskole ",
     "kommune": "Oslo",
     "skole_id": "3641",
+    "organisasjonsnummer": "885142362",
     "verdier": [
       "51",
       "4,9",
@@ -520,6 +567,7 @@
     "skole_navn": "Oppsal skole ",
     "kommune": "Oslo",
     "skole_id": "1202",
+    "organisasjonsnummer": "974590093",
     "verdier": [
       "55",
       "2,1",
@@ -531,6 +579,7 @@
     "skole_navn": "Oslo kommune Språksenteret ",
     "kommune": "Oslo",
     "skole_id": "17394",
+    "organisasjonsnummer": "813993422",
     "verdier": [
       "",
       "",
@@ -542,6 +591,7 @@
     "skole_navn": "Oslo montessoriskole ",
     "kommune": "Oslo",
     "skole_id": "1315",
+    "organisasjonsnummer": "973488910",
     "verdier": [
       "56",
       "3,5",
@@ -553,6 +603,7 @@
     "skole_navn": "Ris skole ",
     "kommune": "Oslo",
     "skole_id": "2120",
+    "organisasjonsnummer": "974590824",
     "verdier": [
       "56",
       "1,2",
@@ -564,6 +615,7 @@
     "skole_navn": "Rommen skole ",
     "kommune": "Oslo",
     "skole_id": "2199",
+    "organisasjonsnummer": "974590115",
     "verdier": [
       "48",
       "2,4",
@@ -575,6 +627,7 @@
     "skole_navn": "Rudolf steinerskolen i Oslo Sti ",
     "kommune": "Oslo",
     "skole_id": "2249",
+    "organisasjonsnummer": "",
     "verdier": [
       "49",
       "2,4",
@@ -586,6 +639,7 @@
     "skole_navn": "Ruseløkka skole ",
     "kommune": "Oslo",
     "skole_id": "2271",
+    "organisasjonsnummer": "974590131",
     "verdier": [
       "54",
       "2,0",
@@ -597,6 +651,7 @@
     "skole_navn": "Ryenberget skole ",
     "kommune": "Oslo",
     "skole_id": "2279",
+    "organisasjonsnummer": "975079465",
     "verdier": [
       "48",
       "3,1",
@@ -608,6 +663,7 @@
     "skole_navn": "Sagene skole ",
     "kommune": "Oslo",
     "skole_id": "2389",
+    "organisasjonsnummer": "974590166",
     "verdier": [
       "50",
       "3,1",
@@ -619,6 +675,7 @@
     "skole_navn": "Skullerud skole ",
     "kommune": "Oslo",
     "skole_id": "2970",
+    "organisasjonsnummer": "979126352",
     "verdier": [
       "51",
       "1,9",
@@ -630,6 +687,7 @@
     "skole_navn": "Skøyenåsen skole ",
     "kommune": "Oslo",
     "skole_id": "2978",
+    "organisasjonsnummer": "876805022",
     "verdier": [
       "53",
       "1,3",
@@ -641,6 +699,7 @@
     "skole_navn": "Sofienberg skole ",
     "kommune": "Oslo",
     "skole_id": "3061",
+    "organisasjonsnummer": "912187071",
     "verdier": [
       "50",
       "1,8",
@@ -652,6 +711,7 @@
     "skole_navn": "Sollerudstranda skole ",
     "kommune": "Oslo",
     "skole_id": "3125",
+    "organisasjonsnummer": "973626434",
     "verdier": [
       "",
       "",
@@ -663,6 +723,7 @@
     "skole_navn": "St Sunniva skole avd Undervisning ",
     "kommune": "Oslo",
     "skole_id": "3292",
+    "organisasjonsnummer": "974117088",
     "verdier": [
       "50",
       "2,2",
@@ -674,6 +735,7 @@
     "skole_navn": "Stasjonsfjellet skole ",
     "kommune": "Oslo",
     "skole_id": "3352",
+    "organisasjonsnummer": "974590646",
     "verdier": [
       "51",
       "1,9",
@@ -685,6 +747,7 @@
     "skole_navn": "Steinerskolen på Nordstrand ",
     "kommune": "Oslo",
     "skole_id": "3475",
+    "organisasjonsnummer": "",
     "verdier": [
       "51",
       "3,1",
@@ -696,6 +759,7 @@
     "skole_navn": "Stiftelsen Den Tysk-Norske skolen i Oslo avd grunnskole og videregående ",
     "kommune": "Oslo",
     "skole_id": "39389",
+    "organisasjonsnummer": "",
     "verdier": [
       "53",
       "3,7",
@@ -707,6 +771,7 @@
     "skole_navn": "Stiftelsen montessoriskolen Lyse ",
     "kommune": "Oslo",
     "skole_id": "3625",
+    "organisasjonsnummer": "979718403",
     "verdier": [
       "50",
       "6,4",
@@ -718,6 +783,7 @@
     "skole_navn": "Teglverket skole ",
     "kommune": "Oslo",
     "skole_id": "16348",
+    "organisasjonsnummer": "913579321",
     "verdier": [
       "54",
       "1,8",
@@ -729,6 +795,7 @@
     "skole_navn": "Tokerud skole ",
     "kommune": "Oslo",
     "skole_id": "4422",
+    "organisasjonsnummer": "874590622",
     "verdier": [
       "46",
       "1,5",
@@ -740,6 +807,7 @@
     "skole_navn": "Ullevålsveien skole ",
     "kommune": "Oslo",
     "skole_id": "4831",
+    "organisasjonsnummer": "",
     "verdier": [
       "",
       "",
@@ -751,6 +819,7 @@
     "skole_navn": "Uranienborg skole ",
     "kommune": "Oslo",
     "skole_id": "4928",
+    "organisasjonsnummer": "974590328",
     "verdier": [
       "51",
       "2,1",
@@ -762,6 +831,7 @@
     "skole_navn": "Veitvet skole ",
     "kommune": "Oslo",
     "skole_id": "5150",
+    "organisasjonsnummer": "974590336",
     "verdier": [
       "49",
       "2,4",
@@ -773,6 +843,7 @@
     "skole_navn": "Vestre Aker skole ",
     "kommune": "Oslo",
     "skole_id": "5256",
+    "organisasjonsnummer": "974590654",
     "verdier": [
       "*",
       "*",
@@ -784,6 +855,7 @@
     "skole_navn": "Vetland skole grunnskole ",
     "kommune": "Oslo",
     "skole_id": "5292",
+    "organisasjonsnummer": "973626361",
     "verdier": [
       "*",
       "*",
@@ -795,6 +867,7 @@
     "skole_navn": "Voksentoppen skole ",
     "kommune": "Oslo",
     "skole_id": "5522",
+    "organisasjonsnummer": "974590727",
     "verdier": [
       "*",
       "*",
@@ -806,6 +879,7 @@
     "skole_navn": "Voldsløkka skole ",
     "kommune": "Oslo",
     "skole_id": "39058",
+    "organisasjonsnummer": "929177525",
     "verdier": [
       "55",
       "1,6",
@@ -817,6 +891,7 @@
     "skole_navn": "Vollebekk skole ",
     "kommune": "Oslo",
     "skole_id": "20618",
+    "organisasjonsnummer": "918399267",
     "verdier": [
       "49",
       "1,7",
@@ -828,6 +903,7 @@
     "skole_navn": "Wang Ung Oslo AS ",
     "kommune": "Oslo",
     "skole_id": "17388",
+    "organisasjonsnummer": "913946065",
     "verdier": [
       "59",
       "1,4",
@@ -839,6 +915,7 @@
     "skole_navn": "Øraker skole ",
     "kommune": "Oslo",
     "skole_id": "5738",
+    "organisasjonsnummer": "974590638",
     "verdier": [
       "55",
       "1,8",
@@ -850,6 +927,7 @@
     "skole_navn": "Østmarka skole ",
     "kommune": "Oslo",
     "skole_id": "5793",
+    "organisasjonsnummer": "976207130",
     "verdier": [
       "*",
       "*",
@@ -861,6 +939,7 @@
     "skole_navn": "Årvoll skole ",
     "kommune": "Oslo",
     "skole_id": "5971",
+    "organisasjonsnummer": "974590395",
     "verdier": [
       "54",
       "1,8",

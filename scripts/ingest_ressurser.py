@@ -50,6 +50,15 @@ def fetch_url(url: str, timeout: int = 120):
         return resp.read()
 
 
+def load_skole_id_map() -> dict:
+    """Load the USS skole_id -> org number mapping (for joining to NSR)."""
+    map_file = REPO_ROOT / "bronze" / "nsr" / "uss_skole_id_mapping.json"
+    if not map_file.exists():
+        return {}
+    with open(map_file, encoding="utf-8") as f:
+        return json.load(f)
+
+
 def fetch_school_rows(enhet_id: str, rad_sti: str, table: str, report: int,
                       version: int, filtre: list, ekskluder_kommuner: set | None = None) -> list:
     """
@@ -63,6 +72,9 @@ def fetch_school_rows(enhet_id: str, rad_sti: str, table: str, report: int,
            f"?filter={filter_str}&radSti={rad_sti}")
     data = fetch_url(url)
     obj = json.loads(data.decode("utf-8"))
+
+    # Load the skole_id -> org number mapping for joining to NSR
+    skole_id_map = load_skole_id_map()
 
     # Build kommune path -> name map from 3-part rows
     kommune_navn = {}
@@ -79,10 +91,13 @@ def fetch_school_rows(enhet_id: str, rad_sti: str, table: str, report: int,
             kommune = kommune_navn.get(parts[2], "")
             if ekskluder_kommuner is not None and kommune not in ekskluder_kommuner:
                 continue
+            skole_id = parts[3]
+            skole_info = skole_id_map.get(skole_id, {})
             rows.append({
                 "skole_navn": row.get("navn"),
                 "kommune": kommune,
-                "skole_id": parts[3],
+                "skole_id": skole_id,
+                "organisasjonsnummer": skole_info.get("orgnr", ""),
                 "verdier": row.get("data", []),
             })
     return rows

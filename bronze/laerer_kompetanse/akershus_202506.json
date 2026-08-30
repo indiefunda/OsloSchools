@@ -3,6 +3,7 @@
     "skole_navn": " Asker kommune  (SENTRALT)",
     "kommune": "Asker",
     "skole_id": "1000042177",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "0,00",
@@ -25,6 +26,7 @@
     "skole_navn": "Akademiet ungdomsskole Asker AS ",
     "kommune": "Asker",
     "skole_id": "46715",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "18,25",
@@ -47,6 +49,7 @@
     "skole_navn": "Arnestad skole ",
     "kommune": "Asker",
     "skole_id": "42499",
+    "organisasjonsnummer": "",
     "verdier": [
       "99,12",
       "16,05",
@@ -69,6 +72,7 @@
     "skole_navn": "Billingstad skole ",
     "kommune": "Asker",
     "skole_id": "43103",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "16,00",
@@ -91,6 +95,7 @@
     "skole_navn": "Blakstad skole ",
     "kommune": "Asker",
     "skole_id": "42600",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "16,91",
@@ -113,6 +118,7 @@
     "skole_navn": "Bondi skole ",
     "kommune": "Asker",
     "skole_id": "43349",
+    "organisasjonsnummer": "",
     "verdier": [
       "91,89",
       "15,02",
@@ -135,6 +141,7 @@
     "skole_navn": "Borgen ungdomsskole ",
     "kommune": "Asker",
     "skole_id": "43456",
+    "organisasjonsnummer": "974578336",
     "verdier": [
       "100,00",
       "17,79",
@@ -157,6 +164,7 @@
     "skole_navn": "Brusetkollen skole og ressurssenter ",
     "kommune": "Asker",
     "skole_id": "42852",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "0,00",
@@ -179,6 +187,7 @@
     "skole_navn": "Den Alternative skolen ",
     "kommune": "Asker",
     "skole_id": "43403",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "0,00",
@@ -201,6 +210,7 @@
     "skole_navn": "Drengsrud skole ",
     "kommune": "Asker",
     "skole_id": "43545",
+    "organisasjonsnummer": "",
     "verdier": [
       "95,93",
       "15,37",
@@ -223,6 +233,7 @@
     "skole_navn": "Folkestad skole ",
     "kommune": "Asker",
     "skole_id": "42124",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "11,37",
@@ -245,6 +256,7 @@
     "skole_navn": "Frydenlund skole ",
     "kommune": "Asker",
     "skole_id": "43215",
+    "organisasjonsnummer": "",
     "verdier": [
       "78,85",
       "15,09",
@@ -267,6 +279,7 @@
     "skole_navn": "Hagaløkka skole ",
     "kommune": "Asker",
     "skole_id": "43494",
+    "organisasjonsnummer": "",
     "verdier": [
       "98,57",
       "14,85",
@@ -289,6 +302,7 @@
     "skole_navn": "Heggedal skole ",
     "kommune": "Asker",
     "skole_id": "43099",
+    "organisasjonsnummer": "",
     "verdier": [
       "94,23",
       "16,65",
@@ -311,6 +325,7 @@
     "skole_navn": "Hofstad skole ",
     "kommune": "Asker",
     "skole_id": "42900",
+    "organisasjonsnummer": "",
     "verdier": [
       "90,48",
       "16,57",
@@ -333,6 +348,7 @@
     "skole_navn": "Holmen skole Grunnskole/Videregående skole ",
     "kommune": "Asker",
     "skole_id": "43549",
+    "organisasjonsnummer": "973616870",
     "verdier": [
       "100,00",
       "0,00",
@@ -355,6 +371,7 @@
     "skole_navn": "Hovedgården ungdomsskole ",
     "kommune": "Asker",
     "skole_id": "43415",
+    "organisasjonsnummer": "974578344",
     "verdier": [
       "100,00",
       "19,04",
@@ -377,6 +394,7 @@
     "skole_navn": "Hvalstad skole ",
     "kommune": "Asker",
     "skole_id": "42660",
+    "organisasjonsnummer": "",
     "verdier": [
       "96,91",
       "16,68",
@@ -399,6 +417,7 @@
     "skole_navn": "Hyggen skole ",
     "kommune": "Asker",
     "skole_id": "42078",
+    "organisasjonsnummer": "",
     "verdier": [
       "96,35",
       "15,58",
@@ -421,6 +440,7 @@
     "skole_navn": "Jansløkka skole ",
     "kommune": "Asker",
     "skole_id": "42513",
+    "organisasjonsnummer": "",
     "verdier": [
       "91,54",
       "16,15",
@@ -443,6 +463,7 @@
     "skole_navn": "Landøya ungdomsskole ",
     "kommune": "Asker",
     "skole_id": "42382",
+    "organisasjonsnummer": "974578352",
     "verdier": [
       "88,88",
       "19,05",
@@ -465,6 +486,7 @@
     "skole_navn": "Mellom-Nes skole ",
     "kommune": "Asker",
     "skole_id": "43140",
+    "organisasjonsnummer": "",
     "verdier": [
       "96,97",
       "16,70",
@@ -487,6 +509,7 @@
     "skole_navn": "Midtbygda skole ",
     "kommune": "Asker",
     "skole_id": "42455",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "16,54",
@@ -509,6 +532,7 @@
     "skole_navn": "Nesøya skole ",
     "kommune": "Asker",
     "skole_id": "42129",
+    "organisasjonsnummer": "",
     "verdier": [
       "96,67",
       "15,21",
@@ -531,6 +555,7 @@
     "skole_navn": "Norges Toppidrettsgymnas ungdomsskole Asker AS ",
     "kommune": "Asker",
     "skole_id": "43254",
+    "organisasjonsnummer": "928563278",
     "verdier": [
       "100,00",
       "20,00",
@@ -553,6 +578,7 @@
     "skole_navn": "Nærsnes skole ",
     "kommune": "Asker",
     "skole_id": "43216",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "16,41",
@@ -575,6 +601,7 @@
     "skole_navn": "Risenga ungdomsskole ",
     "kommune": "Asker",
     "skole_id": "42407",
+    "organisasjonsnummer": "974578360",
     "verdier": [
       "97,72",
       "19,64",
@@ -597,6 +624,7 @@
     "skole_navn": "Rønningen skole ",
     "kommune": "Asker",
     "skole_id": "42016",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "16,67",
@@ -619,6 +647,7 @@
     "skole_navn": "Slemmestad barneskole ",
     "kommune": "Asker",
     "skole_id": "42172",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "13,70",
@@ -641,6 +670,7 @@
     "skole_navn": "Slemmestad ungdomsskole ",
     "kommune": "Asker",
     "skole_id": "42338",
+    "organisasjonsnummer": "973746979",
     "verdier": [
       "93,27",
       "20,00",
@@ -663,6 +693,7 @@
     "skole_navn": "Solberg skole ",
     "kommune": "Asker",
     "skole_id": "43209",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "13,84",
@@ -685,6 +716,7 @@
     "skole_navn": "Solvang ungdomsskole ",
     "kommune": "Asker",
     "skole_id": "43271",
+    "organisasjonsnummer": "974578379",
     "verdier": [
       "98,93",
       "19,80",
@@ -707,6 +739,7 @@
     "skole_navn": "Spikkestad skole ",
     "kommune": "Asker",
     "skole_id": "42334",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "14,21",
@@ -729,6 +762,7 @@
     "skole_navn": "Spikkestad ungdomsskole ",
     "kommune": "Asker",
     "skole_id": "42947",
+    "organisasjonsnummer": "973746960",
     "verdier": [
       "95,88",
       "20,00",
@@ -751,6 +785,7 @@
     "skole_navn": "Steinerskolen i Asker skole ",
     "kommune": "Asker",
     "skole_id": "42562",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "10,99",
@@ -773,6 +808,7 @@
     "skole_navn": "Steinerskolen i Hurum Sti ",
     "kommune": "Asker",
     "skole_id": "43218",
+    "organisasjonsnummer": "",
     "verdier": [
       "95,88",
       "9,21",
@@ -795,6 +831,7 @@
     "skole_navn": "Stiftelsen Asker International School ",
     "kommune": "Asker",
     "skole_id": "42084",
+    "organisasjonsnummer": "",
     "verdier": [
       "96,07",
       "19,47",
@@ -817,6 +854,7 @@
     "skole_navn": "Stiftelsen Vollen montessoriskole ",
     "kommune": "Asker",
     "skole_id": "42150",
+    "organisasjonsnummer": "",
     "verdier": [
       "75,04",
       "11,98",
@@ -839,6 +877,7 @@
     "skole_navn": "Sydskogen skole ",
     "kommune": "Asker",
     "skole_id": "42512",
+    "organisasjonsnummer": "",
     "verdier": [
       "86,22",
       "11,85",
@@ -861,6 +900,7 @@
     "skole_navn": "Sætre skole ",
     "kommune": "Asker",
     "skole_id": "42924",
+    "organisasjonsnummer": "",
     "verdier": [
       "92,65",
       "16,62",
@@ -883,6 +923,7 @@
     "skole_navn": "Sætre ungdomsskole ",
     "kommune": "Asker",
     "skole_id": "42167",
+    "organisasjonsnummer": "975299732",
     "verdier": [
       "94,84",
       "20,00",
@@ -905,6 +946,7 @@
     "skole_navn": "Tofte skole ",
     "kommune": "Asker",
     "skole_id": "42373",
+    "organisasjonsnummer": "",
     "verdier": [
       "90,37",
       "11,98",
@@ -927,6 +969,7 @@
     "skole_navn": "Tofte ungdomsskole ",
     "kommune": "Asker",
     "skole_id": "42510",
+    "organisasjonsnummer": "975285138",
     "verdier": [
       "100,00",
       "19,45",
@@ -949,6 +992,7 @@
     "skole_navn": "Torstad ungdomsskole ",
     "kommune": "Asker",
     "skole_id": "42010",
+    "organisasjonsnummer": "974578387",
     "verdier": [
       "100,00",
       "19,95",
@@ -971,6 +1015,7 @@
     "skole_navn": "Torvbråten skole ",
     "kommune": "Asker",
     "skole_id": "42021",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "16,01",
@@ -993,6 +1038,7 @@
     "skole_navn": "Vardåsen skole ",
     "kommune": "Asker",
     "skole_id": "42677",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "16,67",
@@ -1015,6 +1061,7 @@
     "skole_navn": "Vettre skole ",
     "kommune": "Asker",
     "skole_id": "42697",
+    "organisasjonsnummer": "",
     "verdier": [
       "90,41",
       "16,84",
@@ -1037,6 +1084,7 @@
     "skole_navn": "Vollen ungdomsskole ",
     "kommune": "Asker",
     "skole_id": "42913",
+    "organisasjonsnummer": "984577311",
     "verdier": [
       "97,18",
       "19,30",
@@ -1059,6 +1107,7 @@
     "skole_navn": "Aurskog-Høland kommune - Aursmoen skole ",
     "kommune": "Aurskog-Høland",
     "skole_id": "42729",
+    "organisasjonsnummer": "974583712",
     "verdier": [
       "100,00",
       "16,67",
@@ -1081,6 +1130,7 @@
     "skole_navn": "Aurskog-Høland kommune - Bjørkelangen skole ",
     "kommune": "Aurskog-Høland",
     "skole_id": "42006",
+    "organisasjonsnummer": "974583674",
     "verdier": [
       "98,69",
       "16,83",
@@ -1103,6 +1153,7 @@
     "skole_navn": "Aurskog-Høland kommune - Bråte skole ",
     "kommune": "Aurskog-Høland",
     "skole_id": "42882",
+    "organisasjonsnummer": "974583704",
     "verdier": [
       "94,72",
       "15,20",
@@ -1125,6 +1176,7 @@
     "skole_navn": "Aurskog-Høland kommune - Haneborg skole ",
     "kommune": "Aurskog-Høland",
     "skole_id": "43556",
+    "organisasjonsnummer": "",
     "verdier": [
       "96,92",
       "12,48",
@@ -1147,6 +1199,7 @@
     "skole_navn": "Aurskog-Høland kommune - Løken skole ",
     "kommune": "Aurskog-Høland",
     "skole_id": "42645",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "14,65",
@@ -1169,6 +1222,7 @@
     "skole_navn": "Aurskog-Høland kommune - Rømskog skole ",
     "kommune": "Aurskog-Høland",
     "skole_id": "42040",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "10,88",
@@ -1191,6 +1245,7 @@
     "skole_navn": "Aurskog-Høland kommune - Setskog oppvekstsenter - skole ",
     "kommune": "Aurskog-Høland",
     "skole_id": "43330",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "9,82",
@@ -1213,6 +1268,7 @@
     "skole_navn": "Anna Krefting skole ",
     "kommune": "Bærum",
     "skole_id": "42779",
+    "organisasjonsnummer": "",
     "verdier": [
       "88,04",
       "16,59",
@@ -1235,6 +1291,7 @@
     "skole_navn": "Bekkestua barneskole ",
     "kommune": "Bærum",
     "skole_id": "43317",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "16,24",
@@ -1257,6 +1314,7 @@
     "skole_navn": "Bekkestua skole ",
     "kommune": "Bærum",
     "skole_id": "42700",
+    "organisasjonsnummer": "974552302",
     "verdier": [
       "100,00",
       "19,52",
@@ -1279,6 +1337,7 @@
     "skole_navn": "Bjørnegård skole ",
     "kommune": "Bærum",
     "skole_id": "42833",
+    "organisasjonsnummer": "974552310",
     "verdier": [
       "94,15",
       "19,71",
@@ -1301,6 +1360,7 @@
     "skole_navn": "Blommenholm skole ",
     "kommune": "Bærum",
     "skole_id": "42897",
+    "organisasjonsnummer": "",
     "verdier": [
       "97,64",
       "15,89",
@@ -1323,6 +1383,7 @@
     "skole_navn": "Bryn og Hammerbakken skole Bryn skole ",
     "kommune": "Bærum",
     "skole_id": "42606",
+    "organisasjonsnummer": "",
     "verdier": [
       "80,08",
       "15,72",
@@ -1345,6 +1406,7 @@
     "skole_navn": "Bryn og Hammerbakken skole Hammerbakken skole ",
     "kommune": "Bærum",
     "skole_id": "43451",
+    "organisasjonsnummer": "",
     "verdier": [
       "88,80",
       "12,70",
@@ -1367,6 +1429,7 @@
     "skole_navn": "Bærum Alternative skole ",
     "kommune": "Bærum",
     "skole_id": "42956",
+    "organisasjonsnummer": "981908902",
     "verdier": [
       "85,71",
       "8,15",
@@ -1389,6 +1452,7 @@
     "skole_navn": "Eikeli skole ",
     "kommune": "Bærum",
     "skole_id": "43017",
+    "organisasjonsnummer": "",
     "verdier": [
       "93,60",
       "16,97",
@@ -1411,6 +1475,7 @@
     "skole_navn": "Eiksmarka skole ",
     "kommune": "Bærum",
     "skole_id": "43525",
+    "organisasjonsnummer": "",
     "verdier": [
       "96,91",
       "16,26",
@@ -1433,6 +1498,7 @@
     "skole_navn": "Eineåsen skole ",
     "kommune": "Bærum",
     "skole_id": "42473",
+    "organisasjonsnummer": "974552388",
     "verdier": [
       "94,90",
       "19,35",
@@ -1455,6 +1521,7 @@
     "skole_navn": "Emma Hjorth skole ",
     "kommune": "Bærum",
     "skole_id": "42847",
+    "organisasjonsnummer": "",
     "verdier": [
       "96,65",
       "14,41",
@@ -1477,6 +1544,7 @@
     "skole_navn": "Evje skole ",
     "kommune": "Bærum",
     "skole_id": "42287",
+    "organisasjonsnummer": "",
     "verdier": [
       "94,06",
       "6,85",
@@ -1499,6 +1567,7 @@
     "skole_navn": "Gjettum skole ",
     "kommune": "Bærum",
     "skole_id": "42981",
+    "organisasjonsnummer": "974552337",
     "verdier": [
       "99,25",
       "19,33",
@@ -1521,6 +1590,7 @@
     "skole_navn": "Grav skole ",
     "kommune": "Bærum",
     "skole_id": "42042",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "16,52",
@@ -1543,6 +1613,7 @@
     "skole_navn": "Gullhaug skole ",
     "kommune": "Bærum",
     "skole_id": "42399",
+    "organisasjonsnummer": "",
     "verdier": [
       "89,77",
       "16,77",
@@ -1565,6 +1636,7 @@
     "skole_navn": "Haslum skole ",
     "kommune": "Bærum",
     "skole_id": "43045",
+    "organisasjonsnummer": "",
     "verdier": [
       "95,75",
       "15,83",
@@ -1587,6 +1659,7 @@
     "skole_navn": "Haug skole og ressurssenter ",
     "kommune": "Bærum",
     "skole_id": "42075",
+    "organisasjonsnummer": "974552280",
     "verdier": [
       "87,28",
       "0,00",
@@ -1609,6 +1682,7 @@
     "skole_navn": "Hauger skole ",
     "kommune": "Bærum",
     "skole_id": "42453",
+    "organisasjonsnummer": "974552345",
     "verdier": [
       "94,26",
       "17,98",
@@ -1631,6 +1705,7 @@
     "skole_navn": "Hosle skole ",
     "kommune": "Bærum",
     "skole_id": "42103",
+    "organisasjonsnummer": "",
     "verdier": [
       "97,28",
       "16,82",
@@ -1653,6 +1728,7 @@
     "skole_navn": "Hosletoppen skole ",
     "kommune": "Bærum",
     "skole_id": "42809",
+    "organisasjonsnummer": "974552329",
     "verdier": [
       "100,00",
       "18,01",
@@ -1675,6 +1751,7 @@
     "skole_navn": "Hundsund ungdomsskole ",
     "kommune": "Bærum",
     "skole_id": "42047",
+    "organisasjonsnummer": "992382597",
     "verdier": [
       "98,32",
       "19,70",
@@ -1697,6 +1774,7 @@
     "skole_navn": "Høvik skole ",
     "kommune": "Bærum",
     "skole_id": "43513",
+    "organisasjonsnummer": "",
     "verdier": [
       "97,05",
       "16,55",
@@ -1719,6 +1797,7 @@
     "skole_navn": "Høvik Verk skole ",
     "kommune": "Bærum",
     "skole_id": "43595",
+    "organisasjonsnummer": "",
     "verdier": [
       "93,96",
       "16,17",
@@ -1741,6 +1820,7 @@
     "skole_navn": "Jar skole ",
     "kommune": "Bærum",
     "skole_id": "42798",
+    "organisasjonsnummer": "",
     "verdier": [
       "97,12",
       "16,29",
@@ -1763,6 +1843,7 @@
     "skole_navn": "Jong skole ",
     "kommune": "Bærum",
     "skole_id": "42602",
+    "organisasjonsnummer": "",
     "verdier": [
       "86,00",
       "16,68",
@@ -1785,6 +1866,7 @@
     "skole_navn": "Levre skole ",
     "kommune": "Bærum",
     "skole_id": "43369",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "16,23",
@@ -1807,6 +1889,7 @@
     "skole_navn": "Lommedalen skole ",
     "kommune": "Bærum",
     "skole_id": "43131",
+    "organisasjonsnummer": "",
     "verdier": [
       "84,31",
       "16,87",
@@ -1829,6 +1912,7 @@
     "skole_navn": "Lysaker skole ",
     "kommune": "Bærum",
     "skole_id": "42971",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "14,62",
@@ -1851,6 +1935,7 @@
     "skole_navn": "Løkeberg skole ",
     "kommune": "Bærum",
     "skole_id": "42236",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "15,87",
@@ -1873,6 +1958,7 @@
     "skole_navn": "Mølladammen ungdomsskole ",
     "kommune": "Bærum",
     "skole_id": "42821",
+    "organisasjonsnummer": "975906892",
     "verdier": [
       "96,90",
       "20,00",
@@ -1895,6 +1981,7 @@
     "skole_navn": "Norges Realfagsungdomsskole Sandvika AS ",
     "kommune": "Bærum",
     "skole_id": "42757",
+    "organisasjonsnummer": "816691842",
     "verdier": [
       "100,00",
       "24,31",
@@ -1917,6 +2004,7 @@
     "skole_navn": "Norges Toppidrettsgymnas ungdomsskole Bærum AS ",
     "kommune": "Bærum",
     "skole_id": "42208",
+    "organisasjonsnummer": "990672938",
     "verdier": [
       "100,00",
       "24,28",
@@ -1939,6 +2027,7 @@
     "skole_navn": "Oksenøya skole ",
     "kommune": "Bærum",
     "skole_id": "42920",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "15,99",
@@ -1961,6 +2050,7 @@
     "skole_navn": "Oslo International School ",
     "kommune": "Bærum",
     "skole_id": "42806",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "11,16",
@@ -1983,6 +2073,7 @@
     "skole_navn": "Ramstad skole ",
     "kommune": "Bærum",
     "skole_id": "42331",
+    "organisasjonsnummer": "974552361",
     "verdier": [
       "97,54",
       "19,98",
@@ -2005,6 +2096,7 @@
     "skole_navn": "Ringstabekk skole ",
     "kommune": "Bærum",
     "skole_id": "42782",
+    "organisasjonsnummer": "874552372",
     "verdier": [
       "96,64",
       "19,65",
@@ -2027,6 +2119,7 @@
     "skole_navn": "Rykkinn skole ",
     "kommune": "Bærum",
     "skole_id": "42982",
+    "organisasjonsnummer": "",
     "verdier": [
       "83,99",
       "14,76",
@@ -2049,6 +2142,7 @@
     "skole_navn": "Skui skole ",
     "kommune": "Bærum",
     "skole_id": "42280",
+    "organisasjonsnummer": "",
     "verdier": [
       "96,88",
       "15,39",
@@ -2071,6 +2165,7 @@
     "skole_navn": "Snarøya skole ",
     "kommune": "Bærum",
     "skole_id": "42332",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "17,04",
@@ -2093,6 +2188,7 @@
     "skole_navn": "Solberg skole ",
     "kommune": "Bærum",
     "skole_id": "42915",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "0,00",
@@ -2115,6 +2211,7 @@
     "skole_navn": "Stabekk skole ",
     "kommune": "Bærum",
     "skole_id": "42376",
+    "organisasjonsnummer": "",
     "verdier": [
       "97,61",
       "16,29",
@@ -2137,6 +2234,7 @@
     "skole_navn": "Steinerskolen i Bærum Grunnskoleundervisning ",
     "kommune": "Bærum",
     "skole_id": "42168",
+    "organisasjonsnummer": "",
     "verdier": [
       "95,86",
       "14,48",
@@ -2159,6 +2257,7 @@
     "skole_navn": "Stiftelsen Bærum montessoriskole ",
     "kommune": "Bærum",
     "skole_id": "42243",
+    "organisasjonsnummer": "",
     "verdier": [
       "91,45",
       "13,07",
@@ -2181,6 +2280,7 @@
     "skole_navn": "Storøya skole ",
     "kommune": "Bærum",
     "skole_id": "42271",
+    "organisasjonsnummer": "",
     "verdier": [
       "95,65",
       "15,78",
@@ -2203,6 +2303,7 @@
     "skole_navn": "Tanum skole ",
     "kommune": "Bærum",
     "skole_id": "42339",
+    "organisasjonsnummer": "",
     "verdier": [
       "86,73",
       "16,57",
@@ -2225,6 +2326,7 @@
     "skole_navn": "Vøyenenga skole ",
     "kommune": "Bærum",
     "skole_id": "42079",
+    "organisasjonsnummer": "989280902",
     "verdier": [
       "92,26",
       "18,94",
@@ -2247,6 +2349,7 @@
     "skole_navn": "Østerås skole ",
     "kommune": "Bærum",
     "skole_id": "42160",
+    "organisasjonsnummer": "974552353",
     "verdier": [
       "97,06",
       "19,83",
@@ -2269,6 +2372,7 @@
     "skole_navn": "Bønsmoen skole ",
     "kommune": "Eidsvoll",
     "skole_id": "43394",
+    "organisasjonsnummer": "",
     "verdier": [
       "87,72",
       "13,98",
@@ -2291,6 +2395,7 @@
     "skole_navn": "Dal skole ",
     "kommune": "Eidsvoll",
     "skole_id": "43223",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "15,95",
@@ -2313,6 +2418,7 @@
     "skole_navn": "Eidsvoll Verk skole ",
     "kommune": "Eidsvoll",
     "skole_id": "42954",
+    "organisasjonsnummer": "",
     "verdier": [
       "99,37",
       "12,89",
@@ -2335,6 +2441,7 @@
     "skole_navn": "Feiring skole ",
     "kommune": "Eidsvoll",
     "skole_id": "42572",
+    "organisasjonsnummer": "975272273",
     "verdier": [
       "90,91",
       "16,83",
@@ -2357,6 +2464,7 @@
     "skole_navn": "Langset skole ",
     "kommune": "Eidsvoll",
     "skole_id": "43275",
+    "organisasjonsnummer": "",
     "verdier": [
       "93,98",
       "11,21",
@@ -2379,6 +2487,7 @@
     "skole_navn": "Råholt skole ",
     "kommune": "Eidsvoll",
     "skole_id": "42865",
+    "organisasjonsnummer": "",
     "verdier": [
       "95,83",
       "16,45",
@@ -2401,6 +2510,7 @@
     "skole_navn": "Råholt ungdomsskole ",
     "kommune": "Eidsvoll",
     "skole_id": "43470",
+    "organisasjonsnummer": "975272346",
     "verdier": [
       "96,60",
       "20,92",
@@ -2423,6 +2533,7 @@
     "skole_navn": "Steinerskolen på Eidsvoll ",
     "kommune": "Eidsvoll",
     "skole_id": "42230",
+    "organisasjonsnummer": "",
     "verdier": [
       "89,30",
       "13,07",
@@ -2445,6 +2556,7 @@
     "skole_navn": "Vilberg skole ",
     "kommune": "Eidsvoll",
     "skole_id": "42903",
+    "organisasjonsnummer": "",
     "verdier": [
       "94,56",
       "15,47",
@@ -2467,6 +2579,7 @@
     "skole_navn": "Vilberg ungdomsskole ",
     "kommune": "Eidsvoll",
     "skole_id": "42266",
+    "organisasjonsnummer": "975272257",
     "verdier": [
       "100,00",
       "16,12",
@@ -2489,6 +2602,7 @@
     "skole_navn": "Ås skole ",
     "kommune": "Eidsvoll",
     "skole_id": "42495",
+    "organisasjonsnummer": "",
     "verdier": [
       "87,06",
       "13,25",
@@ -2511,6 +2625,7 @@
     "skole_navn": "Hauglia skole ",
     "kommune": "Enebakk",
     "skole_id": "42899",
+    "organisasjonsnummer": "",
     "verdier": [
       "59,39",
       "12,61",
@@ -2533,6 +2648,7 @@
     "skole_navn": "Kirkebygden barne- og ungdomsskole ",
     "kommune": "Enebakk",
     "skole_id": "42185",
+    "organisasjonsnummer": "975272664",
     "verdier": [
       "91,66",
       "15,37",
@@ -2555,6 +2671,7 @@
     "skole_navn": "Mjær ungdomsskole ",
     "kommune": "Enebakk",
     "skole_id": "42296",
+    "organisasjonsnummer": "975297500",
     "verdier": [
       "99,19",
       "12,92",
@@ -2577,6 +2694,7 @@
     "skole_navn": "Stranden skole ",
     "kommune": "Enebakk",
     "skole_id": "42198",
+    "organisasjonsnummer": "",
     "verdier": [
       "92,71",
       "17,74",
@@ -2599,6 +2717,7 @@
     "skole_navn": "Ytre Enebakk skole ",
     "kommune": "Enebakk",
     "skole_id": "42672",
+    "organisasjonsnummer": "",
     "verdier": [
       "95,60",
       "17,11",
@@ -2621,6 +2740,7 @@
     "skole_navn": "Dal skole ",
     "kommune": "Frogn",
     "skole_id": "43530",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "11,40",
@@ -2643,6 +2763,7 @@
     "skole_navn": "Drøbak Montessori barneskole AS ",
     "kommune": "Frogn",
     "skole_id": "44400",
+    "organisasjonsnummer": "",
     "verdier": [
       "86,11",
       "13,60",
@@ -2665,6 +2786,7 @@
     "skole_navn": "Drøbak Montessori ungdomsskole AS ",
     "kommune": "Frogn",
     "skole_id": "43352",
+    "organisasjonsnummer": "",
     "verdier": [
       "97,70",
       "13,08",
@@ -2687,6 +2809,7 @@
     "skole_navn": "Drøbak skole ",
     "kommune": "Frogn",
     "skole_id": "42529",
+    "organisasjonsnummer": "",
     "verdier": [
       "96,47",
       "12,44",
@@ -2709,6 +2832,7 @@
     "skole_navn": "Dyrløkkeåsen skole ",
     "kommune": "Frogn",
     "skole_id": "42859",
+    "organisasjonsnummer": "980074919",
     "verdier": [
       "100,00",
       "14,24",
@@ -2731,6 +2855,7 @@
     "skole_navn": "Heer skole ",
     "kommune": "Frogn",
     "skole_id": "43335",
+    "organisasjonsnummer": "",
     "verdier": [
       "98,94",
       "14,23",
@@ -2753,6 +2878,7 @@
     "skole_navn": "Seiersten ungdomsskole ",
     "kommune": "Frogn",
     "skole_id": "43004",
+    "organisasjonsnummer": "975272915",
     "verdier": [
       "100,00",
       "18,37",
@@ -2775,6 +2901,7 @@
     "skole_navn": "Sogsti skole ",
     "kommune": "Frogn",
     "skole_id": "42472",
+    "organisasjonsnummer": "",
     "verdier": [
       "98,72",
       "16,18",
@@ -2797,6 +2924,7 @@
     "skole_navn": "Stiftelsen Soon sjøskole ",
     "kommune": "Frogn",
     "skole_id": "42727",
+    "organisasjonsnummer": "973482130",
     "verdier": [
       "63,94",
       "3,61",
@@ -2819,6 +2947,7 @@
     "skole_navn": "Gjerdrum barneskole ",
     "kommune": "Gjerdrum",
     "skole_id": "42955",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "17,17",
@@ -2841,6 +2970,7 @@
     "skole_navn": "Gjerdrum ungdomsskole ",
     "kommune": "Gjerdrum",
     "skole_id": "43281",
+    "organisasjonsnummer": "974547651",
     "verdier": [
       "98,91",
       "18,53",
@@ -2863,6 +2993,7 @@
     "skole_navn": "Veståsen skole ",
     "kommune": "Gjerdrum",
     "skole_id": "43280",
+    "organisasjonsnummer": "",
     "verdier": [
       "91,21",
       "17,28",
@@ -2885,6 +3016,7 @@
     "skole_navn": "Hurdal skole og kultursenter avd skole ",
     "kommune": "Hurdal",
     "skole_id": "42650",
+    "organisasjonsnummer": "913180208",
     "verdier": [
       "90,22",
       "13,80",
@@ -2907,6 +3039,7 @@
     "skole_navn": "Hurdal steinerskole ",
     "kommune": "Hurdal",
     "skole_id": "43450",
+    "organisasjonsnummer": "",
     "verdier": [
       "77,66",
       "8,81",
@@ -2929,6 +3062,7 @@
     "skole_navn": "Bergerbakken skole ",
     "kommune": "Jevnaker",
     "skole_id": "43010",
+    "organisasjonsnummer": "",
     "verdier": [
       "88,94",
       "13,30",
@@ -2951,6 +3085,7 @@
     "skole_navn": "Jevnaker ungdomsskole ",
     "kommune": "Jevnaker",
     "skole_id": "42351",
+    "organisasjonsnummer": "975274004",
     "verdier": [
       "95,05",
       "18,92",
@@ -2973,6 +3108,7 @@
     "skole_navn": "Toso skole ",
     "kommune": "Jevnaker",
     "skole_id": "42180",
+    "organisasjonsnummer": "",
     "verdier": [
       "97,24",
       "15,64",
@@ -2995,6 +3131,7 @@
     "skole_navn": "Asak skole ",
     "kommune": "Lillestrøm",
     "skole_id": "42489",
+    "organisasjonsnummer": "973608894",
     "verdier": [
       "95,11",
       "16,29",
@@ -3017,6 +3154,7 @@
     "skole_navn": "Bingsfoss ungdomsskole ",
     "kommune": "Lillestrøm",
     "skole_id": "42053",
+    "organisasjonsnummer": "975272729",
     "verdier": [
       "88,41",
       "19,99",
@@ -3039,6 +3177,7 @@
     "skole_navn": "Blaker skole ",
     "kommune": "Lillestrøm",
     "skole_id": "42424",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "14,29",
@@ -3061,6 +3200,7 @@
     "skole_navn": "Brånås skole ",
     "kommune": "Lillestrøm",
     "skole_id": "42912",
+    "organisasjonsnummer": "",
     "verdier": [
       "88,90",
       "16,33",
@@ -3083,6 +3223,7 @@
     "skole_navn": "Bråtejordet skole ",
     "kommune": "Lillestrøm",
     "skole_id": "41989",
+    "organisasjonsnummer": "913964241",
     "verdier": [
       "100,00",
       "18,80",
@@ -3105,6 +3246,7 @@
     "skole_navn": "Dalen skole ",
     "kommune": "Lillestrøm",
     "skole_id": "43333",
+    "organisasjonsnummer": "",
     "verdier": [
       "89,21",
       "11,42",
@@ -3127,6 +3269,7 @@
     "skole_navn": "Frogner skole ",
     "kommune": "Lillestrøm",
     "skole_id": "42746",
+    "organisasjonsnummer": "916871422",
     "verdier": [
       "95,05",
       "14,62",
@@ -3149,6 +3292,7 @@
     "skole_navn": "Frydenlund skole og ressurssenter ",
     "kommune": "Lillestrøm",
     "skole_id": "42036",
+    "organisasjonsnummer": "",
     "verdier": [
       "94,64",
       "0,00",
@@ -3171,6 +3315,7 @@
     "skole_navn": "Garderåsen skole ",
     "kommune": "Lillestrøm",
     "skole_id": "42580",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "15,71",
@@ -3193,6 +3338,7 @@
     "skole_navn": "Gjellerås skole ",
     "kommune": "Lillestrøm",
     "skole_id": "43040",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "17,07",
@@ -3215,6 +3361,7 @@
     "skole_navn": "Hovinhøgda skole ",
     "kommune": "Lillestrøm",
     "skole_id": "42532",
+    "organisasjonsnummer": "",
     "verdier": [
       "94,72",
       "16,85",
@@ -3237,6 +3384,7 @@
     "skole_navn": "Kjeller skole ",
     "kommune": "Lillestrøm",
     "skole_id": "43094",
+    "organisasjonsnummer": "994736000",
     "verdier": [
       "100,00",
       "13,88",
@@ -3259,6 +3407,7 @@
     "skole_navn": "Kjellervolla skole ",
     "kommune": "Lillestrøm",
     "skole_id": "44528",
+    "organisasjonsnummer": "",
     "verdier": [
       "96,18",
       "13,95",
@@ -3281,6 +3430,7 @@
     "skole_navn": "Oks friskole Sti ",
     "kommune": "Lillestrøm",
     "skole_id": "42960",
+    "organisasjonsnummer": "973556932",
     "verdier": [
       "80,52",
       "17,04",
@@ -3303,6 +3453,7 @@
     "skole_navn": "Riddersand skole ",
     "kommune": "Lillestrøm",
     "skole_id": "43252",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "14,93",
@@ -3325,6 +3476,7 @@
     "skole_navn": "Sagdalen skole ",
     "kommune": "Lillestrøm",
     "skole_id": "42566",
+    "organisasjonsnummer": "",
     "verdier": [
       "95,39",
       "16,31",
@@ -3347,6 +3499,7 @@
     "skole_navn": "Skedsmo videregående skole ",
     "kommune": "Lillestrøm",
     "skole_id": "43109",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "0,00",
@@ -3369,6 +3522,7 @@
     "skole_navn": "Skjetten skole ",
     "kommune": "Lillestrøm",
     "skole_id": "43517",
+    "organisasjonsnummer": "",
     "verdier": [
       "89,54",
       "16,65",
@@ -3391,6 +3545,7 @@
     "skole_navn": "Skåningsrud skole og ressurssenter ",
     "kommune": "Lillestrøm",
     "skole_id": "43475",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "0,00",
@@ -3413,6 +3568,7 @@
     "skole_navn": "Sophie Radich skole ",
     "kommune": "Lillestrøm",
     "skole_id": "42265",
+    "organisasjonsnummer": "974555794",
     "verdier": [
       "100,00",
       "19,05",
@@ -3435,6 +3591,7 @@
     "skole_navn": "Stav skole ",
     "kommune": "Lillestrøm",
     "skole_id": "43487",
+    "organisasjonsnummer": "974555778",
     "verdier": [
       "94,85",
       "19,32",
@@ -3457,6 +3614,7 @@
     "skole_navn": "Sten-Tærud skole ",
     "kommune": "Lillestrøm",
     "skole_id": "43117",
+    "organisasjonsnummer": "973608886",
     "verdier": [
       "91,17",
       "13,22",
@@ -3479,6 +3637,7 @@
     "skole_navn": "Sørum skole ",
     "kommune": "Lillestrøm",
     "skole_id": "43613",
+    "organisasjonsnummer": "",
     "verdier": [
       "84,15",
       "15,73",
@@ -3501,6 +3660,7 @@
     "skole_navn": "Sørumsand skole ",
     "kommune": "Lillestrøm",
     "skole_id": "42535",
+    "organisasjonsnummer": "",
     "verdier": [
       "92,19",
       "16,92",
@@ -3523,6 +3683,7 @@
     "skole_navn": "Tæruddalen skole ",
     "kommune": "Lillestrøm",
     "skole_id": "43080",
+    "organisasjonsnummer": "979797699",
     "verdier": [
       "99,29",
       "17,66",
@@ -3545,6 +3706,7 @@
     "skole_navn": "Vardeåsen skole ",
     "kommune": "Lillestrøm",
     "skole_id": "43148",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "10,61",
@@ -3567,6 +3729,7 @@
     "skole_navn": "Vesterskaun skole ",
     "kommune": "Lillestrøm",
     "skole_id": "43269",
+    "organisasjonsnummer": "",
     "verdier": [
       "96,36",
       "14,52",
@@ -3589,6 +3752,7 @@
     "skole_navn": "Vigernes skole ",
     "kommune": "Lillestrøm",
     "skole_id": "43206",
+    "organisasjonsnummer": "",
     "verdier": [
       "97,89",
       "16,02",
@@ -3611,6 +3775,7 @@
     "skole_navn": "Volla skole ",
     "kommune": "Lillestrøm",
     "skole_id": "42024",
+    "organisasjonsnummer": "",
     "verdier": [
       "95,34",
       "13,02",
@@ -3633,6 +3798,7 @@
     "skole_navn": "Østersund ungdomsskole ",
     "kommune": "Lillestrøm",
     "skole_id": "42792",
+    "organisasjonsnummer": "975289133",
     "verdier": [
       "93,70",
       "19,99",
@@ -3655,6 +3821,7 @@
     "skole_navn": "Åsenhagen skole ",
     "kommune": "Lillestrøm",
     "skole_id": "43248",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "15,23",
@@ -3677,6 +3844,7 @@
     "skole_navn": "Grua skole ",
     "kommune": "Lunner",
     "skole_id": "42449",
+    "organisasjonsnummer": "",
     "verdier": [
       "89,60",
       "14,35",
@@ -3699,6 +3867,7 @@
     "skole_navn": "Harestua skole ",
     "kommune": "Lunner",
     "skole_id": "43172",
+    "organisasjonsnummer": "975273954",
     "verdier": [
       "96,23",
       "18,93",
@@ -3721,6 +3890,7 @@
     "skole_navn": "Lunner barneskole ",
     "kommune": "Lunner",
     "skole_id": "42212",
+    "organisasjonsnummer": "",
     "verdier": [
       "94,25",
       "15,24",
@@ -3743,6 +3913,7 @@
     "skole_navn": "Lunner ungdomsskole ",
     "kommune": "Lunner",
     "skole_id": "43362",
+    "organisasjonsnummer": "875273922",
     "verdier": [
       "96,39",
       "16,71",
@@ -3765,6 +3936,7 @@
     "skole_navn": "Benterud skole ",
     "kommune": "Lørenskog",
     "skole_id": "43381",
+    "organisasjonsnummer": "",
     "verdier": [
       "97,65",
       "16,27",
@@ -3787,6 +3959,7 @@
     "skole_navn": "Finstad skole ",
     "kommune": "Lørenskog",
     "skole_id": "42288",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "16,27",
@@ -3809,6 +3982,7 @@
     "skole_navn": "Fjellhamar skole ",
     "kommune": "Lørenskog",
     "skole_id": "41995",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "16,64",
@@ -3831,6 +4005,7 @@
     "skole_navn": "Fjellsrud skole ",
     "kommune": "Lørenskog",
     "skole_id": "42797",
+    "organisasjonsnummer": "975272648",
     "verdier": [
       "88,76",
       "19,88",
@@ -3853,6 +4028,7 @@
     "skole_navn": "Hammer skole ",
     "kommune": "Lørenskog",
     "skole_id": "42126",
+    "organisasjonsnummer": "975272621",
     "verdier": [
       "100,00",
       "20,00",
@@ -3875,6 +4051,7 @@
     "skole_navn": "Kjenn skole ",
     "kommune": "Lørenskog",
     "skole_id": "42715",
+    "organisasjonsnummer": "875272632",
     "verdier": [
       "96,23",
       "19,91",
@@ -3897,6 +4074,7 @@
     "skole_navn": "Kurland skole ",
     "kommune": "Lørenskog",
     "skole_id": "42071",
+    "organisasjonsnummer": "",
     "verdier": [
       "91,99",
       "17,09",
@@ -3919,6 +4097,7 @@
     "skole_navn": "Luhr skole ",
     "kommune": "Lørenskog",
     "skole_id": "43591",
+    "organisasjonsnummer": "",
     "verdier": [
       "92,78",
       "16,74",
@@ -3941,6 +4120,7 @@
     "skole_navn": "Løkenåsen skole ",
     "kommune": "Lørenskog",
     "skole_id": "43522",
+    "organisasjonsnummer": "975290557",
     "verdier": [
       "98,39",
       "20,00",
@@ -3963,6 +4143,7 @@
     "skole_navn": "Lørenskog friskole ",
     "kommune": "Lørenskog",
     "skole_id": "43153",
+    "organisasjonsnummer": "981668383",
     "verdier": [
       "87,21",
       "14,07",
@@ -3985,6 +4166,7 @@
     "skole_navn": "Lørenskog videregående skole ",
     "kommune": "Lørenskog",
     "skole_id": "42480",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "0,00",
@@ -4007,6 +4189,7 @@
     "skole_navn": "Rasta skole ",
     "kommune": "Lørenskog",
     "skole_id": "43255",
+    "organisasjonsnummer": "",
     "verdier": [
       "91,55",
       "16,91",
@@ -4029,6 +4212,7 @@
     "skole_navn": "Rudolf steinerskolen Lørenskog Sti ",
     "kommune": "Lørenskog",
     "skole_id": "42638",
+    "organisasjonsnummer": "",
     "verdier": [
       "91,26",
       "15,22",
@@ -4051,6 +4235,7 @@
     "skole_navn": "Solheim skole ",
     "kommune": "Lørenskog",
     "skole_id": "42718",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "16,49",
@@ -4073,6 +4258,7 @@
     "skole_navn": "Wang Romerike AS ",
     "kommune": "Lørenskog",
     "skole_id": "43138",
+    "organisasjonsnummer": "825308512",
     "verdier": [
       "74,86",
       "23,79",
@@ -4095,6 +4281,7 @@
     "skole_navn": "Åsen skole ",
     "kommune": "Lørenskog",
     "skole_id": "43593",
+    "organisasjonsnummer": "",
     "verdier": [
       "97,80",
       "16,19",
@@ -4117,6 +4304,7 @@
     "skole_navn": "Eltonåsen skole ",
     "kommune": "Nannestad",
     "skole_id": "42097",
+    "organisasjonsnummer": "",
     "verdier": [
       "92,48",
       "15,84",
@@ -4139,6 +4327,7 @@
     "skole_navn": "Kringler-Slattum skole ",
     "kommune": "Nannestad",
     "skole_id": "43253",
+    "organisasjonsnummer": "",
     "verdier": [
       "71,79",
       "16,75",
@@ -4161,6 +4350,7 @@
     "skole_navn": "Maura skole ",
     "kommune": "Nannestad",
     "skole_id": "42846",
+    "organisasjonsnummer": "",
     "verdier": [
       "94,37",
       "16,36",
@@ -4183,6 +4373,7 @@
     "skole_navn": "Nannestad ungdomsskole ",
     "kommune": "Nannestad",
     "skole_id": "43164",
+    "organisasjonsnummer": "975272206",
     "verdier": [
       "96,61",
       "18,78",
@@ -4205,6 +4396,7 @@
     "skole_navn": "Preståsen skole ",
     "kommune": "Nannestad",
     "skole_id": "43538",
+    "organisasjonsnummer": "",
     "verdier": [
       "91,26",
       "15,90",
@@ -4227,6 +4419,7 @@
     "skole_navn": "Auli skole ",
     "kommune": "Nes",
     "skole_id": "43688",
+    "organisasjonsnummer": "",
     "verdier": [
       "79,07",
       "16,57",
@@ -4249,6 +4442,7 @@
     "skole_navn": "Fenstad skole ",
     "kommune": "Nes",
     "skole_id": "43949",
+    "organisasjonsnummer": "",
     "verdier": [
       "92,60",
       "15,77",
@@ -4271,6 +4465,7 @@
     "skole_navn": "Fjellfoten skole ",
     "kommune": "Nes",
     "skole_id": "43781",
+    "organisasjonsnummer": "",
     "verdier": [
       "91,27",
       "13,79",
@@ -4293,6 +4488,7 @@
     "skole_navn": "Framtun skole ",
     "kommune": "Nes",
     "skole_id": "43629",
+    "organisasjonsnummer": "",
     "verdier": [
       "86,33",
       "16,68",
@@ -4315,6 +4511,7 @@
     "skole_navn": "Hoppensprett Akademiet Brårud AS ",
     "kommune": "Nes",
     "skole_id": "43983",
+    "organisasjonsnummer": "912374076",
     "verdier": [
       "69,20",
       "11,90",
@@ -4337,6 +4534,7 @@
     "skole_navn": "Neskollen skole ",
     "kommune": "Nes",
     "skole_id": "43906",
+    "organisasjonsnummer": "",
     "verdier": [
       "94,14",
       "16,66",
@@ -4359,6 +4557,7 @@
     "skole_navn": "Romerike International School Sti ",
     "kommune": "Nes",
     "skole_id": "43749",
+    "organisasjonsnummer": "",
     "verdier": [
       "94,72",
       "24,93",
@@ -4381,6 +4580,7 @@
     "skole_navn": "Runni ungdomsskole ",
     "kommune": "Nes",
     "skole_id": "43939",
+    "organisasjonsnummer": "975272354",
     "verdier": [
       "90,56",
       "20,47",
@@ -4403,6 +4603,7 @@
     "skole_navn": "Skogbygda skole ",
     "kommune": "Nes",
     "skole_id": "44021",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "13,29",
@@ -4425,6 +4626,7 @@
     "skole_navn": "Vormsund ungdomsskole ",
     "kommune": "Nes",
     "skole_id": "43639",
+    "organisasjonsnummer": "975272435",
     "verdier": [
       "93,28",
       "17,56",
@@ -4447,6 +4649,7 @@
     "skole_navn": "Østgård skole ",
     "kommune": "Nes",
     "skole_id": "43816",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "15,54",
@@ -4469,6 +4672,7 @@
     "skole_navn": "Årnes skole ",
     "kommune": "Nes",
     "skole_id": "43780",
+    "organisasjonsnummer": "",
     "verdier": [
       "89,90",
       "14,77",
@@ -4491,6 +4695,7 @@
     "skole_navn": "Alværn ungdomsskole ",
     "kommune": "Nesodden",
     "skole_id": "43598",
+    "organisasjonsnummer": "975289605",
     "verdier": [
       "100,00",
       "19,99",
@@ -4513,6 +4718,7 @@
     "skole_navn": "Bakkeløkka ungdomsskole ",
     "kommune": "Nesodden",
     "skole_id": "42618",
+    "organisasjonsnummer": "983170943",
     "verdier": [
       "91,46",
       "19,72",
@@ -4535,6 +4741,7 @@
     "skole_navn": "Berger skole ",
     "kommune": "Nesodden",
     "skole_id": "43088",
+    "organisasjonsnummer": "",
     "verdier": [
       "94,33",
       "15,73",
@@ -4557,6 +4764,7 @@
     "skole_navn": "Bjørnemyr skole ",
     "kommune": "Nesodden",
     "skole_id": "42015",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "12,89",
@@ -4579,6 +4787,7 @@
     "skole_navn": "Fjellstrand skole ",
     "kommune": "Nesodden",
     "skole_id": "43278",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "13,27",
@@ -4601,6 +4810,7 @@
     "skole_navn": "Jaer skole ",
     "kommune": "Nesodden",
     "skole_id": "43162",
+    "organisasjonsnummer": "",
     "verdier": [
       "98,65",
       "12,69",
@@ -4623,6 +4833,7 @@
     "skole_navn": "Myklerud skole ",
     "kommune": "Nesodden",
     "skole_id": "42509",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "15,60",
@@ -4645,6 +4856,7 @@
     "skole_navn": "Nesodden videregående skole ",
     "kommune": "Nesodden",
     "skole_id": "43286",
+    "organisasjonsnummer": "",
     "verdier": [
       "28,29",
       "0,00",
@@ -4667,6 +4879,7 @@
     "skole_navn": "Nesoddtangen skole ",
     "kommune": "Nesodden",
     "skole_id": "42166",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "16,74",
@@ -4689,6 +4902,7 @@
     "skole_navn": "Rudolf steinerskolen stiftelsen avd Undervisning ",
     "kommune": "Nesodden",
     "skole_id": "42605",
+    "organisasjonsnummer": "",
     "verdier": [
       "83,10",
       "13,57",
@@ -4711,6 +4925,7 @@
     "skole_navn": "Tangenåsen ungdomsskole ",
     "kommune": "Nesodden",
     "skole_id": "42885",
+    "organisasjonsnummer": "975272907",
     "verdier": [
       "99,55",
       "19,15",
@@ -4733,6 +4948,7 @@
     "skole_navn": "Elvetangen skole ",
     "kommune": "Nittedal",
     "skole_id": "42491",
+    "organisasjonsnummer": "",
     "verdier": [
       "94,23",
       "17,17",
@@ -4755,6 +4971,7 @@
     "skole_navn": "Hakadal ungdomsskole ",
     "kommune": "Nittedal",
     "skole_id": "42775",
+    "organisasjonsnummer": "975299406",
     "verdier": [
       "100,00",
       "19,62",
@@ -4777,6 +4994,7 @@
     "skole_navn": "Holumskogen skole ",
     "kommune": "Nittedal",
     "skole_id": "42141",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "15,00",
@@ -4799,6 +5017,7 @@
     "skole_navn": "Li skole ",
     "kommune": "Nittedal",
     "skole_id": "42502",
+    "organisasjonsnummer": "975290816",
     "verdier": [
       "100,00",
       "19,99",
@@ -4821,6 +5040,7 @@
     "skole_navn": "Nittedal kommune Hus Arena ",
     "kommune": "Nittedal",
     "skole_id": "46621",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "0,00",
@@ -4843,6 +5063,7 @@
     "skole_navn": "Nittedal ungdomsskole ",
     "kommune": "Nittedal",
     "skole_id": "42623",
+    "organisasjonsnummer": "975272540",
     "verdier": [
       "95,11",
       "19,46",
@@ -4865,6 +5086,7 @@
     "skole_navn": "Rotnes skole ",
     "kommune": "Nittedal",
     "skole_id": "42310",
+    "organisasjonsnummer": "",
     "verdier": [
       "92,37",
       "14,41",
@@ -4887,6 +5109,7 @@
     "skole_navn": "Slattum skole ",
     "kommune": "Nittedal",
     "skole_id": "42801",
+    "organisasjonsnummer": "",
     "verdier": [
       "95,77",
       "17,27",
@@ -4909,6 +5132,7 @@
     "skole_navn": "Sørli skole ",
     "kommune": "Nittedal",
     "skole_id": "42224",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "14,72",
@@ -4931,6 +5155,7 @@
     "skole_navn": "Ulverud skole ",
     "kommune": "Nittedal",
     "skole_id": "42591",
+    "organisasjonsnummer": "",
     "verdier": [
       "88,68",
       "16,67",
@@ -4953,6 +5178,7 @@
     "skole_navn": "Bøleråsen skole ",
     "kommune": "Nordre Follo",
     "skole_id": "43084",
+    "organisasjonsnummer": "",
     "verdier": [
       "97,11",
       "16,94",
@@ -4975,6 +5201,7 @@
     "skole_navn": "Finstad skole ",
     "kommune": "Nordre Follo",
     "skole_id": "43146",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "16,39",
@@ -4997,6 +5224,7 @@
     "skole_navn": "Fløysbonn ungdomsskole ",
     "kommune": "Nordre Follo",
     "skole_id": "42005",
+    "organisasjonsnummer": "975289591",
     "verdier": [
       "98,68",
       "19,39",
@@ -5019,6 +5247,7 @@
     "skole_navn": "Flåtestad ungdomsskole ",
     "kommune": "Nordre Follo",
     "skole_id": "42256",
+    "organisasjonsnummer": "985548277",
     "verdier": [
       "99,41",
       "18,84",
@@ -5041,6 +5270,7 @@
     "skole_navn": "Follo barne- og ungdomsskole ",
     "kommune": "Nordre Follo",
     "skole_id": "43446",
+    "organisasjonsnummer": "974593599",
     "verdier": [
       "94,65",
       "0,00",
@@ -5063,6 +5293,7 @@
     "skole_navn": "Forsterket Skoletilbud avd Gjedsjø ",
     "kommune": "Nordre Follo",
     "skole_id": "43365",
+    "organisasjonsnummer": "931584367",
     "verdier": [
       "100,00",
       "0,00",
@@ -5085,6 +5316,7 @@
     "skole_navn": "Forsterket Skoletilbud avd Hebekk ",
     "kommune": "Nordre Follo",
     "skole_id": "42170",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "0,00",
@@ -5107,6 +5339,7 @@
     "skole_navn": "Forsterket Skoletilbud avd Sofiemyråsen ",
     "kommune": "Nordre Follo",
     "skole_id": "42183",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "0,00",
@@ -5129,6 +5362,7 @@
     "skole_navn": "Forsterket Skoletilbud avd Toppen ",
     "kommune": "Nordre Follo",
     "skole_id": "43508",
+    "organisasjonsnummer": "",
     "verdier": [
       "88,92",
       "4,39",
@@ -5151,6 +5385,7 @@
     "skole_navn": "Greverud skole ",
     "kommune": "Nordre Follo",
     "skole_id": "43566",
+    "organisasjonsnummer": "",
     "verdier": [
       "96,00",
       "16,83",
@@ -5173,6 +5408,7 @@
     "skole_navn": "Hans Nielsen Hauges grunnskole Follo AS ",
     "kommune": "Nordre Follo",
     "skole_id": "42831",
+    "organisasjonsnummer": "",
     "verdier": [
       "96,58",
       "10,48",
@@ -5195,6 +5431,7 @@
     "skole_navn": "Haugjordet ungdomsskole ",
     "kommune": "Nordre Follo",
     "skole_id": "42941",
+    "organisasjonsnummer": "974593572",
     "verdier": [
       "100,00",
       "19,67",
@@ -5217,6 +5454,7 @@
     "skole_navn": "Hebekk skole ",
     "kommune": "Nordre Follo",
     "skole_id": "42816",
+    "organisasjonsnummer": "",
     "verdier": [
       "98,59",
       "16,84",
@@ -5239,6 +5477,7 @@
     "skole_navn": "Hellerasten ungdomsskole ",
     "kommune": "Nordre Follo",
     "skole_id": "43368",
+    "organisasjonsnummer": "975272842",
     "verdier": [
       "100,00",
       "19,53",
@@ -5261,6 +5500,7 @@
     "skole_navn": "Ingieråsen ungdomsskole ",
     "kommune": "Nordre Follo",
     "skole_id": "43417",
+    "organisasjonsnummer": "875272802",
     "verdier": [
       "98,93",
       "19,98",
@@ -5283,6 +5523,7 @@
     "skole_navn": "Kolbotn skole ",
     "kommune": "Nordre Follo",
     "skole_id": "42844",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "17,66",
@@ -5305,6 +5546,7 @@
     "skole_navn": "Kråkstad skole ",
     "kommune": "Nordre Follo",
     "skole_id": "42928",
+    "organisasjonsnummer": "974593580",
     "verdier": [
       "99,69",
       "16,88",
@@ -5327,6 +5569,7 @@
     "skole_navn": "Langhus skole ",
     "kommune": "Nordre Follo",
     "skole_id": "43338",
+    "organisasjonsnummer": "",
     "verdier": [
       "93,17",
       "16,68",
@@ -5349,6 +5592,7 @@
     "skole_navn": "Magasinparken ungdomsskole ",
     "kommune": "Nordre Follo",
     "skole_id": "43396",
+    "organisasjonsnummer": "974593564",
     "verdier": [
       "97,32",
       "19,10",
@@ -5371,6 +5615,7 @@
     "skole_navn": "Siggerud skole ",
     "kommune": "Nordre Follo",
     "skole_id": "42850",
+    "organisasjonsnummer": "974593548",
     "verdier": [
       "91,51",
       "17,47",
@@ -5393,6 +5638,7 @@
     "skole_navn": "Ski skole ",
     "kommune": "Nordre Follo",
     "skole_id": "43070",
+    "organisasjonsnummer": "",
     "verdier": [
       "98,40",
       "15,96",
@@ -5415,6 +5661,7 @@
     "skole_navn": "Skotbu skole ",
     "kommune": "Nordre Follo",
     "skole_id": "42780",
+    "organisasjonsnummer": "",
     "verdier": [
       "59,71",
       "14,54",
@@ -5437,6 +5684,7 @@
     "skole_navn": "Sofiemyr skole Holbergsvei ",
     "kommune": "Nordre Follo",
     "skole_id": "43331",
+    "organisasjonsnummer": "",
     "verdier": [
       "94,53",
       "15,17",
@@ -5459,6 +5707,7 @@
     "skole_navn": "Tårnåsen skole ",
     "kommune": "Nordre Follo",
     "skole_id": "41990",
+    "organisasjonsnummer": "",
     "verdier": [
       "88,81",
       "17,06",
@@ -5481,6 +5730,7 @@
     "skole_navn": "Vassbonn skole ",
     "kommune": "Nordre Follo",
     "skole_id": "43136",
+    "organisasjonsnummer": "",
     "verdier": [
       "96,37",
       "16,23",
@@ -5503,6 +5753,7 @@
     "skole_navn": "Vevelstadåsen skole ",
     "kommune": "Nordre Follo",
     "skole_id": "42721",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "17,04",
@@ -5525,6 +5776,7 @@
     "skole_navn": "Wang Ung Follo AS ",
     "kommune": "Nordre Follo",
     "skole_id": "43133",
+    "organisasjonsnummer": "918530428",
     "verdier": [
       "84,77",
       "25,89",
@@ -5547,6 +5799,7 @@
     "skole_navn": "Østli skole ",
     "kommune": "Nordre Follo",
     "skole_id": "42910",
+    "organisasjonsnummer": "",
     "verdier": [
       "87,83",
       "16,40",
@@ -5569,6 +5822,7 @@
     "skole_navn": "Blystadlia skole ",
     "kommune": "Rælingen",
     "skole_id": "43062",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "15,80",
@@ -5591,6 +5845,7 @@
     "skole_navn": "Fjerdingby skole og Ressursavdeling ",
     "kommune": "Rælingen",
     "skole_id": "43344",
+    "organisasjonsnummer": "",
     "verdier": [
       "92,25",
       "17,28",
@@ -5613,6 +5868,7 @@
     "skole_navn": "Løvenstad skole ",
     "kommune": "Rælingen",
     "skole_id": "42791",
+    "organisasjonsnummer": "",
     "verdier": [
       "90,16",
       "16,07",
@@ -5635,6 +5891,7 @@
     "skole_navn": "Marikollen ungdomsskole ",
     "kommune": "Rælingen",
     "skole_id": "42789",
+    "organisasjonsnummer": "974586517",
     "verdier": [
       "88,73",
       "19,98",
@@ -5657,6 +5914,7 @@
     "skole_navn": "Nordby skole ",
     "kommune": "Rælingen",
     "skole_id": "43375",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "16,43",
@@ -5679,6 +5937,7 @@
     "skole_navn": "Rud skole ",
     "kommune": "Rælingen",
     "skole_id": "42030",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "16,66",
@@ -5701,6 +5960,7 @@
     "skole_navn": "Sandbekken ungdomsskole og oppvekstsenter ",
     "kommune": "Rælingen",
     "skole_id": "42291",
+    "organisasjonsnummer": "974586525",
     "verdier": [
       "99,21",
       "20,23",
@@ -5723,6 +5983,7 @@
     "skole_navn": "Smestad skole ",
     "kommune": "Rælingen",
     "skole_id": "42422",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "16,71",
@@ -5745,6 +6006,7 @@
     "skole_navn": "Algarheim skole ",
     "kommune": "Ullensaker",
     "skole_id": "43444",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "15,76",
@@ -5767,6 +6029,7 @@
     "skole_navn": "Allergot ungdomsskole ",
     "kommune": "Ullensaker",
     "skole_id": "42282",
+    "organisasjonsnummer": "975272524",
     "verdier": [
       "96,62",
       "19,90",
@@ -5789,6 +6052,7 @@
     "skole_navn": "Bakke skole ",
     "kommune": "Ullensaker",
     "skole_id": "42793",
+    "organisasjonsnummer": "",
     "verdier": [
       "89,08",
       "17,08",
@@ -5811,6 +6075,7 @@
     "skole_navn": "Borgen skole ",
     "kommune": "Ullensaker",
     "skole_id": "43161",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "14,88",
@@ -5833,6 +6098,7 @@
     "skole_navn": "Døli skole ",
     "kommune": "Ullensaker",
     "skole_id": "42758",
+    "organisasjonsnummer": "",
     "verdier": [
       "90,79",
       "13,00",
@@ -5855,6 +6121,7 @@
     "skole_navn": "Gystadmarka skole ",
     "kommune": "Ullensaker",
     "skole_id": "42386",
+    "organisasjonsnummer": "",
     "verdier": [
       "98,70",
       "15,00",
@@ -5877,6 +6144,7 @@
     "skole_navn": "Gystadmarka ungdomsskole ",
     "kommune": "Ullensaker",
     "skole_id": "42842",
+    "organisasjonsnummer": "913394844",
     "verdier": [
       "100,00",
       "20,00",
@@ -5899,6 +6167,7 @@
     "skole_navn": "Hoppensprett Akademiet AS avd ungdomsskole ",
     "kommune": "Ullensaker",
     "skole_id": "42359",
+    "organisasjonsnummer": "912493881",
     "verdier": [
       "87,92",
       "17,45",
@@ -5921,6 +6190,7 @@
     "skole_navn": "Hovin skole ",
     "kommune": "Ullensaker",
     "skole_id": "42968",
+    "organisasjonsnummer": "",
     "verdier": [
       "90,94",
       "16,31",
@@ -5943,6 +6213,7 @@
     "skole_navn": "Jessheim skole og ressurssenter ",
     "kommune": "Ullensaker",
     "skole_id": "42046",
+    "organisasjonsnummer": "",
     "verdier": [
       "83,07",
       "16,48",
@@ -5965,6 +6236,7 @@
     "skole_navn": "Jessheim videregående skole ",
     "kommune": "Ullensaker",
     "skole_id": "43250",
+    "organisasjonsnummer": "974587645",
     "verdier": [
       "100,00",
       "0,00",
@@ -5987,6 +6259,7 @@
     "skole_navn": "Mogreina skole ",
     "kommune": "Ullensaker",
     "skole_id": "42481",
+    "organisasjonsnummer": "",
     "verdier": [
       "95,30",
       "15,71",
@@ -6009,6 +6282,7 @@
     "skole_navn": "Nordby ungdomsskole ",
     "kommune": "Ullensaker",
     "skole_id": "42857",
+    "organisasjonsnummer": "975272516",
     "verdier": [
       "98,54",
       "19,90",
@@ -6031,6 +6305,7 @@
     "skole_navn": "Nordkisa skole ",
     "kommune": "Ullensaker",
     "skole_id": "42616",
+    "organisasjonsnummer": "",
     "verdier": [
       "93,10",
       "13,71",
@@ -6053,6 +6328,7 @@
     "skole_navn": "Sedsvoll skole ",
     "kommune": "Ullensaker",
     "skole_id": "43244",
+    "organisasjonsnummer": "",
     "verdier": [
       "80,00",
       "0,00",
@@ -6075,6 +6351,7 @@
     "skole_navn": "Skogmo skole ",
     "kommune": "Ullensaker",
     "skole_id": "42593",
+    "organisasjonsnummer": "",
     "verdier": [
       "98,39",
       "15,36",
@@ -6097,6 +6374,7 @@
     "skole_navn": "Vesong ungdomsskole ",
     "kommune": "Ullensaker",
     "skole_id": "43246",
+    "organisasjonsnummer": "975289613",
     "verdier": [
       "97,02",
       "19,36",
@@ -6119,6 +6397,7 @@
     "skole_navn": "Åreppen skole ",
     "kommune": "Ullensaker",
     "skole_id": "42293",
+    "organisasjonsnummer": "",
     "verdier": [
       "88,25",
       "16,79",
@@ -6141,6 +6420,7 @@
     "skole_navn": "Bjørlien skole ",
     "kommune": "Vestby",
     "skole_id": "42401",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "16,92",
@@ -6163,6 +6443,7 @@
     "skole_navn": "Brevik skole ",
     "kommune": "Vestby",
     "skole_id": "42712",
+    "organisasjonsnummer": "",
     "verdier": [
       "93,41",
       "13,57",
@@ -6185,6 +6466,7 @@
     "skole_navn": "Grevlingen skole ",
     "kommune": "Vestby",
     "skole_id": "42666",
+    "organisasjonsnummer": "986236856",
     "verdier": [
       "98,53",
       "19,97",
@@ -6207,6 +6489,7 @@
     "skole_navn": "Hølen skole ",
     "kommune": "Vestby",
     "skole_id": "43327",
+    "organisasjonsnummer": "",
     "verdier": [
       "82,82",
       "15,18",
@@ -6229,6 +6512,7 @@
     "skole_navn": "Son skole ",
     "kommune": "Vestby",
     "skole_id": "42596",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "14,53",
@@ -6251,6 +6535,7 @@
     "skole_navn": "Vestby skole ",
     "kommune": "Vestby",
     "skole_id": "42995",
+    "organisasjonsnummer": "",
     "verdier": [
       "93,89",
       "14,38",
@@ -6273,6 +6558,7 @@
     "skole_navn": "Vestby ungdomsskole ",
     "kommune": "Vestby",
     "skole_id": "42628",
+    "organisasjonsnummer": "975297462",
     "verdier": [
       "97,21",
       "19,62",
@@ -6295,6 +6581,7 @@
     "skole_navn": "Vestby videregående skole avd grunnskole ",
     "kommune": "Vestby",
     "skole_id": "43261",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "0,00",
@@ -6317,6 +6604,7 @@
     "skole_navn": "Brønnerud skole ",
     "kommune": "Ås",
     "skole_id": "43604",
+    "organisasjonsnummer": "",
     "verdier": [
       "89,25",
       "13,71",
@@ -6339,6 +6627,7 @@
     "skole_navn": "Nordby skole ",
     "kommune": "Ås",
     "skole_id": "42307",
+    "organisasjonsnummer": "",
     "verdier": [
       "85,23",
       "15,56",
@@ -6361,6 +6650,7 @@
     "skole_navn": "Nordbytun ungdomsskole ",
     "kommune": "Ås",
     "skole_id": "42685",
+    "organisasjonsnummer": "974603276",
     "verdier": [
       "97,94",
       "20,13",
@@ -6383,6 +6673,7 @@
     "skole_navn": "Rustad skole ",
     "kommune": "Ås",
     "skole_id": "43144",
+    "organisasjonsnummer": "",
     "verdier": [
       "85,83",
       "15,62",
@@ -6405,6 +6696,7 @@
     "skole_navn": "Rustadtunet skole ",
     "kommune": "Ås",
     "skole_id": "42621",
+    "organisasjonsnummer": "",
     "verdier": [
       "81,91",
       "9,51",
@@ -6427,6 +6719,7 @@
     "skole_navn": "Sjøskogen skole ",
     "kommune": "Ås",
     "skole_id": "42765",
+    "organisasjonsnummer": "",
     "verdier": [
       "88,89",
       "13,52",
@@ -6449,6 +6742,7 @@
     "skole_navn": "Solberg skole ",
     "kommune": "Ås",
     "skole_id": "42977",
+    "organisasjonsnummer": "",
     "verdier": [
       "100,00",
       "14,89",
@@ -6471,6 +6765,7 @@
     "skole_navn": "Steinerskolen i Ås ",
     "kommune": "Ås",
     "skole_id": "43114",
+    "organisasjonsnummer": "",
     "verdier": [
       "64,24",
       "9,02",
@@ -6493,6 +6788,7 @@
     "skole_navn": "Ås ungdomsskole ",
     "kommune": "Ås",
     "skole_id": "43448",
+    "organisasjonsnummer": "974603268",
     "verdier": [
       "97,04",
       "19,95",
@@ -6515,6 +6811,7 @@
     "skole_navn": "Åsgård skole ",
     "kommune": "Ås",
     "skole_id": "42626",
+    "organisasjonsnummer": "",
     "verdier": [
       "95,79",
       "15,82",

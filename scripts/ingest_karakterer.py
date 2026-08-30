@@ -106,6 +106,18 @@ def fetch_fag_mapping() -> dict:
     return {str(v["id"]): v["navn"] for v in obj.get("FagID", [])}
 
 
+def load_skole_id_map() -> dict:
+    """Load the USS skole_id -> org number mapping (for joining to NSR)."""
+    map_file = REPO_ROOT / "bronze" / "nsr" / "uss_skole_id_mapping.json"
+    if not map_file.exists():
+        raise FileNotFoundError(
+            f"USS skole_id mapping not found: {map_file}. "
+            "Run build_uss_skole_id_mapping.py first."
+        )
+    with open(map_file, encoding="utf-8") as f:
+        return json.load(f)
+
+
 def fetch_grades(enhet_id: str, rad_sti: str, grade_type: int, year_id: str,
                  fag_map: dict, akershus_kommunenavn: set | None = None) -> list:
     """
@@ -132,6 +144,12 @@ def fetch_grades(enhet_id: str, rad_sti: str, grade_type: int, year_id: str,
         if len(parts) == 4:
             kommune_navn[parts[3]] = row.get("navn", "")
 
+    # Load the skole_id -> org number mapping for joining to NSR
+    try:
+        skole_id_map = load_skole_id_map()
+    except FileNotFoundError:
+        skole_id_map = {}
+
     # Second pass: collect school-level rows (5-part paths).
     rows = []
     for row in obj.get("rows", []):
@@ -140,17 +158,21 @@ def fetch_grades(enhet_id: str, rad_sti: str, grade_type: int, year_id: str,
         if len(parts) == 5:
             fag_id = parts[0]
             kommune_path = parts[3]
+            skole_id = parts[4]
             kommune = kommune_navn.get(kommune_path, "")
             # Skip non-Akershus municipalities in Viken era
             if akershus_kommunenavn is not None and kommune not in akershus_kommunenavn:
                 continue
+            # Resolve org number from skole_id mapping
+            skole_info = skole_id_map.get(skole_id, {})
             rows.append({
                 "fag_id": fag_id,
                 "fag_navn": fag_map.get(fag_id, ""),
                 "skole_navn": row.get("navn"),
                 "kommune": kommune,
                 "kommunepath": kommune_path,
-                "skole_id": parts[4],
+                "skole_id": skole_id,
+                "organisasjonsnummer": skole_info.get("orgnr", ""),
                 "snittkarakter": row.get("data", [None])[0] if row.get("data") else None,
             })
 

@@ -80,16 +80,29 @@ def fetch_json(url: str, timeout: int = 120):
 
 
 def get_nsr_schools(fylker: list[str]) -> dict:
-    """Get current NSR school county/municipality info."""
+    """Get current NSR school county/municipality info.
+
+    Only REAL schools are kept: ErSkole AND (ErGrunnskole OR ErVideregaaendeSkole).
+    This excludes junk units (gyms, padel courts, consulting firms) that have
+    ErSkole=true but are not actual schools.
+    """
     result = {}
     for fk in fylker:
         data = fetch_json(f"{NSR_BASE}/v4/enheter/fylke/{fk}")
         for e in data.get("EnhetListe", []):
-            if e.get("ErSkole"):
+            is_real_school = (
+                e.get("ErSkole")
+                and (e.get("ErGrunnskole") or e.get("ErVideregaaendeSkole"))
+            )
+            if is_real_school:
                 result[e["Organisasjonsnummer"]] = {
                     "navn": e.get("Navn", ""),
                     "fylkekode_nsr": e.get("Fylkesnummer", ""),
                     "kommunekode_nsr": e.get("Kommunenummer", ""),
+                    "er_grunnskole": e.get("ErGrunnskole", False),
+                    "er_videregaaende": e.get("ErVideregaaendeSkole", False),
+                    "er_offentlig": e.get("ErOffentligSkole", False),
+                    "er_privat": e.get("ErPrivatskole", False),
                 }
     return result
 
@@ -130,6 +143,10 @@ def main():
             "kommunekode_gammel": gammel_kommune,
             "fylkekode_ny": nsr["fylkekode_nsr"],
             "kommunekode_ny": nsr["kommunekode_nsr"],
+            "er_grunnskole": nsr["er_grunnskole"],
+            "er_videregaaende": nsr["er_videregaaende"],
+            "er_offentlig": nsr["er_offentlig"],
+            "er_privat": nsr["er_privat"],
         }
         mapping[orgnr] = entry
 
@@ -137,13 +154,21 @@ def main():
     with open(out_file, "w", encoding="utf-8") as f:
         json.dump(mapping, f, ensure_ascii=False, indent=2)
 
+    # Also save the clean org-number list (real schools only)
+    org_file = BRONZE_NSR / "oslo_akershus_orgs.json"
+    with open(org_file, "w", encoding="utf-8") as f:
+        json.dump(list(mapping.keys()), f, ensure_ascii=False)
+
     # Summary
     akershus_gammel = [k for k, v in mapping.items() if v["fylkekode_gammel"] == "30"]
     oslo = [k for k, v in mapping.items() if v["fylkekode_nsr"] == "03"]
+    grunnskole = [k for k, v in mapping.items() if v["er_grunnskole"]]
+    vgs = [k for k, v in mapping.items() if v["er_videregaaende"]]
     print(f"\nSaved mapping -> {out_file}")
-    print(f"  Total schools mapped: {len(mapping)}")
-    print(f"  Oslo: {len(oslo)}")
-    print(f"  Akershus (old Viken code 30): {len(akershus_gammel)}")
+    print(f"  Total real schools mapped: {len(mapping)}")
+    print(f"  Oslo: {len(oslo)} | Akershus: {len(mapping) - len(oslo)}")
+    print(f"  Grunnskoler: {len(grunnskole)} | Videregående: {len(vgs)}")
+    print(f"  Akershus with old Viken code 30: {len(akershus_gammel)}")
 
 
 if __name__ == "__main__":
