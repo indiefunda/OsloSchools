@@ -1,0 +1,2 @@
+# This folder will contain raw nasjonale prøver CSV files after running:
+#   python scripts/ingest_nasjonale_prover.py

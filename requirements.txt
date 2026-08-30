@@ -1,0 +1,13 @@
+# Python dependencies for the OsloSchools bronze layer ingestion scripts.
+# The scripts use only the Python standard library (urllib, json, pathlib),
+# so no third-party packages are strictly required.
+#
+# For the SILVER/GOLD transformation layer, you will likely want:
+#   pandas
+#   pyarrow  (for parquet output)
+#
+# Install with:
+#   pip install -r requirements.txt
+
+# pandas>=2.0
+# pyarrow>=14.0

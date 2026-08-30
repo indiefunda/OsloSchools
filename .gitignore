@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Bronze data (large raw files) - uncomment to keep raw data out of git
+# bronze/nsr/school_details/
+# bronze/elevundersokelsen/*.json
+# bronze/nasjonale_prover/*.csv
+
+# OS
+.DS_Store
+Thumbs.db

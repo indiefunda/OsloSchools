@@ -1,0 +1,2 @@
+# This folder will contain raw NSR school data (JSON) after running:
+#   python scripts/ingest_nsr.py
