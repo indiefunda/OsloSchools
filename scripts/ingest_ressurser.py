@@ -133,42 +133,92 @@ def ingest_grunnskolepoeng():
 
 
 def ingest_nasjonale_proever():
-    """Fetch national test results per school (Regning/Lesing/Engelsk)."""
+    """
+    Fetch national test results per school (Regning/Lesing/Engelsk).
+
+    IMPORTANT: The national test table uses SkoleAarID in 8-digit format
+    (e.g. 20222023 for 2022-23), NOT the TidID format used by grades.
+    Only years 2022-23 to 2025-26 exist in this table.
+    Report 1 covers 8th and 9th grade (5th grade is in Report 2).
+    """
     out_dir = BRONZE / "nasjonale_proever_skole"
     test_types = [(1, "regning"), (2, "lesing"), (3, "engelsk")]
-    for year_id, year_label, ak_enhet, ak_path, ak_filter in YEARS:
+    # National test years use SkoleAarID 8-digit format.
+    # Akershus county: -535=Viken for 2022-23 AND 2023-24 (the 2023-24 school
+    # year started Aug 2023, before the Jan 2024 county reform), then
+    # -785=Akershus for 2024-25 onwards.
+    NP_YEARS = [
+        ("20222023", "2022-23", "-535", "1.46.*.*", VIKEN_AKERSHUS_KOMMUNENAVN),
+        ("20232024", "2023-24", "-535", "1.46.*.*", VIKEN_AKERSHUS_KOMMUNENAVN),
+        ("20242025", "2024-25", "-785", "1.52.*.*", None),
+        ("20252026", "2025-26", "-785", "1.52.*.*", None),
+    ]
+    for skoleaar, year_label, ak_enhet, ak_path, ak_filter in NP_YEARS:
         for test_id, test_name in test_types:
-            # Oslo
-            f = f"oslo_{test_name}_{year_id}.json"
+            # Oslo (Report 1, 8th+9th grade)
+            f = f"oslo_{test_name}_{skoleaar}.json"
             if save(fetch_school_rows(OSLO_ENHET, OSLO_PATH, "NasjonaleProever", 1, 1,
-                                      [f"EnhetID({OSLO_ENHET})", f"SkoleAarID({year_id})",
+                                      [f"EnhetID({OSLO_ENHET})", f"SkoleAarID({skoleaar})",
                                        f"ProevetypeID({test_id})", "EierformID(-10)", "KjoennID(-10)"]),
                     out_dir / f):
-                print(f"  Oslo {test_name} {year_label}")
+                print(f"  Oslo {test_name} {year_label} (8/9 trinn)")
             # Akershus
-            f = f"akershus_{test_name}_{year_id}.json"
+            f = f"akershus_{test_name}_{skoleaar}.json"
             if save(fetch_school_rows(ak_enhet, ak_path, "NasjonaleProever", 1, 1,
-                                      [f"EnhetID({ak_enhet})", f"SkoleAarID({year_id})",
+                                      [f"EnhetID({ak_enhet})", f"SkoleAarID({skoleaar})",
                                        f"ProevetypeID({test_id})", "EierformID(-10)", "KjoennID(-10)"],
                                       ak_filter),
                     out_dir / f):
-                print(f"  Akershus {test_name} {year_label}")
+                print(f"  Akershus {test_name} {year_label} (8/9 trinn)")
+
+            # 5th grade (Report 2, TrinnID 4)
+            f5 = f"oslo_{test_name}_{skoleaar}_5trinn.json"
+            if save(fetch_school_rows(OSLO_ENHET, OSLO_PATH, "NasjonaleProever", 2, 1,
+                                      [f"EnhetID({OSLO_ENHET})", f"SkoleAarID({skoleaar})",
+                                       f"ProevetypeID({test_id})", "TrinnID(4)",
+                                       "EierformID(-10)", "KjoennID(-10)"]),
+                    out_dir / f5):
+                print(f"  Oslo {test_name} {year_label} (5 trinn)")
+            f5a = f"akershus_{test_name}_{skoleaar}_5trinn.json"
+            if save(fetch_school_rows(ak_enhet, ak_path, "NasjonaleProever", 2, 1,
+                                      [f"EnhetID({ak_enhet})", f"SkoleAarID({skoleaar})",
+                                       f"ProevetypeID({test_id})", "TrinnID(4)",
+                                       "EierformID(-10)", "KjoennID(-10)"],
+                                      ak_filter),
+                    out_dir / f5a):
+                print(f"  Akershus {test_name} {year_label} (5 trinn)")
 
 
 def ingest_laerer_kompetanse():
-    """Fetch share of teaching by competent teachers (GSI report 2, Q17)."""
+    """
+    Fetch share of teaching by competent teachers (GSI report 2, Q17).
+
+    IMPORTANT: GSI uses TidID in a different format than grades (ends in 10,
+    not 06). E.g. 202110 = 2021-22. Also, the 2023-24 school year data is
+    still under Viken (-535) because that school year started before the
+    Jan 2024 county reform.
+    """
     out_dir = BRONZE / "laerer_kompetanse"
-    for year_id, year_label, ak_enhet, ak_path, ak_filter in YEARS:
+    # GSI TidID format (ends in 10), with Akershus county per school year
+    GSI_YEARS = [
+        ("202010", "2020-21", "-535", "1.46.*.*", VIKEN_AKERSHUS_KOMMUNENAVN),
+        ("202110", "2021-22", "-535", "1.46.*.*", VIKEN_AKERSHUS_KOMMUNENAVN),
+        ("202210", "2022-23", "-535", "1.46.*.*", VIKEN_AKERSHUS_KOMMUNENAVN),
+        ("202310", "2023-24", "-535", "1.46.*.*", VIKEN_AKERSHUS_KOMMUNENAVN),
+        ("202410", "2024-25", "-785", "1.52.*.*", None),
+        ("202510", "2025-26", "-785", "1.52.*.*", None),
+    ]
+    for tidid, year_label, ak_enhet, ak_path, ak_filter in GSI_YEARS:
         # Oslo
-        f = f"oslo_{year_id}.json"
+        f = f"oslo_{tidid}.json"
         if save(fetch_school_rows(OSLO_ENHET, OSLO_PATH, "GSI", 2, 1,
-                                  [f"EnhetID({OSLO_ENHET})", f"TidID({year_id})", "SpoersmaalID(17)"]),
+                                  [f"EnhetID({OSLO_ENHET})", f"TidID({tidid})", "SpoersmaalID(17)"]),
                 out_dir / f):
             print(f"  Oslo lærerkompetanse {year_label}")
         # Akershus
-        f = f"akershus_{year_id}.json"
+        f = f"akershus_{tidid}.json"
         if save(fetch_school_rows(ak_enhet, ak_path, "GSI", 2, 1,
-                                  [f"EnhetID({ak_enhet})", f"TidID({year_id})", "SpoersmaalID(17)"],
+                                  [f"EnhetID({ak_enhet})", f"TidID({tidid})", "SpoersmaalID(17)"],
                                   ak_filter),
                 out_dir / f):
             print(f"  Akershus lærerkompetanse {year_label}")

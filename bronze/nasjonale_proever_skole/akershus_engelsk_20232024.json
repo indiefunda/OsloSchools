@@ -1,0 +1,1042 @@
+[
+  {
+    "skole_navn": "Borgen ungdomsskole",
+    "kommune": "Asker (2020 - 2023)",
+    "skole_id": "28210",
+    "organisasjonsnummer": "974578336",
+    "verdier": [
+      "52",
+      "1,8"
+    ]
+  },
+  {
+    "skole_navn": "Holmen skole Grunnskole/Videregående skole",
+    "kommune": "Asker (2020 - 2023)",
+    "skole_id": "28956",
+    "organisasjonsnummer": "973616870",
+    "verdier": [
+      "",
+      ""
+    ]
+  },
+  {
+    "skole_navn": "Hovedgården ungdomsskole",
+    "kommune": "Asker (2020 - 2023)",
+    "skole_id": "28989",
+    "organisasjonsnummer": "974578344",
+    "verdier": [
+      "52",
+      "2,1"
+    ]
+  },
+  {
+    "skole_navn": "Landøya ungdomsskole",
+    "kommune": "Asker (2020 - 2023)",
+    "skole_id": "29355",
+    "organisasjonsnummer": "974578352",
+    "verdier": [
+      "56",
+      "1,4"
+    ]
+  },
+  {
+    "skole_navn": "Norges Toppidrettsgymnas ungdomsskole Asker AS",
+    "kommune": "Asker (2020 - 2023)",
+    "skole_id": "39103",
+    "organisasjonsnummer": "",
+    "verdier": [
+      "51",
+      "2,3"
+    ]
+  },
+  {
+    "skole_navn": "Risenga ungdomsskole",
+    "kommune": "Asker (2020 - 2023)",
+    "skole_id": "26876",
+    "organisasjonsnummer": "974578360",
+    "verdier": [
+      "53",
+      "1,4"
+    ]
+  },
+  {
+    "skole_navn": "Røyken ungdomsskole",
+    "kommune": "Asker (2020 - 2023)",
+    "skole_id": "26942",
+    "organisasjonsnummer": "973746952",
+    "verdier": [
+      "50",
+      "1,9"
+    ]
+  },
+  {
+    "skole_navn": "Slemmestad ungdomsskole",
+    "kommune": "Asker (2020 - 2023)",
+    "skole_id": "27153",
+    "organisasjonsnummer": "973746979",
+    "verdier": [
+      "49",
+      "1,5"
+    ]
+  },
+  {
+    "skole_navn": "Solvang ungdomsskole",
+    "kommune": "Asker (2020 - 2023)",
+    "skole_id": "27196",
+    "organisasjonsnummer": "974578379",
+    "verdier": [
+      "52",
+      "1,6"
+    ]
+  },
+  {
+    "skole_navn": "Spikkestad ungdomsskole",
+    "kommune": "Asker (2020 - 2023)",
+    "skole_id": "27229",
+    "organisasjonsnummer": "973746960",
+    "verdier": [
+      "52",
+      "1,5"
+    ]
+  },
+  {
+    "skole_navn": "Steinerskolen i Asker skole ",
+    "kommune": "Asker (2020 - 2023)",
+    "skole_id": "27275",
+    "organisasjonsnummer": "",
+    "verdier": [
+      "46",
+      "5,8"
+    ]
+  },
+  {
+    "skole_navn": "Steinerskolen i Hurum Sti ",
+    "kommune": "Asker (2020 - 2023)",
+    "skole_id": "27279",
+    "organisasjonsnummer": "",
+    "verdier": [
+      "48",
+      "4,2"
+    ]
+  },
+  {
+    "skole_navn": "Stiftelsen Asker International School",
+    "kommune": "Asker (2020 - 2023)",
+    "skole_id": "27294",
+    "organisasjonsnummer": "",
+    "verdier": [
+      "64",
+      "2,4"
+    ]
+  },
+  {
+    "skole_navn": "Sætre ungdomsskole",
+    "kommune": "Asker (2020 - 2023)",
+    "skole_id": "28780",
+    "organisasjonsnummer": "975299732",
+    "verdier": [
+      "49",
+      "2,2"
+    ]
+  },
+  {
+    "skole_navn": "Tofte ungdomsskole",
+    "kommune": "Asker (2020 - 2023)",
+    "skole_id": "29001",
+    "organisasjonsnummer": "975285138",
+    "verdier": [
+      "49",
+      "2,1"
+    ]
+  },
+  {
+    "skole_navn": "Torstad ungdomsskole",
+    "kommune": "Asker (2020 - 2023)",
+    "skole_id": "27497",
+    "organisasjonsnummer": "974578387",
+    "verdier": [
+      "53",
+      "1,5"
+    ]
+  },
+  {
+    "skole_navn": "Vollen ungdomsskole",
+    "kommune": "Asker (2020 - 2023)",
+    "skole_id": "27825",
+    "organisasjonsnummer": "984577311",
+    "verdier": [
+      "53",
+      "1,9"
+    ]
+  },
+  {
+    "skole_navn": "Aurskog-Høland kommune - Aursmoen skole",
+    "kommune": "Aurskog-Høland (2020 - 2023)",
+    "skole_id": "28073",
+    "organisasjonsnummer": "974583712",
+    "verdier": [
+      "51",
+      "2,5"
+    ]
+  },
+  {
+    "skole_navn": "Aurskog-Høland kommune - Bjørkelangen skole",
+    "kommune": "Aurskog-Høland (2020 - 2023)",
+    "skole_id": "28181",
+    "organisasjonsnummer": "974583674",
+    "verdier": [
+      "50",
+      "2,3"
+    ]
+  },
+  {
+    "skole_navn": "Aurskog-Høland kommune - Bråte skole",
+    "kommune": "Aurskog-Høland (2020 - 2023)",
+    "skole_id": "28257",
+    "organisasjonsnummer": "974583704",
+    "verdier": [
+      "48",
+      "2,5"
+    ]
+  },
+  {
+    "skole_navn": "Bekkestua skole",
+    "kommune": "Bærum (2020 - 2023)",
+    "skole_id": "28124",
+    "organisasjonsnummer": "974552302",
+    "verdier": [
+      "55",
+      "1,2"
+    ]
+  },
+  {
+    "skole_navn": "Bjørnegård skole",
+    "kommune": "Bærum (2020 - 2023)",
+    "skole_id": "28186",
+    "organisasjonsnummer": "974552310",
+    "verdier": [
+      "53",
+      "2,0"
+    ]
+  },
+  {
+    "skole_navn": "Bærum Alternative skole",
+    "kommune": "Bærum (2020 - 2023)",
+    "skole_id": "27010",
+    "organisasjonsnummer": "981908902",
+    "verdier": [
+      "",
+      ""
+    ]
+  },
+  {
+    "skole_navn": "Eineåsen skole",
+    "kommune": "Bærum (2020 - 2023)",
+    "skole_id": "28126",
+    "organisasjonsnummer": "974552388",
+    "verdier": [
+      "50",
+      "1,4"
+    ]
+  },
+  {
+    "skole_navn": "Gjettum skole",
+    "kommune": "Bærum (2020 - 2023)",
+    "skole_id": "28724",
+    "organisasjonsnummer": "974552337",
+    "verdier": [
+      "53",
+      "1,6"
+    ]
+  },
+  {
+    "skole_navn": "Hauger skole",
+    "kommune": "Bærum (2020 - 2023)",
+    "skole_id": "28874",
+    "organisasjonsnummer": "974552345",
+    "verdier": [
+      "51",
+      "1,9"
+    ]
+  },
+  {
+    "skole_navn": "Hosletoppen skole",
+    "kommune": "Bærum (2020 - 2023)",
+    "skole_id": "28985",
+    "organisasjonsnummer": "974552329",
+    "verdier": [
+      "53",
+      "1,6"
+    ]
+  },
+  {
+    "skole_navn": "Hundsund ungdomsskole",
+    "kommune": "Bærum (2020 - 2023)",
+    "skole_id": "28994",
+    "organisasjonsnummer": "992382597",
+    "verdier": [
+      "54",
+      "1,4"
+    ]
+  },
+  {
+    "skole_navn": "Mølladammen ungdomsskole",
+    "kommune": "Bærum (2020 - 2023)",
+    "skole_id": "26560",
+    "organisasjonsnummer": "975906892",
+    "verdier": [
+      "53",
+      "1,4"
+    ]
+  },
+  {
+    "skole_navn": "Norges Realfagsungdomsskole Sandvika AS",
+    "kommune": "Bærum (2020 - 2023)",
+    "skole_id": "29699",
+    "organisasjonsnummer": "816691842",
+    "verdier": [
+      "66",
+      "1,6"
+    ]
+  },
+  {
+    "skole_navn": "Norges Toppidrettsgymnas ungdomsskole Bærum AS",
+    "kommune": "Bærum (2020 - 2023)",
+    "skole_id": "26693",
+    "organisasjonsnummer": "990672938",
+    "verdier": [
+      "54",
+      "1,8"
+    ]
+  },
+  {
+    "skole_navn": "Oslo International School",
+    "kommune": "Bærum (2020 - 2023)",
+    "skole_id": "26773",
+    "organisasjonsnummer": "",
+    "verdier": [
+      "62",
+      "4,5"
+    ]
+  },
+  {
+    "skole_navn": "Ramstad skole",
+    "kommune": "Bærum (2020 - 2023)",
+    "skole_id": "26830",
+    "organisasjonsnummer": "974552361",
+    "verdier": [
+      "54",
+      "1,4"
+    ]
+  },
+  {
+    "skole_navn": "Ringstabekk skole",
+    "kommune": "Bærum (2020 - 2023)",
+    "skole_id": "26874",
+    "organisasjonsnummer": "874552372",
+    "verdier": [
+      "54",
+      "1,3"
+    ]
+  },
+  {
+    "skole_navn": "Steinerskolen i Bærum Grunnskoleundervisning",
+    "kommune": "Bærum (2020 - 2023)",
+    "skole_id": "27276",
+    "organisasjonsnummer": "",
+    "verdier": [
+      "50",
+      "3,2"
+    ]
+  },
+  {
+    "skole_navn": "Stiftelsen Bærum montessoriskole",
+    "kommune": "Bærum (2020 - 2023)",
+    "skole_id": "27296",
+    "organisasjonsnummer": "976429184",
+    "verdier": [
+      "56",
+      "4,6"
+    ]
+  },
+  {
+    "skole_navn": "Vøyenenga skole",
+    "kommune": "Bærum (2020 - 2023)",
+    "skole_id": "27832",
+    "organisasjonsnummer": "989280902",
+    "verdier": [
+      "49",
+      "1,8"
+    ]
+  },
+  {
+    "skole_navn": "Østerås skole",
+    "kommune": "Bærum (2020 - 2023)",
+    "skole_id": "27865",
+    "organisasjonsnummer": "974552353",
+    "verdier": [
+      "54",
+      "1,5"
+    ]
+  },
+  {
+    "skole_navn": "Feiring skole",
+    "kommune": "Eidsvoll (2020 - 2023)",
+    "skole_id": "28504",
+    "organisasjonsnummer": "975272273",
+    "verdier": [
+      "*",
+      "*"
+    ]
+  },
+  {
+    "skole_navn": "Råholt ungdomsskole",
+    "kommune": "Eidsvoll (2020 - 2023)",
+    "skole_id": "26954",
+    "organisasjonsnummer": "975272346",
+    "verdier": [
+      "49",
+      "1,2"
+    ]
+  },
+  {
+    "skole_navn": "Steinerskolen på Eidsvoll",
+    "kommune": "Eidsvoll (2020 - 2023)",
+    "skole_id": "27283",
+    "organisasjonsnummer": "",
+    "verdier": [
+      "*",
+      "*"
+    ]
+  },
+  {
+    "skole_navn": "Vilberg ungdomsskole",
+    "kommune": "Eidsvoll (2020 - 2023)",
+    "skole_id": "27760",
+    "organisasjonsnummer": "975272257",
+    "verdier": [
+      "*",
+      "*"
+    ]
+  },
+  {
+    "skole_navn": "Kirkebygden barne- og ungdomsskole",
+    "kommune": "Enebakk (2020 - 2023)",
+    "skole_id": "29162",
+    "organisasjonsnummer": "975272664",
+    "verdier": [
+      "47",
+      "2,1"
+    ]
+  },
+  {
+    "skole_navn": "Mjær ungdomsskole",
+    "kommune": "Enebakk (2020 - 2023)",
+    "skole_id": "26508",
+    "organisasjonsnummer": "975297500",
+    "verdier": [
+      "48",
+      "2,3"
+    ]
+  },
+  {
+    "skole_navn": "Drøbak Montessori ungdomsskole AS ",
+    "kommune": "Frogn (2020 - 2023)",
+    "skole_id": "28369",
+    "organisasjonsnummer": "975934993",
+    "verdier": [
+      "*",
+      "*"
+    ]
+  },
+  {
+    "skole_navn": "Dyrløkkeåsen skole",
+    "kommune": "Frogn (2020 - 2023)",
+    "skole_id": "28374",
+    "organisasjonsnummer": "980074919",
+    "verdier": [
+      "53",
+      "1,4"
+    ]
+  },
+  {
+    "skole_navn": "Seiersten ungdomsskole",
+    "kommune": "Frogn (2020 - 2023)",
+    "skole_id": "27020",
+    "organisasjonsnummer": "975272915",
+    "verdier": [
+      "49",
+      "1,9"
+    ]
+  },
+  {
+    "skole_navn": "Stiftelsen Soon sjøskole",
+    "kommune": "Frogn (2020 - 2023)",
+    "skole_id": "30216",
+    "organisasjonsnummer": "973482130",
+    "verdier": [
+      "*",
+      "*"
+    ]
+  },
+  {
+    "skole_navn": "Gjerdrum ungdomsskole",
+    "kommune": "Gjerdrum (2020 - 2023)",
+    "skole_id": "28718",
+    "organisasjonsnummer": "974547651",
+    "verdier": [
+      "51",
+      "2,0"
+    ]
+  },
+  {
+    "skole_navn": "Hurdal skole og kultursenter avd skole ",
+    "kommune": "Hurdal (2020 - 2023)",
+    "skole_id": "29555",
+    "organisasjonsnummer": "913180208",
+    "verdier": [
+      "49",
+      "3,3"
+    ]
+  },
+  {
+    "skole_navn": "Asak skole",
+    "kommune": "Lillestrøm (2020 - 2023)",
+    "skole_id": "28039",
+    "organisasjonsnummer": "973608894",
+    "verdier": [
+      "50",
+      "3,4"
+    ]
+  },
+  {
+    "skole_navn": "Bingsfoss ungdomsskole",
+    "kommune": "Lillestrøm (2020 - 2023)",
+    "skole_id": "36256",
+    "organisasjonsnummer": "975272729",
+    "verdier": [
+      "51",
+      "1,5"
+    ]
+  },
+  {
+    "skole_navn": "Bråtejordet skole",
+    "kommune": "Lillestrøm (2020 - 2023)",
+    "skole_id": "29590",
+    "organisasjonsnummer": "913964241",
+    "verdier": [
+      "49",
+      "1,5"
+    ]
+  },
+  {
+    "skole_navn": "Frogner skole",
+    "kommune": "Lillestrøm (2020 - 2023)",
+    "skole_id": "36276",
+    "organisasjonsnummer": "916871422",
+    "verdier": [
+      "50",
+      "1,8"
+    ]
+  },
+  {
+    "skole_navn": "Frydenlund skole og ressurssenter",
+    "kommune": "Lillestrøm (2020 - 2023)",
+    "skole_id": "28648",
+    "organisasjonsnummer": "",
+    "verdier": [
+      "",
+      ""
+    ]
+  },
+  {
+    "skole_navn": "Kjeller skole",
+    "kommune": "Lillestrøm (2020 - 2023)",
+    "skole_id": "29177",
+    "organisasjonsnummer": "994736000",
+    "verdier": [
+      "53",
+      "2,2"
+    ]
+  },
+  {
+    "skole_navn": "Oks friskole Sti ",
+    "kommune": "Lillestrøm (2020 - 2023)",
+    "skole_id": "28776",
+    "organisasjonsnummer": "973556932",
+    "verdier": [
+      "*",
+      "*"
+    ]
+  },
+  {
+    "skole_navn": "Romerike steinerskole AS",
+    "kommune": "Lillestrøm (2020 - 2023)",
+    "skole_id": "30215",
+    "organisasjonsnummer": "",
+    "verdier": [
+      "*",
+      "*"
+    ]
+  },
+  {
+    "skole_navn": "Sophie Radich skole",
+    "kommune": "Lillestrøm (2020 - 2023)",
+    "skole_id": "29178",
+    "organisasjonsnummer": "974555794",
+    "verdier": [
+      "51",
+      "1,4"
+    ]
+  },
+  {
+    "skole_navn": "Stav skole",
+    "kommune": "Lillestrøm (2020 - 2023)",
+    "skole_id": "27269",
+    "organisasjonsnummer": "974555778",
+    "verdier": [
+      "51",
+      "1,6"
+    ]
+  },
+  {
+    "skole_navn": "Sten-Tærud skole",
+    "kommune": "Lillestrøm (2020 - 2023)",
+    "skole_id": "27293",
+    "organisasjonsnummer": "973608886",
+    "verdier": [
+      "50",
+      "2,4"
+    ]
+  },
+  {
+    "skole_navn": "Tæruddalen skole",
+    "kommune": "Lillestrøm (2020 - 2023)",
+    "skole_id": "27568",
+    "organisasjonsnummer": "979797699",
+    "verdier": [
+      "50",
+      "1,5"
+    ]
+  },
+  {
+    "skole_navn": "Østersund ungdomsskole",
+    "kommune": "Lillestrøm (2020 - 2023)",
+    "skole_id": "27864",
+    "organisasjonsnummer": "975289133",
+    "verdier": [
+      "51",
+      "1,4"
+    ]
+  },
+  {
+    "skole_navn": "Fjellsrud skole",
+    "kommune": "Lørenskog (2020 - 2023)",
+    "skole_id": "28548",
+    "organisasjonsnummer": "975272648",
+    "verdier": [
+      "54",
+      "1,7"
+    ]
+  },
+  {
+    "skole_navn": "Hammer skole",
+    "kommune": "Lørenskog (2020 - 2023)",
+    "skole_id": "28839",
+    "organisasjonsnummer": "975272621",
+    "verdier": [
+      "52",
+      "1,7"
+    ]
+  },
+  {
+    "skole_navn": "Kjenn skole",
+    "kommune": "Lørenskog (2020 - 2023)",
+    "skole_id": "29179",
+    "organisasjonsnummer": "875272632",
+    "verdier": [
+      "53",
+      "1,3"
+    ]
+  },
+  {
+    "skole_navn": "Løkenåsen skole",
+    "kommune": "Lørenskog (2020 - 2023)",
+    "skole_id": "29497",
+    "organisasjonsnummer": "975290557",
+    "verdier": [
+      "53",
+      "1,7"
+    ]
+  },
+  {
+    "skole_navn": "Lørenskog friskole",
+    "kommune": "Lørenskog (2020 - 2023)",
+    "skole_id": "29498",
+    "organisasjonsnummer": "981668383",
+    "verdier": [
+      "*",
+      "*"
+    ]
+  },
+  {
+    "skole_navn": "Rudolf steinerskolen Lørenskog Sti ",
+    "kommune": "Lørenskog (2020 - 2023)",
+    "skole_id": "26917",
+    "organisasjonsnummer": "",
+    "verdier": [
+      "*",
+      "*"
+    ]
+  },
+  {
+    "skole_navn": "Wang Romerike AS",
+    "kommune": "Lørenskog (2020 - 2023)",
+    "skole_id": "38249",
+    "organisasjonsnummer": "825308512",
+    "verdier": [
+      "51",
+      "1,9"
+    ]
+  },
+  {
+    "skole_navn": "Nannestad ungdomsskole",
+    "kommune": "Nannestad (2020 - 2023)",
+    "skole_id": "26572",
+    "organisasjonsnummer": "975272206",
+    "verdier": [
+      "48",
+      "1,4"
+    ]
+  },
+  {
+    "skole_navn": "Hoppensprett Akademiet Brårud AS ",
+    "kommune": "Nes (2020 - 2023)",
+    "skole_id": "28973",
+    "organisasjonsnummer": "912374076",
+    "verdier": [
+      "*",
+      "*"
+    ]
+  },
+  {
+    "skole_navn": "Romerike International School Sti ",
+    "kommune": "Nes (2020 - 2023)",
+    "skole_id": "38797",
+    "organisasjonsnummer": "",
+    "verdier": [
+      "*",
+      "*"
+    ]
+  },
+  {
+    "skole_navn": "Runni ungdomsskole",
+    "kommune": "Nes (2020 - 2023)",
+    "skole_id": "26920",
+    "organisasjonsnummer": "975272354",
+    "verdier": [
+      "49",
+      "1,7"
+    ]
+  },
+  {
+    "skole_navn": "Vormsund ungdomsskole",
+    "kommune": "Nes (2020 - 2023)",
+    "skole_id": "27827",
+    "organisasjonsnummer": "975272435",
+    "verdier": [
+      "49",
+      "1,5"
+    ]
+  },
+  {
+    "skole_navn": "Alværn ungdomsskole",
+    "kommune": "Nesodden (2020 - 2023)",
+    "skole_id": "28003",
+    "organisasjonsnummer": "975289605",
+    "verdier": [
+      "52",
+      "1,9"
+    ]
+  },
+  {
+    "skole_navn": "Bakkeløkka ungdomsskole",
+    "kommune": "Nesodden (2020 - 2023)",
+    "skole_id": "28095",
+    "organisasjonsnummer": "983170943",
+    "verdier": [
+      "49",
+      "2,9"
+    ]
+  },
+  {
+    "skole_navn": "Rudolf steinerskolen stiftelsen avd Undervisning ",
+    "kommune": "Nesodden (2020 - 2023)",
+    "skole_id": "26918",
+    "organisasjonsnummer": "",
+    "verdier": [
+      "50",
+      "3,7"
+    ]
+  },
+  {
+    "skole_navn": "Tangenåsen ungdomsskole",
+    "kommune": "Nesodden (2020 - 2023)",
+    "skole_id": "27447",
+    "organisasjonsnummer": "975272907",
+    "verdier": [
+      "51",
+      "1,8"
+    ]
+  },
+  {
+    "skole_navn": "Hakadal ungdomsskole",
+    "kommune": "Nittedal (2020 - 2023)",
+    "skole_id": "28813",
+    "organisasjonsnummer": "975299406",
+    "verdier": [
+      "50",
+      "2,1"
+    ]
+  },
+  {
+    "skole_navn": "Li skole",
+    "kommune": "Nittedal (2020 - 2023)",
+    "skole_id": "29403",
+    "organisasjonsnummer": "975290816",
+    "verdier": [
+      "51",
+      "1,5"
+    ]
+  },
+  {
+    "skole_navn": "Nittedal ungdomsskole",
+    "kommune": "Nittedal (2020 - 2023)",
+    "skole_id": "26618",
+    "organisasjonsnummer": "975272540",
+    "verdier": [
+      "52",
+      "1,9"
+    ]
+  },
+  {
+    "skole_navn": "Fløysbonn ungdomsskole",
+    "kommune": "Nordre Follo (2020 - 2023)",
+    "skole_id": "27171",
+    "organisasjonsnummer": "975289591",
+    "verdier": [
+      "50",
+      "2,2"
+    ]
+  },
+  {
+    "skole_navn": "Flåtestad ungdomsskole",
+    "kommune": "Nordre Follo (2020 - 2023)",
+    "skole_id": "28586",
+    "organisasjonsnummer": "985548277",
+    "verdier": [
+      "50",
+      "2,3"
+    ]
+  },
+  {
+    "skole_navn": "Follo barne- og ungdomsskole",
+    "kommune": "Nordre Follo (2020 - 2023)",
+    "skole_id": "28606",
+    "organisasjonsnummer": "",
+    "verdier": [
+      "",
+      ""
+    ]
+  },
+  {
+    "skole_navn": "Haugjordet ungdomsskole",
+    "kommune": "Nordre Follo (2020 - 2023)",
+    "skole_id": "28877",
+    "organisasjonsnummer": "974593572",
+    "verdier": [
+      "53",
+      "1,4"
+    ]
+  },
+  {
+    "skole_navn": "Hellerasten ungdomsskole",
+    "kommune": "Nordre Follo (2020 - 2023)",
+    "skole_id": "28911",
+    "organisasjonsnummer": "975272842",
+    "verdier": [
+      "53",
+      "2,4"
+    ]
+  },
+  {
+    "skole_navn": "Ingieråsen ungdomsskole",
+    "kommune": "Nordre Follo (2020 - 2023)",
+    "skole_id": "29089",
+    "organisasjonsnummer": "875272802",
+    "verdier": [
+      "54",
+      "1,7"
+    ]
+  },
+  {
+    "skole_navn": "Kråkstad skole",
+    "kommune": "Nordre Follo (2020 - 2023)",
+    "skole_id": "29273",
+    "organisasjonsnummer": "974593580",
+    "verdier": [
+      "53",
+      "2,4"
+    ]
+  },
+  {
+    "skole_navn": "Magasinparken ungdomsskole ",
+    "kommune": "Nordre Follo (2020 - 2023)",
+    "skole_id": "27091",
+    "organisasjonsnummer": "974593564",
+    "verdier": [
+      "53",
+      "1,3"
+    ]
+  },
+  {
+    "skole_navn": "Siggerud skole",
+    "kommune": "Nordre Follo (2020 - 2023)",
+    "skole_id": "27056",
+    "organisasjonsnummer": "974593548",
+    "verdier": [
+      "50",
+      "2,6"
+    ]
+  },
+  {
+    "skole_navn": "Wang Ung Follo AS",
+    "kommune": "Nordre Follo (2020 - 2023)",
+    "skole_id": "39127",
+    "organisasjonsnummer": "",
+    "verdier": [
+      "50",
+      "2,1"
+    ]
+  },
+  {
+    "skole_navn": "Marikollen ungdomsskole",
+    "kommune": "Rælingen (2020 - 2023)",
+    "skole_id": "29526",
+    "organisasjonsnummer": "974586517",
+    "verdier": [
+      "48",
+      "1,4"
+    ]
+  },
+  {
+    "skole_navn": "Sandbekken ungdomsskole og oppvekstsenter",
+    "kommune": "Rælingen (2020 - 2023)",
+    "skole_id": "26987",
+    "organisasjonsnummer": "974586525",
+    "verdier": [
+      "51",
+      "1,6"
+    ]
+  },
+  {
+    "skole_navn": "Allergot ungdomsskole",
+    "kommune": "Ullensaker (2020 - 2023)",
+    "skole_id": "27989",
+    "organisasjonsnummer": "975272524",
+    "verdier": [
+      "48",
+      "1,6"
+    ]
+  },
+  {
+    "skole_navn": "Gystadmarka ungdomsskole",
+    "kommune": "Ullensaker (2020 - 2023)",
+    "skole_id": "29564",
+    "organisasjonsnummer": "913394844",
+    "verdier": [
+      "49",
+      "1,3"
+    ]
+  },
+  {
+    "skole_navn": "Hoppensprett Akademiet AS avd ungdomsskole ",
+    "kommune": "Ullensaker (2020 - 2023)",
+    "skole_id": "28971",
+    "organisasjonsnummer": "912493881",
+    "verdier": [
+      "48",
+      "2,6"
+    ]
+  },
+  {
+    "skole_navn": "Nordby ungdomsskole",
+    "kommune": "Ullensaker (2020 - 2023)",
+    "skole_id": "26635",
+    "organisasjonsnummer": "975272516",
+    "verdier": [
+      "49",
+      "1,9"
+    ]
+  },
+  {
+    "skole_navn": "Vesong ungdomsskole",
+    "kommune": "Ullensaker (2020 - 2023)",
+    "skole_id": "27709",
+    "organisasjonsnummer": "975289613",
+    "verdier": [
+      "50",
+      "1,6"
+    ]
+  },
+  {
+    "skole_navn": "Grevlingen skole",
+    "kommune": "Vestby (2020 - 2023)",
+    "skole_id": "28763",
+    "organisasjonsnummer": "986236856",
+    "verdier": [
+      "49",
+      "1,7"
+    ]
+  },
+  {
+    "skole_navn": "Vestby ungdomsskole",
+    "kommune": "Vestby (2020 - 2023)",
+    "skole_id": "26877",
+    "organisasjonsnummer": "975297462",
+    "verdier": [
+      "52",
+      "1,6"
+    ]
+  },
+  {
+    "skole_navn": "Nordbytun ungdomsskole",
+    "kommune": "Ås (2020 - 2023)",
+    "skole_id": "36208",
+    "organisasjonsnummer": "974603276",
+    "verdier": [
+      "*",
+      "*"
+    ]
+  },
+  {
+    "skole_navn": "Steinerskolen i Ås",
+    "kommune": "Ås (2020 - 2023)",
+    "skole_id": "36231",
+    "organisasjonsnummer": "",
+    "verdier": [
+      "*",
+      "*"
+    ]
+  },
+  {
+    "skole_navn": "Ås ungdomsskole",
+    "kommune": "Ås (2020 - 2023)",
+    "skole_id": "36251",
+    "organisasjonsnummer": "974603268",
+    "verdier": [
+      "*",
+      "*"
+    ]
+  }
+]
