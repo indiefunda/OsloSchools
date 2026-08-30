@@ -14,6 +14,33 @@ Build a **complex Power BI dataset** with reporting on schools in **Oslo and Ake
   - **Bullying numbers** (mobbing from Elevundersøkelsen)
   - **National test results** (nasjonale prøver)
 
+## ⚠️ IMPLEMENTATION STATUS (read this first)
+
+This is the honest, current state of what has been built in the bronze layer.
+
+**✅ DONE (working, data in `/bronze/`):**
+| Data | Source | Files | Notes |
+|------|--------|-------|-------|
+| Grunnskole bullying (mobbing) | Elevundersøkelsen table 150 | `gs_mobbing_*.json` (5 years) | 3 questions, per school×year×trinn, both counties |
+| Grunnskole violence (vold/knives/fights) | Elevundersøkelsen table 149 | `gs_vold_*.json` (5 years) | "Trygt miljø" theme, per school×year×trinn |
+| **Grunnskole grades (karakterer)** | **USS API** | `karakterer/*.json` (6y × 3 types) | Per school×subject×grade-type average grade |
+| **Grunnskolepoeng** | **USS API** | `grunnskolepoeng/*.json` (6 years) | Average grunnskolepoeng per school |
+| **Nasjonale prøver (school level)** | **USS API** | `nasjonale_proever_skole/*.json` (6y × 3 subjects) | Regning/Lesing/Engelsk per school |
+| **Lærer kompetanse (with/without studies)** | **USS API** | `laerer_kompetanse/*.json` (6 years) | Share of teaching by competent teachers |
+| School↔county mapping | NSR + statistikkbank | `skole_fylke_mapping.json` | Handles old Viken (30) vs new Akershus (32) |
+| School org-number list | NSR | `oslo_akershus_orgs.json` | 1973 schools |
+| Counties & municipalities | SSB Klass | `fylker.json`, `kommuner.json` | 17 counties, 361 municipalities |
+
+**❌ NOT YET IMPLEMENTED (gaps to address):**
+| Data | Why missing | Effort |
+|------|-------------|--------|
+| **Videregående (VGO)** grades + data | USS has a VGO scheme, not yet added | Medium |
+| **Learning-environment indicators (elevundersøkelse)** | Removed to reduce volume (was 145 MB); re-add if needed | Low |
+
+**The safety data you specifically asked about (drugs, knives, fights):**
+- **Knives/weapons & fights/violence** — ✅ available in `gs_vold_*.json` (Tema table 149, "Trygt miljø" theme, question 388 = "angrepet med våpen").
+- **Drugs** — ❌ **NOT a topic in the Elevundersøkelsen.** The student survey does not ask about drugs/narcotics. There is no drug data in any of these sources.
+
 ## Architecture
 
 This repository follows a **medallion architecture** (Bronze → Silver → Gold):
@@ -243,6 +270,45 @@ From `filterSpec`:
 - **`KjoennID`** — gender (`-10`=all, `A`=all, `G`=gut/boys, `J`=jente/girls)
 - **`SpoersmaalID`** — the specific bullying questions
 
+### ⚠️ IMPORTANT: Grunnskole vs. Videregående structure DIFFER
+The **grunnskole (GSK)** tables (148, 149, 150, 151) and **videregående (VGO)** tables (152, 153, 154, 243) have **different structures**:
+
+- **GSK Mobbing (150):** Each row is a school × trinn × question, with a single **`AndelMobbet`** percentage. This is the clean source for the "bullying numbers" requirement. Confirmed working with `filter=EnhetID(-12)_EnhetNivaa(4)_Fylkekode(03_32)_KjoennID(-10)_TidID({year})` → returns per-school rows.
+
+- **VGO Mobbing (153):** Has extra dimensions `ProgramomraadeID` (program area), `TemaID` (theme), and **`SvaralternativID`** (answer alternatives). It does NOT have a single `AndelMobbet` — instead it has `Score`, `Standardavvik`, `AndelBesvart`, `AntallBesvart` per answer alternative. The full dataset is much larger (`RaderTotalt` ~478k for one year). A simple `filter=Fylkekode(03)_TidID(202212)` returns rows with `SvaralternativNavn` like "Ikke særlig fornøyd". **This table is more complex and may not be needed for the core bullying metric.**
+
+**Recommendation:** Use the **GSK Mobbing table (150)** as the primary source for the bullying metric (`AndelMobbet`). The VGO tables are optional and require handling the answer-alternative structure.
+
+### ⚠️ CRITICAL: County code handling (Viken vs Akershus) — 2024 reform
+The statistikkbanken uses **OLD pre-2024 county codes**, which change over time due to the 2024 county reform:
+- **Oslo** is always `Fylkekode(03)`.
+- **Akershus** is under **Viken (`Fylkekode 30`)** for school years **2021-22 and 2022-23**, and under the **new Akershus (`Fylkekode 32`)** for **2023-24 onwards**.
+
+**The `Fylkekode(32)` query returns 0 rows for 2021-22 and 2022-23** (Akershus didn't exist as fylke 32 yet). You must use `Fylkekode(30)` (Viken) for those years.
+
+**However, Viken (30) also contains Buskerud + Østfold schools.** To get only Akershus, you must filter out the non-Akershus schools. This is handled by the **mapping table** (`bronze/nsr/skole_fylke_mapping.json`, built by `build_skole_fylke_mapping.py`), which maps each school's org number to its current and historical county/municipality codes.
+
+**The old Viken municipality codes that belong to Akershus are:** `3019, 3020, 3021, 3022, 3023, 3024, 3025, 3026, 3027, 3028, 3029, 3030, 3031, 3032, 3033, 3034, 3035, 3036, 3037`.
+
+**Deduplication requirement:** The statistikkbanken returns **exact duplicate rows** when a query combines `Fylkekode(03_30)` (Oslo + Viken). The ingestion script deduplicates by full row content.
+
+### Violence questions (Tema table 149, theme "Trygt miljø"/safe environment)
+The violence/knives/fights data is in the **Tema table (149)**, NOT the Mobbing table. Questions:
+| ID | Question (Norwegian) | English |
+|----|----------------------|---------|
+| 387 | Er du blitt utsatt for voldelige hendelser på skolen de siste månedene? | Been subjected to violent incidents at school |
+| 388 | ...på en eller flere av disse måtene? | ...in one or more of these ways? (**contains the specific types**) |
+| 400 | Har du vært vitne til voldelige hendelser på skolen? | Witnessed violent incidents |
+| 407 | Har du stått for/utøvd/utført voldelige hendelser på skolen? | Committed violent incidents |
+
+**Question 388 answer alternatives (the specific violence types):**
+1. `Jeg har blitt truet med juling og bank` — threatened with a beating
+2. `Jeg har blitt angrepet med våpen` — **attacked with a weapon (covers knives)**
+3. `Jeg har fått synlige skader på grunn av vold` — visible injuries from violence
+4. `Jeg har mottatt legehjelp på grunn av vold` — received medical help
+
+**⚠️ Drugs are NOT in the Elevundersøkelsen.** There are no questions about drugs/narcotics in any of these sources. The survey covers bullying and violence only.
+
 ### Bullying questions available (Mobbing table, SpoersmaalID)
 | ID | Question (Norwegian) | English |
 |----|----------------------|---------|
@@ -406,16 +472,41 @@ The **Analysebrettet** ("analysis board") is Udir's interactive dashboard that v
   - Elevundersøkelsen – Læringsmiljø / Mobbing
 
 ### ⚠️ CRITICAL LIMITATION — Qlik Sense engine, NOT a clean REST API
-The Analysebrettet is built on **Qlik Sense**. The actual data is served via the **Qlik engine API** (WebSocket/JSON-RPC), which is:
-- Complex to query directly (requires Qlik session management, object IDs, etc.)
-- Not documented as a public open API
-- The `statistikkportalen.udir.no/api/rapportering/rest/v1/Tekst/visTekst/{id}` endpoint only returns **human-readable documentation text** (e.g. "Om statistikken: Grunnskolekarakterer"), NOT the actual data.
+The **Analysebrettet** (visual dashboard at `analysebrettet.udir.no`) is built on **Qlik Sense**, served from **`qap.udir.no`**. Its data is NOT a simple REST API. However, the underlying statistics ARE available through a separate, documented REST API — see the next section.
 
-**This is the biggest gap.** The **grade data (karakterer)** and **school-level national test data** live behind the Qlik engine. Options:
-1. **Scrape the Qlik dashboard** via headless browser (Selenium/Playwright) — fragile and complex.
-2. **Use the Qlik engine API** with the app/object IDs embedded in the JS bundle — advanced, requires Qlik enigma.js or equivalent.
-3. **Use the Elevundersøkelsen statistikkbank API** for the parts it covers (bullying, learning environment) and accept that **grades + school-level national tests + competence are the hard-to-reach parts**.
-4. **Alternative for grades:** The grades are also published as aggregate statistics in Udir's "Statistikkbank" web pages (HTML tables) which could be scraped.
+### ✅ GRADE DATA IS AVAILABLE via the USS (statistikkportalen) API
+**The grade data (karakterer) IS accessible** through the **USS (Udirs StatistikkSystem) API** at `statistikkportalen.udir.no` — this is the backend that powers the Analysebrettet. This was discovered after the initial (incorrect) conclusion that grades were Qlik-only.
+
+**API base:** `https://statistikkportalen.udir.no/api/rapportering/rest/v1/`
+**OpenAPI spec:** `https://statistikkportalen.udir.no/api/rapportering/swagger/v1/swagger.json`
+
+**The grade table:** `GSK` scheme → `ResultatFagG` table ("Grunnskolekarakterer") → report 1 → version 2.
+
+**Endpoint:**
+```
+GET /Statistikk/GSK/ResultatFagG/1/2/data
+    ?filter=EnhetID({fylke})_KaraktertypeID({type})_TidID({year})_EierformID(-10)_KjoennID(-10)
+    &radSti={path}
+```
+
+**Filters:**
+- `TidID` — school year (e.g. `202506` = 2024-25, `202606` = 2025-26)
+- `KaraktertypeID` — `1`=Standpunkt (final), `2`=Muntlig eksamen, `3`=Skriftlig eksamen
+- `EnhetID` — `-17`=Oslo, `-785`=Akershus (current), `-535`=Viken (2020-2023)
+- `EierformID` — `-10`=all, `KjoennID` — `-10`=all
+
+**`radSti` (row path) for school-level data:**
+- Oslo → `*.1.3.*.*` (fag.nasjonalt.Oslo.kommune.skole)
+- Akershus → `*.1.52.*.*`
+- Viken (2020-2023) → `*.1.46.*.*` (must filter to Akershus municipalities)
+
+**County code handling (same as Elevundersøkelsen):**
+- Akershus is under **Viken (-535, path 46)** for 2020-2023, and **Akershus (-785, path 52)** for 2023-24 onwards.
+- For Viken years, filter the results to the 19 Akershus municipalities (drop Buskerud/Østfold).
+
+**Data returned:** per school × subject × grade type, the **average grade** (`snittkarakter`, e.g. `4,1`). Over 40 subjects (Matematikk/Maths, Norsk, Engelsk, Naturfag, etc.). Years 2007-08 through 2025-26.
+
+**Implementation:** `scripts/ingest_karakterer.py` fetches 2021-2026 grades for Oslo + Akershus into `/bronze/karakterer/`.
 
 ---
 
@@ -450,41 +541,70 @@ Reference/geography data used to build the **area dimension** (county → munici
 
 # SUMMARY — DATA SOURCE MATRIX
 
-| User requirement | Data source | Availability | How to access |
-|------------------|-------------|--------------|---------------|
-| **School locations (map)** | NSR API | ✅ Clean REST API | `GET /v4/enhet/{orgnr}` → `Koordinat` |
-| **Number of students** | NSR API | ✅ Clean REST API | `GET /v4/enhet/{orgnr}` → `Elevtall` |
-| **Number of employees** | NSR API | ✅ Clean REST API | `GET /v4/enhet/{orgnr}` → `AntallAnsatte` |
-| **Bullying numbers** | Elevundersøkelsen statistikkbank | ✅ Clean REST API | Table 150 (GSK) / 153 (VGO), `AndelMobbet` |
-| **Learning environment/wellbeing** | Elevundersøkelsen statistikkbank | ✅ Clean REST API | Table 148 (GSK) / 152 (VGO), `SpoersmaalID` indicators |
-| **Grade levels offered** | NSR API | ✅ Clean REST API | `SkoletrinnGSFra/To`, `SkoletrinnVGSFra/To` |
-| **Average grades (karakterer)** | Skoleporten/Analysebrettet | ⚠️ Qlik-based, hard | Scrape Qlik or statistikkbank HTML |
-| **National test scores (school level)** | Skoleporten/Analysebrettet | ⚠️ Qlik-based, hard | Scrape Qlik |
-| **National test raw scores** | Nasjonale prøver CSVs | ⚠️ Anonymous, no school ID | CSV files, research only |
-| **Teacher competence (with/without studies)** | GSI / Analysebrettet | ⚠️ No clean API | Scrape Analysebrettet or use NSR `AntallAnsatte` proxy |
-| **County/municipality reference** | NXR fellestjeneste | ✅ | SSB Klass + Bring data |
+| User requirement | Data source | Availability | Status | How to access |
+|------------------|-------------|--------------|--------|---------------|
+| **School locations (map)** | NSR API | ✅ Clean REST API | ✅ Implemented | `GET /v4/enhet/{orgnr}` → `Koordinat` |
+| **Number of students** | NSR API | ✅ Clean REST API | ✅ Implemented | `GET /v4/enhet/{orgnr}` → `Elevtall` |
+| **Number of employees** | NSR API | ✅ Clean REST API | ✅ Implemented | `GET /v4/enhet/{orgnr}` → `AntallAnsatte` |
+| **Bullying numbers** | Elevundersøkelsen statistikkbank | ✅ Clean REST API | ✅ Implemented | Table 150 (GSK) / 153 (VGO), `AndelMobbet` |
+| **Violence/knives/fights** | Elevundersøkelsen statistikkbank | ✅ Clean REST API | ✅ Implemented | Table 149 (GSK), "Trygt miljø" theme, Q388 "angrepet med våpen" |
+| **Learning environment/wellbeing** | Elevundersøkelsen statistikkbank | ✅ Clean REST API | ⚠️ Not fetched | Table 148 (GSK) / 152 (VGO), `SpoersmaalID` indicators |
+| **Grade levels offered** | NSR API | ✅ Clean REST API | ✅ Implemented | `SkoletrinnGSFra/To`, `SkoletrinnVGSFra/To` |
+| **Average grades (karakterer)** | USS statistikkportalen API | ✅ REST API | ✅ Implemented | `GSK/ResultatFagG/1/2/data`, per school×subject |
+| **Grunnskolepoeng** | USS statistikkportalen API | ✅ REST API | ✅ Implemented | `GSK/ResultatG/1/1/data`, per school |
+| **National test scores (school level)** | USS statistikkportalen API | ✅ REST API | ✅ Implemented | `GSK/NasjonaleProever/1/1/data`, Regning/Lesing/Engelsk |
+| **National test raw scores** | Nasjonale prøver CSVs | ⚠️ Anonymous, no school ID | ⚠️ Research only | CSV files |
+| **Teacher competence (with/without studies)** | USS statistikkportalen API | ✅ REST API | ✅ Implemented | `GSK/GSI/2/1/data`, Q17 "andel godkjent utdanning" |
+| **County/municipality reference** | NXR fellestjeneste | ✅ | ✅ Implemented | SSB Klass + Bring data |
+
+**Key conclusion:** The **bullying, violence (knives/fights), grades, grunnskolepoeng, national tests, teacher competence, students, employees, and locations** are ALL implemented via clean REST APIs. The only remaining gap is **videregående (VGO)** data, which uses a different USS scheme. **Drugs are not available** in any of these sources (the student survey does not ask about drugs).
 
 ---
 
 # BRONZE LAYER IMPLEMENTATION PLAN
 
-## Directory structure to create
+## Directory structure (as built)
 ```
 /bronze/
   /nsr/
-    schools_oslo_akershus.json      # all schools (ErSkole=true) in fylke 03 + 32
-    school_details/*.json           # one file per school (full NsrEnhetApiModel)
-    skolekategorier.json            # reference
+    skole_fylke_mapping.json        # school ↔ county mapping (handles Viken/Akershus)
+    oslo_akershus_orgs.json         # 1973 school org numbers
   /elevundersokelsen/
-    mobbing_gs_*.csv                # Mobbing table 150, per year
-    indikator_gs_*.csv              # Indikator table 148, per year
-    mobbing_vgo_*.csv               # Mobbing table 153, per year
-    indikator_vgo_*.csv             # Indikator table 152, per year
-  /nasjonale_prover/
-    np_regning_5_trinn_2025.csv     # (research only — anonymous)
-    ...
+    gs_mobbing_*.json               # Mobbing table 150, per year (grunnskole)
+    gs_vold_*.json                  # Violence table 149, per year (grunnskole)
+  /karakterer/
+    oslo_{type}_{year}.json         # Grunnskole grades, Oslo, per type/year
+    akershus_{type}_{year}.json     # Grunnskole grades, Akershus, per type/year
+  /grunnskolepoeng/
+    oslo_{year}.json                # Average grunnskolepoeng, Oslo
+    akershus_{year}.json            # Average grunnskolepoeng, Akershus
+  /nasjonale_proever_skole/
+    oslo_{fag}_{year}.json          # National test results, Oslo, per subject/year
+    akershus_{fag}_{year}.json      # National test results, Akershus
+  /laerer_kompetanse/
+    oslo_{year}.json                # Share of teaching by competent teachers
+    akershus_{year}.json
   /geografi/
-    fylker_kommuner.json            # from NXR fellestjeneste
+    fylker.json                     # counties from SSB Klass
+    kommuner.json                   # municipalities from SSB Klass
+```
+
+## How to run the ingestion
+```bash
+# 1. Build the school↔county mapping (handles old Viken / new Akershus codes)
+python scripts/build_skole_fylke_mapping.py
+
+# 2. Fetch Elevundersøkelsen (bullying + violence) — incremental, skips existing files
+python scripts/ingest_elevundersokelsen.py
+
+# 3. Fetch Grunnskole grades (karakterer) from USS API — incremental
+python scripts/ingest_karakterer.py
+
+# 4. Fetch grunnskolepoeng + national tests + teacher competence from USS API
+python scripts/ingest_ressurser.py
+
+# 5. Fetch geography reference
+python scripts/ingest_geografi.py
 ```
 
 ## Recommended ingestion approach
@@ -534,6 +654,48 @@ OsloSchools/
 ├── silver/                ← (future) cleaned/joined parquet
 └── gold/                  ← (future) star schema for Power BI
 ```
+
+---
+
+# INCREMENTAL LOADING STRATEGY
+
+All ingestion scripts are designed to be **idempotent and incremental** — re-running them only fetches what is missing or changed. This is important for scheduled refreshes and for not hammering the APIs.
+
+| Source | Incremental mechanism |
+|--------|----------------------|
+| **NSR API** | Uses the built-in `GET /v4/enheter/endretetter?dato={last_run}` endpoint. On first run, fetches everything. On subsequent runs, computes the max `DatoEndret` from the existing summary file and fetches only units changed since then. Per-school detail files are skipped if their `DatoEndret` is unchanged. |
+| **Elevundersøkelsen** | Skips any `{skjema}_{table}_{year}.json` file that already exists on disk. Old school years never change, so once downloaded they are never re-fetched. New years (e.g. 2026-27) are picked up automatically when they appear in the `YEARS` list. |
+| **Nasjonale prøver** | Skips any CSV file that already exists. Historical test files are static. |
+| **Geografi** | Static reference data; fetch rarely. |
+
+**To force a full re-fetch** (e.g. after a schema change or bug fix), delete the relevant files in `/bronze/` and re-run the script.
+
+---
+
+# DATA STRUCTURE DECISION (Bronze = JSON, Silver/Gold = Parquet)
+
+## Bronze layer: raw JSON / CSV (as-is)
+- **Why:** The bronze layer is the **source of truth** — it stores exactly what the APIs return, with zero transformation. This lets you re-run silver/gold transformations with different logic without re-fetching from the network.
+- **Elevundersøkelsen + NSR** → the APIs return **JSON**, so we store JSON.
+- **Nasjonale prøver** → the source is **CSV**, so we store CSV.
+- **Geografi** → JSON from SSB Klass.
+
+## Silver layer: Parquet (cleaned + joined)
+- **Why:** Parquet is columnar, compressed, fast to query, and **natively readable by Power BI**.
+- This is where cleaning happens:
+  - Parse `AndelMobbet` from string `"12,1"` → numeric `12.1`
+  - Resolve `*` (suppressed/prikket values) → `NULL`
+  - Join `Organisasjonsnummer` to NSR school master data
+  - Convert school-year strings (`2022-23`) to proper date/period types
+- One Parquet file per fact/dimension table.
+
+## Gold layer: Parquet (star schema)
+- `dim_school`, `dim_date`, `dim_subject`, `dim_area`, `fact_bullying`, `fact_learning_env`, `fact_grades`, `fact_national_tests`
+- Ready for direct import into Power BI.
+
+## Why not a full data warehouse (SQL/Postgres/DuckDB)?
+- For a **Power BI dataset** scoped to Oslo+Akershus (~1300 schools), Parquet files are the simplest, most direct path — no server, no operational overhead.
+- **DuckDB** is a good optional addition if you later want: SQL querying, scheduled refresh, or a single-file warehouse. It reads Parquet directly, so it can be layered on top of the Silver/Gold Parquet without changing the pipeline.
 
 ---
 

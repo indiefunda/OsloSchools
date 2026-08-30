@@ -1,0 +1,2972 @@
+[
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Borgen ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "43456",
+    "snittkarakter": "3,6"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Hovedgården ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "43415",
+    "snittkarakter": "4,0"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Landøya ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "42382",
+    "snittkarakter": "4,2"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Norges Toppidrettsgymnas ungdomsskole Asker AS",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "43254",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Risenga ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "42407",
+    "snittkarakter": "4,4"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Røyken ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "42799",
+    "snittkarakter": "4,3"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Slemmestad ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "42338",
+    "snittkarakter": "3,4"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Solvang ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "43271",
+    "snittkarakter": "4,5"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Spikkestad ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "42947",
+    "snittkarakter": "4,0"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Sætre ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "42167",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Tofte ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "42510",
+    "snittkarakter": "3,9"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Torstad ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "42010",
+    "snittkarakter": "4,2"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Vollen ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "42913",
+    "snittkarakter": "4,1"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Aurskog-Høland kommune - Aursmoen skole",
+    "kommune": "Aurskog-Høland",
+    "kommunepath": "1936",
+    "skole_id": "42729",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Aurskog-Høland kommune - Bjørkelangen skole",
+    "kommune": "Aurskog-Høland",
+    "kommunepath": "1936",
+    "skole_id": "42006",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Aurskog-Høland kommune - Bråte skole",
+    "kommune": "Aurskog-Høland",
+    "kommunepath": "1936",
+    "skole_id": "42882",
+    "snittkarakter": "3,6"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Bekkestua skole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42700",
+    "snittkarakter": "4,2"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Bjørnegård skole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42833",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Bærum Alternative skole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42956",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Gjettum skole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42981",
+    "snittkarakter": "4,5"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Hauger skole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42453",
+    "snittkarakter": "4,2"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Hosletoppen skole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42809",
+    "snittkarakter": "4,3"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Hundsund ungdomsskole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42047",
+    "snittkarakter": "4,3"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Mølladammen ungdomsskole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42821",
+    "snittkarakter": "4,2"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Norges Realfagsungdomsskole Sandvika AS",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42757",
+    "snittkarakter": "5,2"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Norges Toppidrettsgymnas ungdomsskole Bærum AS",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42208",
+    "snittkarakter": "4,8"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Ramstad skole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42331",
+    "snittkarakter": "4,2"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Ringstabekk skole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42782",
+    "snittkarakter": "4,6"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Vøyenenga skole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42079",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Østerås skole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42160",
+    "snittkarakter": "4,1"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Feiring skole",
+    "kommune": "Eidsvoll",
+    "kommunepath": "1943",
+    "skole_id": "42572",
+    "snittkarakter": "3,9"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Råholt ungdomsskole",
+    "kommune": "Eidsvoll",
+    "kommunepath": "1943",
+    "skole_id": "43470",
+    "snittkarakter": "3,4"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Vilberg ungdomsskole",
+    "kommune": "Eidsvoll",
+    "kommunepath": "1943",
+    "skole_id": "42266",
+    "snittkarakter": "3,5"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Kirkebygden barne- og ungdomsskole",
+    "kommune": "Enebakk",
+    "kommunepath": "1933",
+    "skole_id": "42185",
+    "snittkarakter": "3,8"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Mjær ungdomsskole",
+    "kommune": "Enebakk",
+    "kommunepath": "1933",
+    "skole_id": "42296",
+    "snittkarakter": "3,6"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Dyrløkkeåsen ungdomsskole ",
+    "kommune": "Frogn",
+    "kommunepath": "1930",
+    "skole_id": "42859",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Seiersten ungdomsskole",
+    "kommune": "Frogn",
+    "kommunepath": "1930",
+    "skole_id": "43004",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Stiftelsen Soon sjøskole",
+    "kommune": "Frogn",
+    "kommunepath": "1930",
+    "skole_id": "42727",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Gjerdrum ungdomsskole",
+    "kommune": "Gjerdrum",
+    "kommunepath": "1938",
+    "skole_id": "43281",
+    "snittkarakter": "3,8"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Jevnaker ungdomsskole",
+    "kommune": "Jevnaker",
+    "kommunepath": "1941",
+    "skole_id": "42351",
+    "snittkarakter": "3,5"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Asak skole",
+    "kommune": "Lillestrøm",
+    "kommunepath": "1926",
+    "skole_id": "42489",
+    "snittkarakter": "3,8"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Bingsfoss ungdomsskole",
+    "kommune": "Lillestrøm",
+    "kommunepath": "1926",
+    "skole_id": "42053",
+    "snittkarakter": "3,8"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Bråtejordet skole",
+    "kommune": "Lillestrøm",
+    "kommunepath": "1926",
+    "skole_id": "41989",
+    "snittkarakter": "3,8"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Frogner skole",
+    "kommune": "Lillestrøm",
+    "kommunepath": "1926",
+    "skole_id": "42746",
+    "snittkarakter": "3,4"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Kjeller skole",
+    "kommune": "Lillestrøm",
+    "kommunepath": "1926",
+    "skole_id": "43094",
+    "snittkarakter": "4,3"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Oks friskole Sti",
+    "kommune": "Lillestrøm",
+    "kommunepath": "1926",
+    "skole_id": "42960",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Sophie Radich skole",
+    "kommune": "Lillestrøm",
+    "kommunepath": "1926",
+    "skole_id": "42265",
+    "snittkarakter": "4,1"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Stav skole",
+    "kommune": "Lillestrøm",
+    "kommunepath": "1926",
+    "skole_id": "43487",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Sten-Tærud skole",
+    "kommune": "Lillestrøm",
+    "kommunepath": "1926",
+    "skole_id": "43117",
+    "snittkarakter": "3,6"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Tæruddalen skole",
+    "kommune": "Lillestrøm",
+    "kommunepath": "1926",
+    "skole_id": "43080",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Østersund ungdomsskole",
+    "kommune": "Lillestrøm",
+    "kommunepath": "1926",
+    "skole_id": "42792",
+    "snittkarakter": "3,9"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Harestua skole",
+    "kommune": "Lunner",
+    "kommunepath": "1940",
+    "skole_id": "43172",
+    "snittkarakter": "4,1"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Lunner ungdomsskole",
+    "kommune": "Lunner",
+    "kommunepath": "1940",
+    "skole_id": "43362",
+    "snittkarakter": "3,5"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Fjellsrud skole",
+    "kommune": "Lørenskog",
+    "kommunepath": "1934",
+    "skole_id": "42797",
+    "snittkarakter": "3,8"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Hammer skole",
+    "kommune": "Lørenskog",
+    "kommunepath": "1934",
+    "skole_id": "42126",
+    "snittkarakter": "4,3"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Kjenn skole",
+    "kommune": "Lørenskog",
+    "kommunepath": "1934",
+    "skole_id": "42715",
+    "snittkarakter": "4,2"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Løkenåsen skole",
+    "kommune": "Lørenskog",
+    "kommunepath": "1934",
+    "skole_id": "43522",
+    "snittkarakter": "3,9"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Wang Romerike AS",
+    "kommune": "Lørenskog",
+    "kommunepath": "1934",
+    "skole_id": "43138",
+    "snittkarakter": "3,8"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Nannestad ungdomsskole",
+    "kommune": "Nannestad",
+    "kommunepath": "1942",
+    "skole_id": "43164",
+    "snittkarakter": "3,3"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Hoppensprett Akademiet Brårud AS",
+    "kommune": "Nes",
+    "kommunepath": "1937",
+    "skole_id": "43983",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Runni ungdomsskole",
+    "kommune": "Nes",
+    "kommunepath": "1937",
+    "skole_id": "43939",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Vormsund ungdomsskole",
+    "kommune": "Nes",
+    "kommunepath": "1937",
+    "skole_id": "43639",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Alværn ungdomsskole",
+    "kommune": "Nesodden",
+    "kommunepath": "1929",
+    "skole_id": "43598",
+    "snittkarakter": "4,1"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Bakkeløkka ungdomsskole",
+    "kommune": "Nesodden",
+    "kommunepath": "1929",
+    "skole_id": "42618",
+    "snittkarakter": "4,2"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Tangenåsen ungdomsskole",
+    "kommune": "Nesodden",
+    "kommunepath": "1929",
+    "skole_id": "42885",
+    "snittkarakter": "4,6"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Hakadal ungdomsskole",
+    "kommune": "Nittedal",
+    "kommunepath": "1939",
+    "skole_id": "42775",
+    "snittkarakter": "3,6"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Li skole",
+    "kommune": "Nittedal",
+    "kommunepath": "1939",
+    "skole_id": "42502",
+    "snittkarakter": "3,8"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Nittedal ungdomsskole",
+    "kommune": "Nittedal",
+    "kommunepath": "1939",
+    "skole_id": "42623",
+    "snittkarakter": "3,9"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Fløysbonn ungdomsskole",
+    "kommune": "Nordre Follo",
+    "kommunepath": "1927",
+    "skole_id": "42005",
+    "snittkarakter": "3,8"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Flåtestad ungdomsskole",
+    "kommune": "Nordre Follo",
+    "kommunepath": "1927",
+    "skole_id": "42256",
+    "snittkarakter": "4,3"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Haugjordet ungdomsskole",
+    "kommune": "Nordre Follo",
+    "kommunepath": "1927",
+    "skole_id": "42941",
+    "snittkarakter": "3,9"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Hellerasten ungdomsskole",
+    "kommune": "Nordre Follo",
+    "kommunepath": "1927",
+    "skole_id": "43368",
+    "snittkarakter": "4,6"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Ingieråsen ungdomsskole",
+    "kommune": "Nordre Follo",
+    "kommunepath": "1927",
+    "skole_id": "43417",
+    "snittkarakter": "4,5"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Kråkstad skole",
+    "kommune": "Nordre Follo",
+    "kommunepath": "1927",
+    "skole_id": "42928",
+    "snittkarakter": "4,0"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Magasinparken ungdomsskole ",
+    "kommune": "Nordre Follo",
+    "kommunepath": "1927",
+    "skole_id": "43396",
+    "snittkarakter": "3,9"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Siggerud skole",
+    "kommune": "Nordre Follo",
+    "kommunepath": "1927",
+    "skole_id": "42850",
+    "snittkarakter": "3,3"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Marikollen ungdomsskole",
+    "kommune": "Rælingen",
+    "kommunepath": "1935",
+    "skole_id": "42789",
+    "snittkarakter": "4,0"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Sandbekken ungdomsskole og oppvekstsenter",
+    "kommune": "Rælingen",
+    "kommunepath": "1935",
+    "skole_id": "42291",
+    "snittkarakter": "3,9"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Allergot ungdomsskole",
+    "kommune": "Ullensaker",
+    "kommunepath": "1928",
+    "skole_id": "42282",
+    "snittkarakter": "3,5"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Gystadmarka ungdomsskole",
+    "kommune": "Ullensaker",
+    "kommunepath": "1928",
+    "skole_id": "42842",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Hoppensprett Akademiet AS avd ungdomsskole ",
+    "kommune": "Ullensaker",
+    "kommunepath": "1928",
+    "skole_id": "42359",
+    "snittkarakter": "3,8"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Nordby ungdomsskole",
+    "kommune": "Ullensaker",
+    "kommunepath": "1928",
+    "skole_id": "42857",
+    "snittkarakter": "3,5"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Vesong ungdomsskole",
+    "kommune": "Ullensaker",
+    "kommunepath": "1928",
+    "skole_id": "43246",
+    "snittkarakter": "3,2"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Grevlingen skole",
+    "kommune": "Vestby",
+    "kommunepath": "1931",
+    "skole_id": "42666",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Vestby ungdomsskole",
+    "kommune": "Vestby",
+    "kommunepath": "1931",
+    "skole_id": "42628",
+    "snittkarakter": "3,8"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Nordbytun ungdomsskole",
+    "kommune": "Ås",
+    "kommunepath": "1932",
+    "skole_id": "42685",
+    "snittkarakter": "3,4"
+  },
+  {
+    "fag_id": "31650",
+    "fag_navn": "Engelsk 10. årstrinn",
+    "skole_navn": "Ås ungdomsskole",
+    "kommune": "Ås",
+    "kommunepath": "1932",
+    "skole_id": "43448",
+    "snittkarakter": "3,8"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Borgen ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "43456",
+    "snittkarakter": "4,0"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Hovedgården ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "43415",
+    "snittkarakter": "3,8"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Landøya ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "42382",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Risenga ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "42407",
+    "snittkarakter": "4,1"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Røyken ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "42799",
+    "snittkarakter": "3,4"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Slemmestad ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "42338",
+    "snittkarakter": "2,7"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Solvang ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "43271",
+    "snittkarakter": "4,2"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Spikkestad ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "42947",
+    "snittkarakter": "3,6"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Sætre ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "42167",
+    "snittkarakter": "3,6"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Tofte ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "42510",
+    "snittkarakter": "3,1"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Torstad ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "42010",
+    "snittkarakter": "4,2"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Vollen ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "42913",
+    "snittkarakter": "4,0"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Aurskog-Høland kommune - Aursmoen skole",
+    "kommune": "Aurskog-Høland",
+    "kommunepath": "1936",
+    "skole_id": "42729",
+    "snittkarakter": "3,2"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Aurskog-Høland kommune - Bjørkelangen skole",
+    "kommune": "Aurskog-Høland",
+    "kommunepath": "1936",
+    "skole_id": "42006",
+    "snittkarakter": "3,5"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Aurskog-Høland kommune - Bråte skole",
+    "kommune": "Aurskog-Høland",
+    "kommunepath": "1936",
+    "skole_id": "42882",
+    "snittkarakter": "2,7"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Bekkestua skole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42700",
+    "snittkarakter": "4,2"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Bjørnegård skole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42833",
+    "snittkarakter": "4,0"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Eineåsen skole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42473",
+    "snittkarakter": "2,6"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Gjettum skole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42981",
+    "snittkarakter": "3,8"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Hauger skole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42453",
+    "snittkarakter": "3,6"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Hosletoppen skole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42809",
+    "snittkarakter": "4,3"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Hundsund ungdomsskole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42047",
+    "snittkarakter": "4,2"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Mølladammen ungdomsskole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42821",
+    "snittkarakter": "4,0"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Norges Realfagsungdomsskole Sandvika AS",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42757",
+    "snittkarakter": "5,6"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Norges Toppidrettsgymnas ungdomsskole Bærum AS",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42208",
+    "snittkarakter": "4,1"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Ramstad skole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42331",
+    "snittkarakter": "3,9"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Ringstabekk skole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42782",
+    "snittkarakter": "3,9"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Vøyenenga skole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42079",
+    "snittkarakter": "3,3"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Østerås skole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42160",
+    "snittkarakter": "4,4"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Råholt ungdomsskole",
+    "kommune": "Eidsvoll",
+    "kommunepath": "1943",
+    "skole_id": "43470",
+    "snittkarakter": "3,0"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Vilberg ungdomsskole",
+    "kommune": "Eidsvoll",
+    "kommunepath": "1943",
+    "skole_id": "42266",
+    "snittkarakter": "2,8"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Kirkebygden barne- og ungdomsskole",
+    "kommune": "Enebakk",
+    "kommunepath": "1933",
+    "skole_id": "42185",
+    "snittkarakter": "3,4"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Mjær ungdomsskole",
+    "kommune": "Enebakk",
+    "kommunepath": "1933",
+    "skole_id": "42296",
+    "snittkarakter": "3,2"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Dyrløkkeåsen ungdomsskole ",
+    "kommune": "Frogn",
+    "kommunepath": "1930",
+    "skole_id": "42859",
+    "snittkarakter": "3,3"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Seiersten ungdomsskole",
+    "kommune": "Frogn",
+    "kommunepath": "1930",
+    "skole_id": "43004",
+    "snittkarakter": "3,6"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Gjerdrum ungdomsskole",
+    "kommune": "Gjerdrum",
+    "kommunepath": "1938",
+    "skole_id": "43281",
+    "snittkarakter": "3,8"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Jevnaker ungdomsskole",
+    "kommune": "Jevnaker",
+    "kommunepath": "1941",
+    "skole_id": "42351",
+    "snittkarakter": "2,6"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Bingsfoss ungdomsskole",
+    "kommune": "Lillestrøm",
+    "kommunepath": "1926",
+    "skole_id": "42053",
+    "snittkarakter": "3,1"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Bråtejordet skole",
+    "kommune": "Lillestrøm",
+    "kommunepath": "1926",
+    "skole_id": "41989",
+    "snittkarakter": "3,9"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Frogner skole",
+    "kommune": "Lillestrøm",
+    "kommunepath": "1926",
+    "skole_id": "42746",
+    "snittkarakter": "3,4"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Kjeller skole",
+    "kommune": "Lillestrøm",
+    "kommunepath": "1926",
+    "skole_id": "43094",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Sophie Radich skole",
+    "kommune": "Lillestrøm",
+    "kommunepath": "1926",
+    "skole_id": "42265",
+    "snittkarakter": "3,6"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Stav skole",
+    "kommune": "Lillestrøm",
+    "kommunepath": "1926",
+    "skole_id": "43487",
+    "snittkarakter": "3,4"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Tæruddalen skole",
+    "kommune": "Lillestrøm",
+    "kommunepath": "1926",
+    "skole_id": "43080",
+    "snittkarakter": "3,2"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Østersund ungdomsskole",
+    "kommune": "Lillestrøm",
+    "kommunepath": "1926",
+    "skole_id": "42792",
+    "snittkarakter": "3,4"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Harestua skole",
+    "kommune": "Lunner",
+    "kommunepath": "1940",
+    "skole_id": "43172",
+    "snittkarakter": "3,1"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Lunner ungdomsskole",
+    "kommune": "Lunner",
+    "kommunepath": "1940",
+    "skole_id": "43362",
+    "snittkarakter": "3,9"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Fjellsrud skole",
+    "kommune": "Lørenskog",
+    "kommunepath": "1934",
+    "skole_id": "42797",
+    "snittkarakter": "3,4"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Hammer skole",
+    "kommune": "Lørenskog",
+    "kommunepath": "1934",
+    "skole_id": "42126",
+    "snittkarakter": "3,1"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Kjenn skole",
+    "kommune": "Lørenskog",
+    "kommunepath": "1934",
+    "skole_id": "42715",
+    "snittkarakter": "3,4"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Løkenåsen skole",
+    "kommune": "Lørenskog",
+    "kommunepath": "1934",
+    "skole_id": "43522",
+    "snittkarakter": "3,8"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Lørenskog friskole",
+    "kommune": "Lørenskog",
+    "kommunepath": "1934",
+    "skole_id": "43153",
+    "snittkarakter": "4,0"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Wang Romerike AS",
+    "kommune": "Lørenskog",
+    "kommunepath": "1934",
+    "skole_id": "43138",
+    "snittkarakter": "4,0"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Nannestad ungdomsskole",
+    "kommune": "Nannestad",
+    "kommunepath": "1942",
+    "skole_id": "43164",
+    "snittkarakter": "3,0"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Runni ungdomsskole",
+    "kommune": "Nes",
+    "kommunepath": "1937",
+    "skole_id": "43939",
+    "snittkarakter": "2,9"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Vormsund ungdomsskole",
+    "kommune": "Nes",
+    "kommunepath": "1937",
+    "skole_id": "43639",
+    "snittkarakter": "2,7"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Alværn ungdomsskole",
+    "kommune": "Nesodden",
+    "kommunepath": "1929",
+    "skole_id": "43598",
+    "snittkarakter": "3,5"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Bakkeløkka ungdomsskole",
+    "kommune": "Nesodden",
+    "kommunepath": "1929",
+    "skole_id": "42618",
+    "snittkarakter": "2,9"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Tangenåsen ungdomsskole",
+    "kommune": "Nesodden",
+    "kommunepath": "1929",
+    "skole_id": "42885",
+    "snittkarakter": "4,1"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Hakadal ungdomsskole",
+    "kommune": "Nittedal",
+    "kommunepath": "1939",
+    "skole_id": "42775",
+    "snittkarakter": "3,2"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Li skole",
+    "kommune": "Nittedal",
+    "kommunepath": "1939",
+    "skole_id": "42502",
+    "snittkarakter": "3,3"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Nittedal ungdomsskole",
+    "kommune": "Nittedal",
+    "kommunepath": "1939",
+    "skole_id": "42623",
+    "snittkarakter": "3,9"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Fløysbonn ungdomsskole",
+    "kommune": "Nordre Follo",
+    "kommunepath": "1927",
+    "skole_id": "42005",
+    "snittkarakter": "3,8"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Flåtestad ungdomsskole",
+    "kommune": "Nordre Follo",
+    "kommunepath": "1927",
+    "skole_id": "42256",
+    "snittkarakter": "3,8"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Haugjordet ungdomsskole",
+    "kommune": "Nordre Follo",
+    "kommunepath": "1927",
+    "skole_id": "42941",
+    "snittkarakter": "4,0"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Hellerasten ungdomsskole",
+    "kommune": "Nordre Follo",
+    "kommunepath": "1927",
+    "skole_id": "43368",
+    "snittkarakter": "3,5"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Ingieråsen ungdomsskole",
+    "kommune": "Nordre Follo",
+    "kommunepath": "1927",
+    "skole_id": "43417",
+    "snittkarakter": "4,2"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Kråkstad skole",
+    "kommune": "Nordre Follo",
+    "kommunepath": "1927",
+    "skole_id": "42928",
+    "snittkarakter": "4,6"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Magasinparken ungdomsskole ",
+    "kommune": "Nordre Follo",
+    "kommunepath": "1927",
+    "skole_id": "43396",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Siggerud skole",
+    "kommune": "Nordre Follo",
+    "kommunepath": "1927",
+    "skole_id": "42850",
+    "snittkarakter": "3,2"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Marikollen ungdomsskole",
+    "kommune": "Rælingen",
+    "kommunepath": "1935",
+    "skole_id": "42789",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Sandbekken ungdomsskole og oppvekstsenter",
+    "kommune": "Rælingen",
+    "kommunepath": "1935",
+    "skole_id": "42291",
+    "snittkarakter": "3,5"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Allergot ungdomsskole",
+    "kommune": "Ullensaker",
+    "kommunepath": "1928",
+    "skole_id": "42282",
+    "snittkarakter": "2,8"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Gystadmarka ungdomsskole",
+    "kommune": "Ullensaker",
+    "kommunepath": "1928",
+    "skole_id": "42842",
+    "snittkarakter": "3,0"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Hoppensprett Akademiet AS avd ungdomsskole ",
+    "kommune": "Ullensaker",
+    "kommunepath": "1928",
+    "skole_id": "42359",
+    "snittkarakter": "2,9"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Nordby ungdomsskole",
+    "kommune": "Ullensaker",
+    "kommunepath": "1928",
+    "skole_id": "42857",
+    "snittkarakter": "2,7"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Vesong ungdomsskole",
+    "kommune": "Ullensaker",
+    "kommunepath": "1928",
+    "skole_id": "43246",
+    "snittkarakter": "3,3"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Grevlingen skole",
+    "kommune": "Vestby",
+    "kommunepath": "1931",
+    "skole_id": "42666",
+    "snittkarakter": "3,5"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Vestby ungdomsskole",
+    "kommune": "Vestby",
+    "kommunepath": "1931",
+    "skole_id": "42628",
+    "snittkarakter": "2,8"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Nordbytun ungdomsskole",
+    "kommune": "Ås",
+    "kommunepath": "1932",
+    "skole_id": "42685",
+    "snittkarakter": "3,6"
+  },
+  {
+    "fag_id": "31663",
+    "fag_navn": "Matematikk 10. årstrinn",
+    "skole_navn": "Ås ungdomsskole",
+    "kommune": "Ås",
+    "kommunepath": "1932",
+    "skole_id": "43448",
+    "snittkarakter": "4,3"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Borgen ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "43456",
+    "snittkarakter": "3,0"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Hovedgården ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "43415",
+    "snittkarakter": "3,4"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Landøya ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "42382",
+    "snittkarakter": "4,0"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Risenga ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "42407",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Røyken ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "42799",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Slemmestad ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "42338",
+    "snittkarakter": "4,0"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Solvang ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "43271",
+    "snittkarakter": "4,3"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Spikkestad ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "42947",
+    "snittkarakter": "3,9"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Sætre ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "42167",
+    "snittkarakter": "3,0"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Tofte ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "42510",
+    "snittkarakter": "2,8"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Torstad ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "42010",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Vollen ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "42913",
+    "snittkarakter": "4,0"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Aurskog-Høland kommune - Aursmoen skole",
+    "kommune": "Aurskog-Høland",
+    "kommunepath": "1936",
+    "skole_id": "42729",
+    "snittkarakter": "3,6"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Aurskog-Høland kommune - Bjørkelangen skole",
+    "kommune": "Aurskog-Høland",
+    "kommunepath": "1936",
+    "skole_id": "42006",
+    "snittkarakter": "3,0"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Aurskog-Høland kommune - Bråte skole",
+    "kommune": "Aurskog-Høland",
+    "kommunepath": "1936",
+    "skole_id": "42882",
+    "snittkarakter": "3,1"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Bekkestua skole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42700",
+    "snittkarakter": "3,9"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Bjørnegård skole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42833",
+    "snittkarakter": "3,8"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Eineåsen skole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42473",
+    "snittkarakter": "3,2"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Gjettum skole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42981",
+    "snittkarakter": "3,8"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Hauger skole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42453",
+    "snittkarakter": "3,4"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Hosletoppen skole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42809",
+    "snittkarakter": "4,1"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Hundsund ungdomsskole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42047",
+    "snittkarakter": "4,1"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Mølladammen ungdomsskole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42821",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Norges Realfagsungdomsskole Sandvika AS",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42757",
+    "snittkarakter": "4,3"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Norges Toppidrettsgymnas ungdomsskole Bærum AS",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42208",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Ramstad skole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42331",
+    "snittkarakter": "3,6"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Ringstabekk skole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42782",
+    "snittkarakter": "4,2"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Vøyenenga skole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42079",
+    "snittkarakter": "3,4"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Østerås skole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42160",
+    "snittkarakter": "3,8"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Råholt ungdomsskole",
+    "kommune": "Eidsvoll",
+    "kommunepath": "1943",
+    "skole_id": "43470",
+    "snittkarakter": "3,3"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Vilberg ungdomsskole",
+    "kommune": "Eidsvoll",
+    "kommunepath": "1943",
+    "skole_id": "42266",
+    "snittkarakter": "3,3"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Kirkebygden barne- og ungdomsskole",
+    "kommune": "Enebakk",
+    "kommunepath": "1933",
+    "skole_id": "42185",
+    "snittkarakter": "3,1"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Mjær ungdomsskole",
+    "kommune": "Enebakk",
+    "kommunepath": "1933",
+    "skole_id": "42296",
+    "snittkarakter": "3,1"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Dyrløkkeåsen ungdomsskole ",
+    "kommune": "Frogn",
+    "kommunepath": "1930",
+    "skole_id": "42859",
+    "snittkarakter": "3,5"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Seiersten ungdomsskole",
+    "kommune": "Frogn",
+    "kommunepath": "1930",
+    "skole_id": "43004",
+    "snittkarakter": "3,5"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Gjerdrum ungdomsskole",
+    "kommune": "Gjerdrum",
+    "kommunepath": "1938",
+    "skole_id": "43281",
+    "snittkarakter": "3,4"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Hurdal skole og kultursenter avd skole",
+    "kommune": "Hurdal",
+    "kommunepath": "1944",
+    "skole_id": "42650",
+    "snittkarakter": "2,9"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Jevnaker ungdomsskole",
+    "kommune": "Jevnaker",
+    "kommunepath": "1941",
+    "skole_id": "42351",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Bingsfoss ungdomsskole",
+    "kommune": "Lillestrøm",
+    "kommunepath": "1926",
+    "skole_id": "42053",
+    "snittkarakter": "3,3"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Bråtejordet skole",
+    "kommune": "Lillestrøm",
+    "kommunepath": "1926",
+    "skole_id": "41989",
+    "snittkarakter": "3,2"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Frogner skole",
+    "kommune": "Lillestrøm",
+    "kommunepath": "1926",
+    "skole_id": "42746",
+    "snittkarakter": "3,2"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Kjeller skole",
+    "kommune": "Lillestrøm",
+    "kommunepath": "1926",
+    "skole_id": "43094",
+    "snittkarakter": "3,8"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Sophie Radich skole",
+    "kommune": "Lillestrøm",
+    "kommunepath": "1926",
+    "skole_id": "42265",
+    "snittkarakter": "3,5"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Stav skole",
+    "kommune": "Lillestrøm",
+    "kommunepath": "1926",
+    "skole_id": "43487",
+    "snittkarakter": "3,3"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Sten-Tærud skole",
+    "kommune": "Lillestrøm",
+    "kommunepath": "1926",
+    "skole_id": "43117",
+    "snittkarakter": "3,6"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Tæruddalen skole",
+    "kommune": "Lillestrøm",
+    "kommunepath": "1926",
+    "skole_id": "43080",
+    "snittkarakter": "3,4"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Østersund ungdomsskole",
+    "kommune": "Lillestrøm",
+    "kommunepath": "1926",
+    "skole_id": "42792",
+    "snittkarakter": "3,5"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Harestua skole",
+    "kommune": "Lunner",
+    "kommunepath": "1940",
+    "skole_id": "43172",
+    "snittkarakter": "3,9"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Lunner ungdomsskole",
+    "kommune": "Lunner",
+    "kommunepath": "1940",
+    "skole_id": "43362",
+    "snittkarakter": "2,9"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Fjellsrud skole",
+    "kommune": "Lørenskog",
+    "kommunepath": "1934",
+    "skole_id": "42797",
+    "snittkarakter": "3,2"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Hammer skole",
+    "kommune": "Lørenskog",
+    "kommunepath": "1934",
+    "skole_id": "42126",
+    "snittkarakter": "3,9"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Kjenn skole",
+    "kommune": "Lørenskog",
+    "kommunepath": "1934",
+    "skole_id": "42715",
+    "snittkarakter": "3,5"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Løkenåsen skole",
+    "kommune": "Lørenskog",
+    "kommunepath": "1934",
+    "skole_id": "43522",
+    "snittkarakter": "3,6"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Lørenskog friskole",
+    "kommune": "Lørenskog",
+    "kommunepath": "1934",
+    "skole_id": "43153",
+    "snittkarakter": "3,8"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Nannestad ungdomsskole",
+    "kommune": "Nannestad",
+    "kommunepath": "1942",
+    "skole_id": "43164",
+    "snittkarakter": "3,3"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Runni ungdomsskole",
+    "kommune": "Nes",
+    "kommunepath": "1937",
+    "skole_id": "43939",
+    "snittkarakter": "3,2"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Vormsund ungdomsskole",
+    "kommune": "Nes",
+    "kommunepath": "1937",
+    "skole_id": "43639",
+    "snittkarakter": "3,2"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Alværn ungdomsskole",
+    "kommune": "Nesodden",
+    "kommunepath": "1929",
+    "skole_id": "43598",
+    "snittkarakter": "3,3"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Bakkeløkka ungdomsskole",
+    "kommune": "Nesodden",
+    "kommunepath": "1929",
+    "skole_id": "42618",
+    "snittkarakter": "3,0"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Tangenåsen ungdomsskole",
+    "kommune": "Nesodden",
+    "kommunepath": "1929",
+    "skole_id": "42885",
+    "snittkarakter": "4,1"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Hakadal ungdomsskole",
+    "kommune": "Nittedal",
+    "kommunepath": "1939",
+    "skole_id": "42775",
+    "snittkarakter": "3,5"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Li skole",
+    "kommune": "Nittedal",
+    "kommunepath": "1939",
+    "skole_id": "42502",
+    "snittkarakter": "3,5"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Nittedal ungdomsskole",
+    "kommune": "Nittedal",
+    "kommunepath": "1939",
+    "skole_id": "42623",
+    "snittkarakter": "4,1"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Fløysbonn ungdomsskole",
+    "kommune": "Nordre Follo",
+    "kommunepath": "1927",
+    "skole_id": "42005",
+    "snittkarakter": "3,6"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Flåtestad ungdomsskole",
+    "kommune": "Nordre Follo",
+    "kommunepath": "1927",
+    "skole_id": "42256",
+    "snittkarakter": "4,0"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Haugjordet ungdomsskole",
+    "kommune": "Nordre Follo",
+    "kommunepath": "1927",
+    "skole_id": "42941",
+    "snittkarakter": "3,9"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Hellerasten ungdomsskole",
+    "kommune": "Nordre Follo",
+    "kommunepath": "1927",
+    "skole_id": "43368",
+    "snittkarakter": "3,5"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Ingieråsen ungdomsskole",
+    "kommune": "Nordre Follo",
+    "kommunepath": "1927",
+    "skole_id": "43417",
+    "snittkarakter": "3,8"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Magasinparken ungdomsskole ",
+    "kommune": "Nordre Follo",
+    "kommunepath": "1927",
+    "skole_id": "43396",
+    "snittkarakter": "3,8"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Siggerud skole",
+    "kommune": "Nordre Follo",
+    "kommunepath": "1927",
+    "skole_id": "42850",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Marikollen ungdomsskole",
+    "kommune": "Rælingen",
+    "kommunepath": "1935",
+    "skole_id": "42789",
+    "snittkarakter": "3,6"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Sandbekken ungdomsskole og oppvekstsenter",
+    "kommune": "Rælingen",
+    "kommunepath": "1935",
+    "skole_id": "42291",
+    "snittkarakter": "3,3"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Allergot ungdomsskole",
+    "kommune": "Ullensaker",
+    "kommunepath": "1928",
+    "skole_id": "42282",
+    "snittkarakter": "3,2"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Gystadmarka ungdomsskole",
+    "kommune": "Ullensaker",
+    "kommunepath": "1928",
+    "skole_id": "42842",
+    "snittkarakter": "3,2"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Hoppensprett Akademiet AS avd ungdomsskole ",
+    "kommune": "Ullensaker",
+    "kommunepath": "1928",
+    "skole_id": "42359",
+    "snittkarakter": "3,3"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Nordby ungdomsskole",
+    "kommune": "Ullensaker",
+    "kommunepath": "1928",
+    "skole_id": "42857",
+    "snittkarakter": "2,8"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Vesong ungdomsskole",
+    "kommune": "Ullensaker",
+    "kommunepath": "1928",
+    "skole_id": "43246",
+    "snittkarakter": "3,5"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Grevlingen skole",
+    "kommune": "Vestby",
+    "kommunepath": "1931",
+    "skole_id": "42666",
+    "snittkarakter": "3,4"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Vestby ungdomsskole",
+    "kommune": "Vestby",
+    "kommunepath": "1931",
+    "skole_id": "42628",
+    "snittkarakter": "2,7"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Nordbytun ungdomsskole",
+    "kommune": "Ås",
+    "kommunepath": "1932",
+    "skole_id": "42685",
+    "snittkarakter": "3,3"
+  },
+  {
+    "fag_id": "31670",
+    "fag_navn": "Norsk hovedmål 10. årstrinn, skriftlig",
+    "skole_navn": "Ås ungdomsskole",
+    "kommune": "Ås",
+    "kommunepath": "1932",
+    "skole_id": "43448",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Borgen ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "43456",
+    "snittkarakter": "3,5"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Hovedgården ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "43415",
+    "snittkarakter": "3,3"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Landøya ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "42382",
+    "snittkarakter": "3,3"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Risenga ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "42407",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Røyken ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "42799",
+    "snittkarakter": "3,5"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Slemmestad ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "42338",
+    "snittkarakter": "3,0"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Solvang ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "43271",
+    "snittkarakter": "4,0"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Spikkestad ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "42947",
+    "snittkarakter": "3,6"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Sætre ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "42167",
+    "snittkarakter": "3,5"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Tofte ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "42510",
+    "snittkarakter": "2,7"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Torstad ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "42010",
+    "snittkarakter": "3,8"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Vollen ungdomsskole",
+    "kommune": "Asker",
+    "kommunepath": "1925",
+    "skole_id": "42913",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Aurskog-Høland kommune - Aursmoen skole",
+    "kommune": "Aurskog-Høland",
+    "kommunepath": "1936",
+    "skole_id": "42729",
+    "snittkarakter": "3,2"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Aurskog-Høland kommune - Bjørkelangen skole",
+    "kommune": "Aurskog-Høland",
+    "kommunepath": "1936",
+    "skole_id": "42006",
+    "snittkarakter": "2,7"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Aurskog-Høland kommune - Bråte skole",
+    "kommune": "Aurskog-Høland",
+    "kommunepath": "1936",
+    "skole_id": "42882",
+    "snittkarakter": "2,9"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Bekkestua skole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42700",
+    "snittkarakter": "3,8"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Bjørnegård skole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42833",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Eineåsen skole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42473",
+    "snittkarakter": "2,6"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Gjettum skole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42981",
+    "snittkarakter": "3,5"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Hauger skole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42453",
+    "snittkarakter": "3,6"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Hosletoppen skole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42809",
+    "snittkarakter": "3,9"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Hundsund ungdomsskole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42047",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Mølladammen ungdomsskole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42821",
+    "snittkarakter": "3,3"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Norges Realfagsungdomsskole Sandvika AS",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42757",
+    "snittkarakter": "4,1"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Norges Toppidrettsgymnas ungdomsskole Bærum AS",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42208",
+    "snittkarakter": "3,3"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Ramstad skole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42331",
+    "snittkarakter": "3,8"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Ringstabekk skole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42782",
+    "snittkarakter": "3,4"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Vøyenenga skole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42079",
+    "snittkarakter": "3,0"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Østerås skole",
+    "kommune": "Bærum",
+    "kommunepath": "1924",
+    "skole_id": "42160",
+    "snittkarakter": "3,9"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Råholt ungdomsskole",
+    "kommune": "Eidsvoll",
+    "kommunepath": "1943",
+    "skole_id": "43470",
+    "snittkarakter": "3,3"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Vilberg ungdomsskole",
+    "kommune": "Eidsvoll",
+    "kommunepath": "1943",
+    "skole_id": "42266",
+    "snittkarakter": "2,7"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Kirkebygden barne- og ungdomsskole",
+    "kommune": "Enebakk",
+    "kommunepath": "1933",
+    "skole_id": "42185",
+    "snittkarakter": "3,0"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Mjær ungdomsskole",
+    "kommune": "Enebakk",
+    "kommunepath": "1933",
+    "skole_id": "42296",
+    "snittkarakter": "2,8"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Dyrløkkeåsen ungdomsskole ",
+    "kommune": "Frogn",
+    "kommunepath": "1930",
+    "skole_id": "42859",
+    "snittkarakter": "3,6"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Seiersten ungdomsskole",
+    "kommune": "Frogn",
+    "kommunepath": "1930",
+    "skole_id": "43004",
+    "snittkarakter": "3,1"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Gjerdrum ungdomsskole",
+    "kommune": "Gjerdrum",
+    "kommunepath": "1938",
+    "skole_id": "43281",
+    "snittkarakter": "3,2"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Hurdal skole og kultursenter avd skole",
+    "kommune": "Hurdal",
+    "kommunepath": "1944",
+    "skole_id": "42650",
+    "snittkarakter": "2,6"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Jevnaker ungdomsskole",
+    "kommune": "Jevnaker",
+    "kommunepath": "1941",
+    "skole_id": "42351",
+    "snittkarakter": "3,4"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Bingsfoss ungdomsskole",
+    "kommune": "Lillestrøm",
+    "kommunepath": "1926",
+    "skole_id": "42053",
+    "snittkarakter": "2,8"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Bråtejordet skole",
+    "kommune": "Lillestrøm",
+    "kommunepath": "1926",
+    "skole_id": "41989",
+    "snittkarakter": "3,2"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Frogner skole",
+    "kommune": "Lillestrøm",
+    "kommunepath": "1926",
+    "skole_id": "42746",
+    "snittkarakter": "3,1"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Kjeller skole",
+    "kommune": "Lillestrøm",
+    "kommunepath": "1926",
+    "skole_id": "43094",
+    "snittkarakter": "3,5"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Sophie Radich skole",
+    "kommune": "Lillestrøm",
+    "kommunepath": "1926",
+    "skole_id": "42265",
+    "snittkarakter": "3,4"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Stav skole",
+    "kommune": "Lillestrøm",
+    "kommunepath": "1926",
+    "skole_id": "43487",
+    "snittkarakter": "3,4"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Sten-Tærud skole",
+    "kommune": "Lillestrøm",
+    "kommunepath": "1926",
+    "skole_id": "43117",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Tæruddalen skole",
+    "kommune": "Lillestrøm",
+    "kommunepath": "1926",
+    "skole_id": "43080",
+    "snittkarakter": "3,4"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Østersund ungdomsskole",
+    "kommune": "Lillestrøm",
+    "kommunepath": "1926",
+    "skole_id": "42792",
+    "snittkarakter": "3,5"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Harestua skole",
+    "kommune": "Lunner",
+    "kommunepath": "1940",
+    "skole_id": "43172",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Lunner ungdomsskole",
+    "kommune": "Lunner",
+    "kommunepath": "1940",
+    "skole_id": "43362",
+    "snittkarakter": "2,5"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Fjellsrud skole",
+    "kommune": "Lørenskog",
+    "kommunepath": "1934",
+    "skole_id": "42797",
+    "snittkarakter": "3,0"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Hammer skole",
+    "kommune": "Lørenskog",
+    "kommunepath": "1934",
+    "skole_id": "42126",
+    "snittkarakter": "3,3"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Kjenn skole",
+    "kommune": "Lørenskog",
+    "kommunepath": "1934",
+    "skole_id": "42715",
+    "snittkarakter": "3,1"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Løkenåsen skole",
+    "kommune": "Lørenskog",
+    "kommunepath": "1934",
+    "skole_id": "43522",
+    "snittkarakter": "3,4"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Lørenskog friskole",
+    "kommune": "Lørenskog",
+    "kommunepath": "1934",
+    "skole_id": "43153",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Nannestad ungdomsskole",
+    "kommune": "Nannestad",
+    "kommunepath": "1942",
+    "skole_id": "43164",
+    "snittkarakter": "3,0"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Runni ungdomsskole",
+    "kommune": "Nes",
+    "kommunepath": "1937",
+    "skole_id": "43939",
+    "snittkarakter": "2,6"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Vormsund ungdomsskole",
+    "kommune": "Nes",
+    "kommunepath": "1937",
+    "skole_id": "43639",
+    "snittkarakter": "2,9"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Alværn ungdomsskole",
+    "kommune": "Nesodden",
+    "kommunepath": "1929",
+    "skole_id": "43598",
+    "snittkarakter": "3,3"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Bakkeløkka ungdomsskole",
+    "kommune": "Nesodden",
+    "kommunepath": "1929",
+    "skole_id": "42618",
+    "snittkarakter": "3,1"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Tangenåsen ungdomsskole",
+    "kommune": "Nesodden",
+    "kommunepath": "1929",
+    "skole_id": "42885",
+    "snittkarakter": "4,0"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Hakadal ungdomsskole",
+    "kommune": "Nittedal",
+    "kommunepath": "1939",
+    "skole_id": "42775",
+    "snittkarakter": "3,5"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Li skole",
+    "kommune": "Nittedal",
+    "kommunepath": "1939",
+    "skole_id": "42502",
+    "snittkarakter": "3,4"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Nittedal ungdomsskole",
+    "kommune": "Nittedal",
+    "kommunepath": "1939",
+    "skole_id": "42623",
+    "snittkarakter": "3,8"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Fløysbonn ungdomsskole",
+    "kommune": "Nordre Follo",
+    "kommunepath": "1927",
+    "skole_id": "42005",
+    "snittkarakter": "3,1"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Flåtestad ungdomsskole",
+    "kommune": "Nordre Follo",
+    "kommunepath": "1927",
+    "skole_id": "42256",
+    "snittkarakter": "3,4"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Haugjordet ungdomsskole",
+    "kommune": "Nordre Follo",
+    "kommunepath": "1927",
+    "skole_id": "42941",
+    "snittkarakter": "3,4"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Hellerasten ungdomsskole",
+    "kommune": "Nordre Follo",
+    "kommunepath": "1927",
+    "skole_id": "43368",
+    "snittkarakter": "3,9"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Ingieråsen ungdomsskole",
+    "kommune": "Nordre Follo",
+    "kommunepath": "1927",
+    "skole_id": "43417",
+    "snittkarakter": "3,9"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Magasinparken ungdomsskole ",
+    "kommune": "Nordre Follo",
+    "kommunepath": "1927",
+    "skole_id": "43396",
+    "snittkarakter": "3,3"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Siggerud skole",
+    "kommune": "Nordre Follo",
+    "kommunepath": "1927",
+    "skole_id": "42850",
+    "snittkarakter": "3,1"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Marikollen ungdomsskole",
+    "kommune": "Rælingen",
+    "kommunepath": "1935",
+    "skole_id": "42789",
+    "snittkarakter": "3,0"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Sandbekken ungdomsskole og oppvekstsenter",
+    "kommune": "Rælingen",
+    "kommunepath": "1935",
+    "skole_id": "42291",
+    "snittkarakter": "3,4"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Allergot ungdomsskole",
+    "kommune": "Ullensaker",
+    "kommunepath": "1928",
+    "skole_id": "42282",
+    "snittkarakter": "3,0"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Gystadmarka ungdomsskole",
+    "kommune": "Ullensaker",
+    "kommunepath": "1928",
+    "skole_id": "42842",
+    "snittkarakter": "3,1"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Hoppensprett Akademiet AS avd ungdomsskole ",
+    "kommune": "Ullensaker",
+    "kommunepath": "1928",
+    "skole_id": "42359",
+    "snittkarakter": "3,3"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Nordby ungdomsskole",
+    "kommune": "Ullensaker",
+    "kommunepath": "1928",
+    "skole_id": "42857",
+    "snittkarakter": "3,2"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Vesong ungdomsskole",
+    "kommune": "Ullensaker",
+    "kommunepath": "1928",
+    "skole_id": "43246",
+    "snittkarakter": "2,8"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Grevlingen skole",
+    "kommune": "Vestby",
+    "kommunepath": "1931",
+    "skole_id": "42666",
+    "snittkarakter": "3,1"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Vestby ungdomsskole",
+    "kommune": "Vestby",
+    "kommunepath": "1931",
+    "skole_id": "42628",
+    "snittkarakter": "2,8"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Nordbytun ungdomsskole",
+    "kommune": "Ås",
+    "kommunepath": "1932",
+    "skole_id": "42685",
+    "snittkarakter": "2,7"
+  },
+  {
+    "fag_id": "31671",
+    "fag_navn": "Norsk sidemål 10. årstrinn, skriftlig",
+    "skole_navn": "Ås ungdomsskole",
+    "kommune": "Ås",
+    "kommunepath": "1932",
+    "skole_id": "43448",
+    "snittkarakter": "3,7"
+  }
+]

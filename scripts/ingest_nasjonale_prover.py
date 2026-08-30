@@ -49,6 +49,10 @@ def main():
                     fname = f"np-{fag}-{trinn}-trinn-{aar}.csv"
                 url = f"{BASE}/{fname}"
                 out_file = BRONZE_NP / fname
+                # INCREMENTAL: skip files already downloaded (static historical data)
+                if out_file.exists() and out_file.stat().st_size > 0:
+                    print(f"SKIP (already present): {fname}")
+                    continue
                 print(f"Fetching {fname}")
                 try:
                     data = fetch(url)

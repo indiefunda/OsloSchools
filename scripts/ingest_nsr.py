@@ -72,24 +72,70 @@ def fetch_school_detail(orgnr: str) -> dict:
 def main():
     os.makedirs(DETAILS_DIR, exist_ok=True)
 
-    print(f"Fetching schools for counties: {', '.join(FYLKER)}")
-    schools = fetch_all_schools(FYLKER)
-    print(f"Found {len(schools)} schools (ErSkole=true).")
+    summary_path = BRONZE_NSR / "schools_oslo_akershus.json"
+
+    # INCREMENTAL: if we already have a summary file, only fetch units changed
+    # since the last DatoEndret (using the /v4/enheter/endretetter endpoint).
+    last_run = None
+    if summary_path.exists():
+        try:
+            with open(summary_path, encoding="utf-8") as f:
+                existing = json.load(f)
+            if existing:
+                last_run = max(e.get("DatoEndret", "") for e in existing)
+                print(f"Incremental mode: fetching units changed after {last_run}")
+        except Exception:
+            last_run = None
+
+    if last_run:
+        # Incremental fetch of changed units (both schools and owners)
+        changed = fetch_json("/v4/enheter/endretetter", {"dato": last_run})
+        changed_units = changed.get("EnhetListe", [])
+        print(f"Found {len(changed_units)} units changed since last run.")
+        # Re-load existing summary so we can merge
+        with open(summary_path, encoding="utf-8") as f:
+            schools = json.load(f)
+        # Merge: replace any school that appears in the changed set
+        changed_by_org = {u["Organisasjonsnummer"]: u for u in changed_units}
+        merged = []
+        seen = set()
+        for s in schools + changed_units:
+            orgnr = s["Organisasjonsnummer"]
+            if orgnr in seen:
+                continue
+            seen.add(orgnr)
+            merged.append(changed_by_org.get(orgnr, s))
+        schools = [s for s in merged if s.get("ErSkole")]
+    else:
+        print(f"Full fetch: counties {', '.join(FYLKER)}")
+        schools = fetch_all_schools(FYLKER)
+
+    print(f"{len(schools)} schools (ErSkole=true).")
 
     # Save the summary list
-    summary_path = BRONZE_NSR / "schools_oslo_akershus.json"
     with open(summary_path, "w", encoding="utf-8") as f:
         json.dump(schools, f, ensure_ascii=False, indent=2)
     print(f"Saved summary list -> {summary_path}")
 
-    # Save full details for each school
+    # Save full details for each school (skip if already present unless changed)
     details = []
     for i, school in enumerate(schools, 1):
         orgnr = school["Organisasjonsnummer"]
+        detail_file = DETAILS_DIR / f"{orgnr}.json"
+        # INCREMENTAL: skip detail fetch if file exists and DatoEndret unchanged
+        if detail_file.exists():
+            try:
+                with open(detail_file, encoding="utf-8") as f:
+                    existing_detail = json.load(f)
+                if existing_detail.get("DatoEndret") == school.get("DatoEndret"):
+                    details.append(existing_detail)
+                    continue  # already up to date
+            except Exception:
+                pass
         try:
             detail = fetch_school_detail(orgnr)
             details.append(detail)
-            with open(DETAILS_DIR / f"{orgnr}.json", "w", encoding="utf-8") as f:
+            with open(detail_file, "w", encoding="utf-8") as f:
                 json.dump(detail, f, ensure_ascii=False, indent=2)
         except Exception as e:
             print(f"  WARN: failed for {orgnr} ({school.get('Navn')}): {e}")

@@ -1,0 +1,4124 @@
+[
+  {
+    "fag_id": "31649",
+    "fag_navn": "Arbeidslivsfag, 10. årstrinn",
+    "skole_navn": "Lønnebakken skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11733",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "31649",
+    "fag_navn": "Arbeidslivsfag, 10. årstrinn",
+    "skole_navn": "Sollerudstranda skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "3125",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "31649",
+    "fag_navn": "Arbeidslivsfag, 10. årstrinn",
+    "skole_navn": "Vestre Aker skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "5256",
+    "snittkarakter": "4,9"
+  },
+  {
+    "fag_id": "39224",
+    "fag_navn": "Fordypning i engelsk 10. årstrinn",
+    "skole_navn": "Apalløkka skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "6380",
+    "snittkarakter": "4,5"
+  },
+  {
+    "fag_id": "39224",
+    "fag_navn": "Fordypning i engelsk 10. årstrinn",
+    "skole_navn": "Engebråten skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7936",
+    "snittkarakter": "5,2"
+  },
+  {
+    "fag_id": "39224",
+    "fag_navn": "Fordypning i engelsk 10. årstrinn",
+    "skole_navn": "Granstangen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "16277",
+    "snittkarakter": "3,6"
+  },
+  {
+    "fag_id": "39224",
+    "fag_navn": "Fordypning i engelsk 10. årstrinn",
+    "skole_navn": "Groruddalen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9125",
+    "snittkarakter": "5,0"
+  },
+  {
+    "fag_id": "39224",
+    "fag_navn": "Fordypning i engelsk 10. årstrinn",
+    "skole_navn": "Hauketo skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9459",
+    "snittkarakter": "3,9"
+  },
+  {
+    "fag_id": "39224",
+    "fag_navn": "Fordypning i engelsk 10. årstrinn",
+    "skole_navn": "Hovseter skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9829",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "39224",
+    "fag_navn": "Fordypning i engelsk 10. årstrinn",
+    "skole_navn": "Høyenhall skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "10123",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "39224",
+    "fag_navn": "Fordypning i engelsk 10. årstrinn",
+    "skole_navn": "Jordal skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "10455",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "39224",
+    "fag_navn": "Fordypning i engelsk 10. årstrinn",
+    "skole_navn": "Lindeberg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11485",
+    "snittkarakter": "4,3"
+  },
+  {
+    "fag_id": "39224",
+    "fag_navn": "Fordypning i engelsk 10. årstrinn",
+    "skole_navn": "Nordberg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "538",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "39224",
+    "fag_navn": "Fordypning i engelsk 10. årstrinn",
+    "skole_navn": "Ryenberget skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2279",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "39224",
+    "fag_navn": "Fordypning i engelsk 10. årstrinn",
+    "skole_navn": "Skullerud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2970",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "39224",
+    "fag_navn": "Fordypning i engelsk 10. årstrinn",
+    "skole_navn": "Skøyenåsen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2978",
+    "snittkarakter": "3,8"
+  },
+  {
+    "fag_id": "39224",
+    "fag_navn": "Fordypning i engelsk 10. årstrinn",
+    "skole_navn": "Stasjonsfjellet skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "3352",
+    "snittkarakter": "4,5"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Abildsø skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "6047",
+    "snittkarakter": "4,8"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Akademiet realfagsskole Oslo AS",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "20989",
+    "snittkarakter": "5,2"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Apalløkka skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "6380",
+    "snittkarakter": "4,6"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Bjølsen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "6955",
+    "snittkarakter": "5,1"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Bjørnholt ungdomsskole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7011",
+    "snittkarakter": "4,1"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Bjørnsletta skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7013",
+    "snittkarakter": "5,2"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Bjøråsen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7017",
+    "snittkarakter": "4,7"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Brannfjell skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7134",
+    "snittkarakter": "5,3"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Bøler skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7382",
+    "snittkarakter": "5,3"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Ellingsrud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7896",
+    "snittkarakter": "5,1"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Engebråten skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7936",
+    "snittkarakter": "5,0"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Fagerborg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "16276",
+    "snittkarakter": "4,9"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Frydenberg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "8761",
+    "snittkarakter": "4,8"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Fyrstikkalleen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "8840",
+    "snittkarakter": "4,6"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Granstangen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "16277",
+    "snittkarakter": "4,4"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Groruddalen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9125",
+    "snittkarakter": "4,8"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Haugenstua skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9431",
+    "snittkarakter": "4,4"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Haugerud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9433",
+    "snittkarakter": "4,5"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Hauketo skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9459",
+    "snittkarakter": "4,4"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Holmlia skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9741",
+    "snittkarakter": "4,4"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Hovseter skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9829",
+    "snittkarakter": "5,3"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Høyenhall skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "10123",
+    "snittkarakter": "4,9"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Jordal skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "10455",
+    "snittkarakter": "4,5"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Karlsrud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "10565",
+    "snittkarakter": "4,0"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Kastellet skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "10583",
+    "snittkarakter": "5,0"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Kristelig gymnasium AS grunnskole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "10946",
+    "snittkarakter": "5,3"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Lambertseter skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11253",
+    "snittkarakter": "4,3"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Lindeberg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11485",
+    "snittkarakter": "4,3"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Linderud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11487",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Lofsrud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11549",
+    "snittkarakter": "4,2"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Majorstuen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11782",
+    "snittkarakter": "5,4"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Manglerud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11810",
+    "snittkarakter": "4,4"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Marienlyst skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11830",
+    "snittkarakter": "5,6"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Midtstuen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "27",
+    "snittkarakter": "5,1"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Morellbakken skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "156",
+    "snittkarakter": "4,8"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Nordberg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "538",
+    "snittkarakter": "5,3"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Nordpolen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "643",
+    "snittkarakter": "4,4"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Nordseter skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "657",
+    "snittkarakter": "5,4"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Oppsal skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "1202",
+    "snittkarakter": "4,7"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Oslo kommune Språksenteret",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "17394",
+    "snittkarakter": "5,2"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Oslo voksenopplæring Skullerud",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "1337",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Ris skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2120",
+    "snittkarakter": "5,2"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Rommen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2199",
+    "snittkarakter": "4,2"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Ruseløkka skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2271",
+    "snittkarakter": "5,0"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Sagene skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2389",
+    "snittkarakter": "4,3"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Skullerud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2970",
+    "snittkarakter": "4,8"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Skøyenåsen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2978",
+    "snittkarakter": "4,4"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Sofienberg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "3061",
+    "snittkarakter": "5,2"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Sollerudstranda skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "3125",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "St Sunniva skole avd Undervisning",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "3292",
+    "snittkarakter": "5,0"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Stasjonsfjellet skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "3352",
+    "snittkarakter": "4,5"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Teglverket skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "16348",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Tokerud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "4422",
+    "snittkarakter": "4,3"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Uranienborg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "4928",
+    "snittkarakter": "4,5"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Veitvet skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "5150",
+    "snittkarakter": "4,3"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Vollebekk skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "20618",
+    "snittkarakter": "4,8"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Wang Ung Oslo AS",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "17388",
+    "snittkarakter": "4,8"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Øraker skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "5738",
+    "snittkarakter": "5,1"
+  },
+  {
+    "fag_id": "31651",
+    "fag_navn": "Engelsk 10. årstrinn, muntlig",
+    "skole_navn": "Årvoll skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "5971",
+    "snittkarakter": "4,3"
+  },
+  {
+    "fag_id": "38819",
+    "fag_navn": "Fransk I, 10. årstrinn",
+    "skole_navn": "Bjølsen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "6955",
+    "snittkarakter": "4,9"
+  },
+  {
+    "fag_id": "38819",
+    "fag_navn": "Fransk I, 10. årstrinn",
+    "skole_navn": "Bjørnsletta skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7013",
+    "snittkarakter": "4,7"
+  },
+  {
+    "fag_id": "38819",
+    "fag_navn": "Fransk I, 10. årstrinn",
+    "skole_navn": "Bjøråsen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7017",
+    "snittkarakter": "4,4"
+  },
+  {
+    "fag_id": "38819",
+    "fag_navn": "Fransk I, 10. årstrinn",
+    "skole_navn": "Brannfjell skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7134",
+    "snittkarakter": "3,9"
+  },
+  {
+    "fag_id": "38819",
+    "fag_navn": "Fransk I, 10. årstrinn",
+    "skole_navn": "Bøler skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7382",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "38819",
+    "fag_navn": "Fransk I, 10. årstrinn",
+    "skole_navn": "Ellingsrud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7896",
+    "snittkarakter": "3,9"
+  },
+  {
+    "fag_id": "38819",
+    "fag_navn": "Fransk I, 10. årstrinn",
+    "skole_navn": "Engebråten skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7936",
+    "snittkarakter": "5,2"
+  },
+  {
+    "fag_id": "38819",
+    "fag_navn": "Fransk I, 10. årstrinn",
+    "skole_navn": "Fagerborg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "16276",
+    "snittkarakter": "4,9"
+  },
+  {
+    "fag_id": "38819",
+    "fag_navn": "Fransk I, 10. årstrinn",
+    "skole_navn": "Frydenberg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "8761",
+    "snittkarakter": "4,1"
+  },
+  {
+    "fag_id": "38819",
+    "fag_navn": "Fransk I, 10. årstrinn",
+    "skole_navn": "Fyrstikkalleen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "8840",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "38819",
+    "fag_navn": "Fransk I, 10. årstrinn",
+    "skole_navn": "Haugenstua skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9431",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "38819",
+    "fag_navn": "Fransk I, 10. årstrinn",
+    "skole_navn": "Haugerud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9433",
+    "snittkarakter": "3,8"
+  },
+  {
+    "fag_id": "38819",
+    "fag_navn": "Fransk I, 10. årstrinn",
+    "skole_navn": "Hauketo skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9459",
+    "snittkarakter": "3,8"
+  },
+  {
+    "fag_id": "38819",
+    "fag_navn": "Fransk I, 10. årstrinn",
+    "skole_navn": "Holmlia skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9741",
+    "snittkarakter": "4,6"
+  },
+  {
+    "fag_id": "38819",
+    "fag_navn": "Fransk I, 10. årstrinn",
+    "skole_navn": "Hovseter skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9829",
+    "snittkarakter": "4,4"
+  },
+  {
+    "fag_id": "38819",
+    "fag_navn": "Fransk I, 10. årstrinn",
+    "skole_navn": "Kristelig gymnasium AS grunnskole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "10946",
+    "snittkarakter": "4,2"
+  },
+  {
+    "fag_id": "38819",
+    "fag_navn": "Fransk I, 10. årstrinn",
+    "skole_navn": "Lindeberg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11485",
+    "snittkarakter": "3,6"
+  },
+  {
+    "fag_id": "38819",
+    "fag_navn": "Fransk I, 10. årstrinn",
+    "skole_navn": "Lofsrud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11549",
+    "snittkarakter": "4,2"
+  },
+  {
+    "fag_id": "38819",
+    "fag_navn": "Fransk I, 10. årstrinn",
+    "skole_navn": "Majorstuen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11782",
+    "snittkarakter": "4,9"
+  },
+  {
+    "fag_id": "38819",
+    "fag_navn": "Fransk I, 10. årstrinn",
+    "skole_navn": "Marienlyst skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11830",
+    "snittkarakter": "5,3"
+  },
+  {
+    "fag_id": "38819",
+    "fag_navn": "Fransk I, 10. årstrinn",
+    "skole_navn": "Midtstuen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "27",
+    "snittkarakter": "5,0"
+  },
+  {
+    "fag_id": "38819",
+    "fag_navn": "Fransk I, 10. årstrinn",
+    "skole_navn": "Morellbakken skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "156",
+    "snittkarakter": "4,7"
+  },
+  {
+    "fag_id": "38819",
+    "fag_navn": "Fransk I, 10. årstrinn",
+    "skole_navn": "Nordseter skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "657",
+    "snittkarakter": "5,6"
+  },
+  {
+    "fag_id": "38819",
+    "fag_navn": "Fransk I, 10. årstrinn",
+    "skole_navn": "Ris skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2120",
+    "snittkarakter": "4,4"
+  },
+  {
+    "fag_id": "38819",
+    "fag_navn": "Fransk I, 10. årstrinn",
+    "skole_navn": "Rommen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2199",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "38819",
+    "fag_navn": "Fransk I, 10. årstrinn",
+    "skole_navn": "Ruseløkka skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2271",
+    "snittkarakter": "4,9"
+  },
+  {
+    "fag_id": "38819",
+    "fag_navn": "Fransk I, 10. årstrinn",
+    "skole_navn": "Skøyenåsen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2978",
+    "snittkarakter": "4,1"
+  },
+  {
+    "fag_id": "38819",
+    "fag_navn": "Fransk I, 10. årstrinn",
+    "skole_navn": "Sofienberg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "3061",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "38819",
+    "fag_navn": "Fransk I, 10. årstrinn",
+    "skole_navn": "St Sunniva skole avd Undervisning",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "3292",
+    "snittkarakter": "4,5"
+  },
+  {
+    "fag_id": "38819",
+    "fag_navn": "Fransk I, 10. årstrinn",
+    "skole_navn": "Teglverket skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "16348",
+    "snittkarakter": "3,3"
+  },
+  {
+    "fag_id": "38819",
+    "fag_navn": "Fransk I, 10. årstrinn",
+    "skole_navn": "Uranienborg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "4928",
+    "snittkarakter": "4,4"
+  },
+  {
+    "fag_id": "38819",
+    "fag_navn": "Fransk I, 10. årstrinn",
+    "skole_navn": "Vollebekk skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "20618",
+    "snittkarakter": "4,5"
+  },
+  {
+    "fag_id": "38819",
+    "fag_navn": "Fransk I, 10. årstrinn",
+    "skole_navn": "Øraker skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "5738",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "38819",
+    "fag_navn": "Fransk I, 10. årstrinn",
+    "skole_navn": "Årvoll skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "5971",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "39344",
+    "fag_navn": "Mandarin I, 10. årstrinn",
+    "skole_navn": "Fagerborg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "16276",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Abildsø skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "6047",
+    "snittkarakter": "4,2"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Akademiet realfagsskole Oslo AS",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "20989",
+    "snittkarakter": "4,6"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Apalløkka skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "6380",
+    "snittkarakter": "3,8"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Bjølsen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "6955",
+    "snittkarakter": "4,7"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Bjørnholt ungdomsskole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7011",
+    "snittkarakter": "5,0"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Bjørnsletta skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7013",
+    "snittkarakter": "4,7"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Brannfjell skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7134",
+    "snittkarakter": "5,2"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Bøler skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7382",
+    "snittkarakter": "4,7"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Engebråten skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7936",
+    "snittkarakter": "5,2"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Frydenberg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "8761",
+    "snittkarakter": "4,7"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Fyrstikkalleen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "8840",
+    "snittkarakter": "4,3"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Granstangen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "16277",
+    "snittkarakter": "4,2"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Groruddalen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9125",
+    "snittkarakter": "3,9"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Haugerud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9433",
+    "snittkarakter": "3,9"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Holmlia skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9741",
+    "snittkarakter": "4,3"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Hovseter skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9829",
+    "snittkarakter": "4,4"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Jordal skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "10455",
+    "snittkarakter": "4,5"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Karlsrud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "10565",
+    "snittkarakter": "4,2"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Kastellet skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "10583",
+    "snittkarakter": "5,3"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Kristelig gymnasium AS grunnskole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "10946",
+    "snittkarakter": "4,3"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Lambertseter skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11253",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Lindeberg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11485",
+    "snittkarakter": "4,1"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Lofsrud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11549",
+    "snittkarakter": "4,6"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Majorstuen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11782",
+    "snittkarakter": "5,1"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Manglerud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11810",
+    "snittkarakter": "4,0"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Marienlyst skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11830",
+    "snittkarakter": "4,8"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Midtstuen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "27",
+    "snittkarakter": "4,8"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Morellbakken skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "156",
+    "snittkarakter": "4,5"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Nordberg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "538",
+    "snittkarakter": "4,7"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Nordpolen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "643",
+    "snittkarakter": "4,5"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Nordseter skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "657",
+    "snittkarakter": "4,6"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Oppsal skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "1202",
+    "snittkarakter": "4,6"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Ris skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2120",
+    "snittkarakter": "4,7"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Ryenberget skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2279",
+    "snittkarakter": "4,1"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Sagene skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2389",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Skøyenåsen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2978",
+    "snittkarakter": "4,9"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Sofienberg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "3061",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "St Sunniva skole avd Undervisning",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "3292",
+    "snittkarakter": "4,8"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Stasjonsfjellet skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "3352",
+    "snittkarakter": "5,2"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Teglverket skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "16348",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Tokerud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "4422",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Uranienborg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "4928",
+    "snittkarakter": "4,8"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Wang Ung Oslo AS",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "17388",
+    "snittkarakter": "4,9"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Øraker skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "5738",
+    "snittkarakter": "4,8"
+  },
+  {
+    "fag_id": "38938",
+    "fag_navn": "Spansk I, 10. årstrinn",
+    "skole_navn": "Årvoll skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "5971",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "38763",
+    "fag_navn": "Tysk I, 10. årstrinn",
+    "skole_navn": "Abildsø skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "6047",
+    "snittkarakter": "4,5"
+  },
+  {
+    "fag_id": "38763",
+    "fag_navn": "Tysk I, 10. årstrinn",
+    "skole_navn": "Apalløkka skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "6380",
+    "snittkarakter": "4,0"
+  },
+  {
+    "fag_id": "38763",
+    "fag_navn": "Tysk I, 10. årstrinn",
+    "skole_navn": "Bjørnholt ungdomsskole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7011",
+    "snittkarakter": "3,6"
+  },
+  {
+    "fag_id": "38763",
+    "fag_navn": "Tysk I, 10. årstrinn",
+    "skole_navn": "Bjørnsletta skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7013",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "38763",
+    "fag_navn": "Tysk I, 10. årstrinn",
+    "skole_navn": "Bøler skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7382",
+    "snittkarakter": "3,3"
+  },
+  {
+    "fag_id": "38763",
+    "fag_navn": "Tysk I, 10. årstrinn",
+    "skole_navn": "Ellingsrud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7896",
+    "snittkarakter": "3,6"
+  },
+  {
+    "fag_id": "38763",
+    "fag_navn": "Tysk I, 10. årstrinn",
+    "skole_navn": "Engebråten skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7936",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "38763",
+    "fag_navn": "Tysk I, 10. årstrinn",
+    "skole_navn": "Haugerud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9433",
+    "snittkarakter": "3,1"
+  },
+  {
+    "fag_id": "38763",
+    "fag_navn": "Tysk I, 10. årstrinn",
+    "skole_navn": "Hauketo skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9459",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "38763",
+    "fag_navn": "Tysk I, 10. årstrinn",
+    "skole_navn": "Holmlia skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9741",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "38763",
+    "fag_navn": "Tysk I, 10. årstrinn",
+    "skole_navn": "Hovseter skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9829",
+    "snittkarakter": "4,8"
+  },
+  {
+    "fag_id": "38763",
+    "fag_navn": "Tysk I, 10. årstrinn",
+    "skole_navn": "Høyenhall skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "10123",
+    "snittkarakter": "4,3"
+  },
+  {
+    "fag_id": "38763",
+    "fag_navn": "Tysk I, 10. årstrinn",
+    "skole_navn": "Jordal skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "10455",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "38763",
+    "fag_navn": "Tysk I, 10. årstrinn",
+    "skole_navn": "Kristelig gymnasium AS grunnskole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "10946",
+    "snittkarakter": "4,6"
+  },
+  {
+    "fag_id": "38763",
+    "fag_navn": "Tysk I, 10. årstrinn",
+    "skole_navn": "Linderud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11487",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "38763",
+    "fag_navn": "Tysk I, 10. årstrinn",
+    "skole_navn": "Majorstuen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11782",
+    "snittkarakter": "4,7"
+  },
+  {
+    "fag_id": "38763",
+    "fag_navn": "Tysk I, 10. årstrinn",
+    "skole_navn": "Marienlyst skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11830",
+    "snittkarakter": "3,9"
+  },
+  {
+    "fag_id": "38763",
+    "fag_navn": "Tysk I, 10. årstrinn",
+    "skole_navn": "Midtstuen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "27",
+    "snittkarakter": "4,5"
+  },
+  {
+    "fag_id": "38763",
+    "fag_navn": "Tysk I, 10. årstrinn",
+    "skole_navn": "Nordberg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "538",
+    "snittkarakter": "5,4"
+  },
+  {
+    "fag_id": "38763",
+    "fag_navn": "Tysk I, 10. årstrinn",
+    "skole_navn": "Ris skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2120",
+    "snittkarakter": "4,6"
+  },
+  {
+    "fag_id": "38763",
+    "fag_navn": "Tysk I, 10. årstrinn",
+    "skole_navn": "Ruseløkka skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2271",
+    "snittkarakter": "4,2"
+  },
+  {
+    "fag_id": "38763",
+    "fag_navn": "Tysk I, 10. årstrinn",
+    "skole_navn": "Skullerud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2970",
+    "snittkarakter": "4,7"
+  },
+  {
+    "fag_id": "38763",
+    "fag_navn": "Tysk I, 10. årstrinn",
+    "skole_navn": "Skøyenåsen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2978",
+    "snittkarakter": "4,5"
+  },
+  {
+    "fag_id": "38763",
+    "fag_navn": "Tysk I, 10. årstrinn",
+    "skole_navn": "Sofienberg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "3061",
+    "snittkarakter": "4,9"
+  },
+  {
+    "fag_id": "38763",
+    "fag_navn": "Tysk I, 10. årstrinn",
+    "skole_navn": "Tokerud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "4422",
+    "snittkarakter": "4,4"
+  },
+  {
+    "fag_id": "38763",
+    "fag_navn": "Tysk I, 10. årstrinn",
+    "skole_navn": "Uranienborg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "4928",
+    "snittkarakter": "3,9"
+  },
+  {
+    "fag_id": "38763",
+    "fag_navn": "Tysk I, 10. årstrinn",
+    "skole_navn": "Wang Ung Oslo AS",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "17388",
+    "snittkarakter": "4,1"
+  },
+  {
+    "fag_id": "3207",
+    "fag_navn": "Urdu I, 10. årstrinn",
+    "skole_navn": "Bjørnholt ungdomsskole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7011",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Abildsø skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "6047",
+    "snittkarakter": "4,6"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Akademiet realfagsskole Oslo AS",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "20989",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Apalløkka skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "6380",
+    "snittkarakter": "3,8"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Bjølsen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "6955",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Bjørnholt ungdomsskole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7011",
+    "snittkarakter": "3,3"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Bjørnsletta skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7013",
+    "snittkarakter": "4,4"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Bjøråsen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7017",
+    "snittkarakter": "4,1"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Brannfjell skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7134",
+    "snittkarakter": "4,7"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Bøler skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7382",
+    "snittkarakter": "3,8"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Ellingsrud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7896",
+    "snittkarakter": "4,5"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Engebråten skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7936",
+    "snittkarakter": "5,0"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Fagerborg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "16276",
+    "snittkarakter": "4,2"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Frydenberg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "8761",
+    "snittkarakter": "4,6"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Fyrstikkalleen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "8840",
+    "snittkarakter": "4,2"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Granstangen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "16277",
+    "snittkarakter": "3,2"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Groruddalen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9125",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Haugenstua skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9431",
+    "snittkarakter": "4,4"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Haugerud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9433",
+    "snittkarakter": "3,3"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Hauketo skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9459",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Holmlia skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9741",
+    "snittkarakter": "3,9"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Hovseter skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9829",
+    "snittkarakter": "4,4"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Jordal skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "10455",
+    "snittkarakter": "4,0"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Karlsrud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "10565",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Kastellet skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "10583",
+    "snittkarakter": "5,0"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Kristelig gymnasium AS grunnskole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "10946",
+    "snittkarakter": "4,4"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Lambertseter skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11253",
+    "snittkarakter": "4,3"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Lindeberg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11485",
+    "snittkarakter": "5,0"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Linderud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11487",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Lofsrud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11549",
+    "snittkarakter": "3,4"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Majorstuen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11782",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Manglerud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11810",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Marienlyst skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11830",
+    "snittkarakter": "5,0"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Midtstuen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "27",
+    "snittkarakter": "4,7"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Morellbakken skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "156",
+    "snittkarakter": "4,6"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Nordberg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "538",
+    "snittkarakter": "4,6"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Nordpolen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "643",
+    "snittkarakter": "3,2"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Nordseter skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "657",
+    "snittkarakter": "4,2"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Oppsal skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "1202",
+    "snittkarakter": "5,0"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Ris skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2120",
+    "snittkarakter": "4,9"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Rommen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2199",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Ruseløkka skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2271",
+    "snittkarakter": "4,7"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Ryenberget skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2279",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Sagene skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2389",
+    "snittkarakter": "3,8"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Skullerud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2970",
+    "snittkarakter": "5,0"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Skøyenåsen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2978",
+    "snittkarakter": "4,8"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Sofienberg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "3061",
+    "snittkarakter": "4,0"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Sollerudstranda skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "3125",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "St Sunniva skole avd Undervisning",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "3292",
+    "snittkarakter": "4,5"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Stasjonsfjellet skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "3352",
+    "snittkarakter": "4,1"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Teglverket skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "16348",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Tokerud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "4422",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Uranienborg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "4928",
+    "snittkarakter": "3,8"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Veitvet skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "5150",
+    "snittkarakter": "4,2"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Vollebekk skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "20618",
+    "snittkarakter": "3,8"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Wang Ung Oslo AS",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "17388",
+    "snittkarakter": "4,1"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Øraker skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "5738",
+    "snittkarakter": "5,0"
+  },
+  {
+    "fag_id": "31664",
+    "fag_navn": "Matematikk 10. årstrinn, muntlig-praktisk",
+    "skole_navn": "Årvoll skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "5971",
+    "snittkarakter": "4,5"
+  },
+  {
+    "fag_id": "31665",
+    "fag_navn": "Fordypning i matematikk 10. årstrinn",
+    "skole_navn": "Lindeberg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11485",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Akademiet realfagsskole Oslo AS",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "20989",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Apalløkka skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "6380",
+    "snittkarakter": "5,1"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Bjølsen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "6955",
+    "snittkarakter": "4,3"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Bjørnholt ungdomsskole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7011",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Bjørnsletta skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7013",
+    "snittkarakter": "5,4"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Bjøråsen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7017",
+    "snittkarakter": "3,3"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Brannfjell skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7134",
+    "snittkarakter": "4,8"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Bøler skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7382",
+    "snittkarakter": "5,3"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Ellingsrud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7896",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Engebråten skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7936",
+    "snittkarakter": "4,6"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Fagerborg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "16276",
+    "snittkarakter": "4,7"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Frydenberg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "8761",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Fyrstikkalleen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "8840",
+    "snittkarakter": "4,5"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Granstangen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "16277",
+    "snittkarakter": "4,2"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Groruddalen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9125",
+    "snittkarakter": "4,4"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Haugenstua skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9431",
+    "snittkarakter": "4,0"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Haugerud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9433",
+    "snittkarakter": "4,0"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Hauketo skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9459",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Holmlia skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9741",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Hovseter skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9829",
+    "snittkarakter": "4,7"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Høyenhall skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "10123",
+    "snittkarakter": "4,9"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Jordal skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "10455",
+    "snittkarakter": "4,7"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Karlsrud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "10565",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Kristelig gymnasium AS grunnskole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "10946",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Lambertseter skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11253",
+    "snittkarakter": "5,0"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Lindeberg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11485",
+    "snittkarakter": "4,3"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Linderud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11487",
+    "snittkarakter": "3,8"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Lofsrud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11549",
+    "snittkarakter": "3,4"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Majorstuen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11782",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Manglerud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11810",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Marienlyst skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11830",
+    "snittkarakter": "4,8"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Morellbakken skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "156",
+    "snittkarakter": "4,5"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Nordberg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "538",
+    "snittkarakter": "5,2"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Nordpolen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "643",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Nordseter skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "657",
+    "snittkarakter": "4,4"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Nyskolen i Oslo grunnskole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "3641",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Oppsal skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "1202",
+    "snittkarakter": "4,5"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Oslo voksenopplæring Skullerud",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "1337",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Ris skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2120",
+    "snittkarakter": "4,8"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Rommen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2199",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Ruseløkka skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2271",
+    "snittkarakter": "4,2"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Sagene skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2389",
+    "snittkarakter": "5,0"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Skullerud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2970",
+    "snittkarakter": "4,0"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Skøyenåsen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2978",
+    "snittkarakter": "5,2"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Sofienberg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "3061",
+    "snittkarakter": "4,9"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Sollerudstranda skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "3125",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Stasjonsfjellet skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "3352",
+    "snittkarakter": "5,4"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Teglverket skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "16348",
+    "snittkarakter": "4,5"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Tokerud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "4422",
+    "snittkarakter": "3,3"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Uranienborg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "4928",
+    "snittkarakter": "4,8"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Veitvet skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "5150",
+    "snittkarakter": "2,8"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Vetland skole grunnskole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "5292",
+    "snittkarakter": "4,2"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Vollebekk skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "20618",
+    "snittkarakter": "4,8"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Wang Ung Oslo AS",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "17388",
+    "snittkarakter": "5,1"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Øraker skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "5738",
+    "snittkarakter": "4,0"
+  },
+  {
+    "fag_id": "31668",
+    "fag_navn": "Naturfag 10. årstrinn",
+    "skole_navn": "Årvoll skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "5971",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "39422",
+    "fag_navn": "Fordypning i norsk, 10. årstrinn",
+    "skole_navn": "Holmlia skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9741",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Abildsø skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "6047",
+    "snittkarakter": "4,6"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Akademiet realfagsskole Oslo AS",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "20989",
+    "snittkarakter": "5,2"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Apalløkka skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "6380",
+    "snittkarakter": "4,6"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Bjølsen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "6955",
+    "snittkarakter": "5,3"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Bjørnholt ungdomsskole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7011",
+    "snittkarakter": "4,0"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Bjørnsletta skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7013",
+    "snittkarakter": "5,3"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Bjøråsen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7017",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Brannfjell skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7134",
+    "snittkarakter": "5,0"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Ellingsrud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7896",
+    "snittkarakter": "4,3"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Engebråten skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7936",
+    "snittkarakter": "5,3"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Fagerborg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "16276",
+    "snittkarakter": "4,8"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Frydenberg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "8761",
+    "snittkarakter": "4,7"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Fyrstikkalleen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "8840",
+    "snittkarakter": "4,7"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Granstangen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "16277",
+    "snittkarakter": "4,6"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Groruddalen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9125",
+    "snittkarakter": "4,7"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Haugenstua skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9431",
+    "snittkarakter": "4,2"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Haugerud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9433",
+    "snittkarakter": "4,7"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Hauketo skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9459",
+    "snittkarakter": "4,5"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Holmlia skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9741",
+    "snittkarakter": "4,4"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Hovseter skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9829",
+    "snittkarakter": "4,5"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Høyenhall skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "10123",
+    "snittkarakter": "4,7"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Jordal skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "10455",
+    "snittkarakter": "4,7"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Karlsrud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "10565",
+    "snittkarakter": "4,7"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Kristelig gymnasium AS grunnskole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "10946",
+    "snittkarakter": "4,9"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Lambertseter skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11253",
+    "snittkarakter": "4,5"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Lindeberg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11485",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Linderud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11487",
+    "snittkarakter": "3,3"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Lofsrud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11549",
+    "snittkarakter": "4,6"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Majorstuen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11782",
+    "snittkarakter": "4,2"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Manglerud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11810",
+    "snittkarakter": "4,6"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Marienlyst skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11830",
+    "snittkarakter": "4,8"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Midtstuen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "27",
+    "snittkarakter": "4,9"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Morellbakken skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "156",
+    "snittkarakter": "4,7"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Nordberg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "538",
+    "snittkarakter": "5,6"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Nordpolen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "643",
+    "snittkarakter": "4,9"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Nordseter skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "657",
+    "snittkarakter": "4,9"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Nyskolen i Oslo grunnskole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "3641",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Oppsal skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "1202",
+    "snittkarakter": "5,3"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Ris skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2120",
+    "snittkarakter": "4,8"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Rommen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2199",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Ruseløkka skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2271",
+    "snittkarakter": "4,4"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Ryenberget skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2279",
+    "snittkarakter": "5,1"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Sagene skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2389",
+    "snittkarakter": "4,2"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Skullerud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2970",
+    "snittkarakter": "4,7"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Skøyenåsen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2978",
+    "snittkarakter": "4,5"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Sofienberg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "3061",
+    "snittkarakter": "4,3"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Sollerudstranda skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "3125",
+    "snittkarakter": "2,8"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "St Sunniva skole avd Undervisning",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "3292",
+    "snittkarakter": "5,0"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Stasjonsfjellet skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "3352",
+    "snittkarakter": "4,3"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Teglverket skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "16348",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Tokerud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "4422",
+    "snittkarakter": "4,4"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Uranienborg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "4928",
+    "snittkarakter": "4,9"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Veitvet skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "5150",
+    "snittkarakter": "4,2"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Vollebekk skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "20618",
+    "snittkarakter": "4,5"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Wang Ung Oslo AS",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "17388",
+    "snittkarakter": "5,1"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Øraker skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "5738",
+    "snittkarakter": "4,9"
+  },
+  {
+    "fag_id": "31672",
+    "fag_navn": "Norsk 10. årstrinn, muntlig",
+    "skole_navn": "Årvoll skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "5971",
+    "snittkarakter": "4,2"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Apalløkka skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "6380",
+    "snittkarakter": "4,6"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Bjølsen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "6955",
+    "snittkarakter": "4,2"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Bjørnsletta skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7013",
+    "snittkarakter": "4,3"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Bjøråsen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7017",
+    "snittkarakter": "4,4"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Brannfjell skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7134",
+    "snittkarakter": "4,7"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Bøler skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7382",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Ellingsrud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7896",
+    "snittkarakter": "*"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Engebråten skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7936",
+    "snittkarakter": "5,1"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Frydenberg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "8761",
+    "snittkarakter": "4,2"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Fyrstikkalleen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "8840",
+    "snittkarakter": "4,5"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Granstangen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "16277",
+    "snittkarakter": "4,7"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Groruddalen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9125",
+    "snittkarakter": "3,2"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Haugerud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9433",
+    "snittkarakter": "4,3"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Hauketo skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9459",
+    "snittkarakter": "4,6"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Holmlia skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9741",
+    "snittkarakter": "4,4"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Hovseter skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9829",
+    "snittkarakter": "5,1"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Jordal skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "10455",
+    "snittkarakter": "4,7"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Karlsrud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "10565",
+    "snittkarakter": "4,9"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Kastellet skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "10583",
+    "snittkarakter": "4,8"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Lambertseter skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11253",
+    "snittkarakter": "4,7"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Lindeberg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11485",
+    "snittkarakter": "4,7"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Linderud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11487",
+    "snittkarakter": "3,8"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Lofsrud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11549",
+    "snittkarakter": "3,8"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Majorstuen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11782",
+    "snittkarakter": "4,3"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Manglerud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11810",
+    "snittkarakter": "5,0"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Marienlyst skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11830",
+    "snittkarakter": "5,0"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Midtstuen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "27",
+    "snittkarakter": "5,1"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Morellbakken skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "156",
+    "snittkarakter": "5,1"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Nordberg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "538",
+    "snittkarakter": "5,3"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Nordpolen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "643",
+    "snittkarakter": "4,1"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Nordseter skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "657",
+    "snittkarakter": "4,5"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Oppsal skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "1202",
+    "snittkarakter": "4,0"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Ris skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2120",
+    "snittkarakter": "5,1"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Rommen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2199",
+    "snittkarakter": "4,2"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Ruseløkka skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2271",
+    "snittkarakter": "4,1"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Skullerud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2970",
+    "snittkarakter": "4,6"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Skøyenåsen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2978",
+    "snittkarakter": "4,8"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Sofienberg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "3061",
+    "snittkarakter": "4,8"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Sollerudstranda skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "3125",
+    "snittkarakter": "4,0"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Stasjonsfjellet skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "3352",
+    "snittkarakter": "5,3"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Teglverket skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "16348",
+    "snittkarakter": "4,0"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Tokerud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "4422",
+    "snittkarakter": "4,4"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Uranienborg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "4928",
+    "snittkarakter": "4,3"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Veitvet skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "5150",
+    "snittkarakter": "4,0"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Vollebekk skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "20618",
+    "snittkarakter": "4,9"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Wang Ung Oslo AS",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "17388",
+    "snittkarakter": "4,9"
+  },
+  {
+    "fag_id": "39311",
+    "fag_navn": "Kristendom, religion, livssyn og etikk (KRLE), 10. årstrinn",
+    "skole_navn": "Årvoll skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "5971",
+    "snittkarakter": "4,0"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Abildsø skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "6047",
+    "snittkarakter": "4,9"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Akademiet realfagsskole Oslo AS",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "20989",
+    "snittkarakter": "5,1"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Apalløkka skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "6380",
+    "snittkarakter": "4,5"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Bjølsen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "6955",
+    "snittkarakter": "5,1"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Bjørnholt ungdomsskole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7011",
+    "snittkarakter": "4,2"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Bjørnsletta skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7013",
+    "snittkarakter": "5,1"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Bjøråsen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7017",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Brannfjell skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7134",
+    "snittkarakter": "5,0"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Bøler skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7382",
+    "snittkarakter": "4,6"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Ellingsrud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7896",
+    "snittkarakter": "5,2"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Engebråten skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "7936",
+    "snittkarakter": "5,1"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Fagerborg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "16276",
+    "snittkarakter": "4,8"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Frydenberg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "8761",
+    "snittkarakter": "4,3"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Fyrstikkalleen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "8840",
+    "snittkarakter": "4,1"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Granstangen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "16277",
+    "snittkarakter": "4,7"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Groruddalen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9125",
+    "snittkarakter": "4,1"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Haugenstua skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9431",
+    "snittkarakter": "4,7"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Haugerud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9433",
+    "snittkarakter": "3,6"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Hauketo skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9459",
+    "snittkarakter": "4,2"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Holmlia skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9741",
+    "snittkarakter": "3,4"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Hovseter skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "9829",
+    "snittkarakter": "4,7"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Høyenhall skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "10123",
+    "snittkarakter": "4,5"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Jordal skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "10455",
+    "snittkarakter": "4,5"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Karlsrud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "10565",
+    "snittkarakter": "4,6"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Kastellet skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "10583",
+    "snittkarakter": "5,3"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Kristelig gymnasium AS grunnskole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "10946",
+    "snittkarakter": "5,3"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Lambertseter skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11253",
+    "snittkarakter": "4,2"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Lindeberg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11485",
+    "snittkarakter": "5,0"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Lofsrud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11549",
+    "snittkarakter": "4,6"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Majorstuen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11782",
+    "snittkarakter": "4,8"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Marienlyst skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "11830",
+    "snittkarakter": "5,2"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Midtstuen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "27",
+    "snittkarakter": "5,1"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Morellbakken skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "156",
+    "snittkarakter": "4,1"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Nordberg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "538",
+    "snittkarakter": "5,3"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Nordpolen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "643",
+    "snittkarakter": "4,5"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Nordseter skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "657",
+    "snittkarakter": "4,3"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Oppsal skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "1202",
+    "snittkarakter": "5,1"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Oslo kommune Språksenteret",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "17394",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Ris skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2120",
+    "snittkarakter": "5,1"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Rommen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2199",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Ruseløkka skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2271",
+    "snittkarakter": "4,8"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Sagene skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2389",
+    "snittkarakter": "3,7"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Skullerud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2970",
+    "snittkarakter": "4,9"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Skøyenåsen skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "2978",
+    "snittkarakter": "4,5"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Sofienberg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "3061",
+    "snittkarakter": "4,7"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Sollerudstranda skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "3125",
+    "snittkarakter": "5,0"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "St Sunniva skole avd Undervisning",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "3292",
+    "snittkarakter": "5,1"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Stasjonsfjellet skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "3352",
+    "snittkarakter": "3,8"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Teglverket skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "16348",
+    "snittkarakter": "4,4"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Tokerud skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "4422",
+    "snittkarakter": "4,3"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Uranienborg skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "4928",
+    "snittkarakter": "4,7"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Veitvet skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "5150",
+    "snittkarakter": "4,4"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Vollebekk skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "20618",
+    "snittkarakter": "4,7"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Øraker skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "5738",
+    "snittkarakter": "5,1"
+  },
+  {
+    "fag_id": "39370",
+    "fag_navn": "Samfunnsfag 10. årstrinn",
+    "skole_navn": "Årvoll skole",
+    "kommune": "Oslo",
+    "kommunepath": "42",
+    "skole_id": "5971",
+    "snittkarakter": "4,5"
+  }
+]

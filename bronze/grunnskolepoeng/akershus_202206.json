@@ -1,0 +1,730 @@
+[
+  {
+    "skole_navn": "Borgen ungdomsskole",
+    "kommune": "Asker (2020 - 2023)",
+    "skole_id": "28210",
+    "verdier": [
+      "41,3"
+    ]
+  },
+  {
+    "skole_navn": "Holmen skole Grunnskole/Videregående skole",
+    "kommune": "Asker (2020 - 2023)",
+    "skole_id": "28956",
+    "verdier": [
+      "*"
+    ]
+  },
+  {
+    "skole_navn": "Hovedgården ungdomsskole",
+    "kommune": "Asker (2020 - 2023)",
+    "skole_id": "28989",
+    "verdier": [
+      "44,3"
+    ]
+  },
+  {
+    "skole_navn": "Landøya ungdomsskole",
+    "kommune": "Asker (2020 - 2023)",
+    "skole_id": "29355",
+    "verdier": [
+      "47,0"
+    ]
+  },
+  {
+    "skole_navn": "Risenga ungdomsskole",
+    "kommune": "Asker (2020 - 2023)",
+    "skole_id": "26876",
+    "verdier": [
+      "46,3"
+    ]
+  },
+  {
+    "skole_navn": "Røyken ungdomsskole",
+    "kommune": "Asker (2020 - 2023)",
+    "skole_id": "26942",
+    "verdier": [
+      "44,2"
+    ]
+  },
+  {
+    "skole_navn": "Slemmestad ungdomsskole",
+    "kommune": "Asker (2020 - 2023)",
+    "skole_id": "27153",
+    "verdier": [
+      "43,8"
+    ]
+  },
+  {
+    "skole_navn": "Solvang ungdomsskole",
+    "kommune": "Asker (2020 - 2023)",
+    "skole_id": "27196",
+    "verdier": [
+      "45,9"
+    ]
+  },
+  {
+    "skole_navn": "Spikkestad ungdomsskole",
+    "kommune": "Asker (2020 - 2023)",
+    "skole_id": "27229",
+    "verdier": [
+      "45,3"
+    ]
+  },
+  {
+    "skole_navn": "Sætre ungdomsskole",
+    "kommune": "Asker (2020 - 2023)",
+    "skole_id": "28780",
+    "verdier": [
+      "43,9"
+    ]
+  },
+  {
+    "skole_navn": "Tofte ungdomsskole",
+    "kommune": "Asker (2020 - 2023)",
+    "skole_id": "29001",
+    "verdier": [
+      "*"
+    ]
+  },
+  {
+    "skole_navn": "Torstad ungdomsskole",
+    "kommune": "Asker (2020 - 2023)",
+    "skole_id": "27497",
+    "verdier": [
+      "44,4"
+    ]
+  },
+  {
+    "skole_navn": "Vollen ungdomsskole",
+    "kommune": "Asker (2020 - 2023)",
+    "skole_id": "27825",
+    "verdier": [
+      "45,8"
+    ]
+  },
+  {
+    "skole_navn": "Aurskog-Høland kommune - Aursmoen skole",
+    "kommune": "Aurskog-Høland (2020 - 2023)",
+    "skole_id": "28073",
+    "verdier": [
+      "44,2"
+    ]
+  },
+  {
+    "skole_navn": "Aurskog-Høland kommune - Bjørkelangen skole",
+    "kommune": "Aurskog-Høland (2020 - 2023)",
+    "skole_id": "28181",
+    "verdier": [
+      "38,3"
+    ]
+  },
+  {
+    "skole_navn": "Aurskog-Høland kommune - Bråte skole",
+    "kommune": "Aurskog-Høland (2020 - 2023)",
+    "skole_id": "28257",
+    "verdier": [
+      "42,6"
+    ]
+  },
+  {
+    "skole_navn": "Bekkestua skole",
+    "kommune": "Bærum (2020 - 2023)",
+    "skole_id": "28124",
+    "verdier": [
+      "46,0"
+    ]
+  },
+  {
+    "skole_navn": "Bjørnegård skole",
+    "kommune": "Bærum (2020 - 2023)",
+    "skole_id": "28186",
+    "verdier": [
+      "45,2"
+    ]
+  },
+  {
+    "skole_navn": "Bærum Alternative skole",
+    "kommune": "Bærum (2020 - 2023)",
+    "skole_id": "27010",
+    "verdier": [
+      "*"
+    ]
+  },
+  {
+    "skole_navn": "Eineåsen skole",
+    "kommune": "Bærum (2020 - 2023)",
+    "skole_id": "28126",
+    "verdier": [
+      "44,2"
+    ]
+  },
+  {
+    "skole_navn": "Gjettum skole",
+    "kommune": "Bærum (2020 - 2023)",
+    "skole_id": "28724",
+    "verdier": [
+      "44,0"
+    ]
+  },
+  {
+    "skole_navn": "Hauger skole",
+    "kommune": "Bærum (2020 - 2023)",
+    "skole_id": "28874",
+    "verdier": [
+      "45,1"
+    ]
+  },
+  {
+    "skole_navn": "Hosletoppen skole",
+    "kommune": "Bærum (2020 - 2023)",
+    "skole_id": "28985",
+    "verdier": [
+      "48,8"
+    ]
+  },
+  {
+    "skole_navn": "Hundsund ungdomsskole",
+    "kommune": "Bærum (2020 - 2023)",
+    "skole_id": "28994",
+    "verdier": [
+      "*"
+    ]
+  },
+  {
+    "skole_navn": "Mølladammen ungdomsskole",
+    "kommune": "Bærum (2020 - 2023)",
+    "skole_id": "26560",
+    "verdier": [
+      "45,6"
+    ]
+  },
+  {
+    "skole_navn": "Norges Realfagsungdomsskole Sandvika AS",
+    "kommune": "Bærum (2020 - 2023)",
+    "skole_id": "29699",
+    "verdier": [
+      "50,5"
+    ]
+  },
+  {
+    "skole_navn": "Norges Toppidrettsgymnas ungdomsskole Bærum AS",
+    "kommune": "Bærum (2020 - 2023)",
+    "skole_id": "26693",
+    "verdier": [
+      "50,6"
+    ]
+  },
+  {
+    "skole_navn": "Ramstad skole",
+    "kommune": "Bærum (2020 - 2023)",
+    "skole_id": "26830",
+    "verdier": [
+      "44,5"
+    ]
+  },
+  {
+    "skole_navn": "Ringstabekk skole",
+    "kommune": "Bærum (2020 - 2023)",
+    "skole_id": "26874",
+    "verdier": [
+      "45,8"
+    ]
+  },
+  {
+    "skole_navn": "Skarva skole (Nedlagt)",
+    "kommune": "Bærum (2020 - 2023)",
+    "skole_id": "27076",
+    "verdier": [
+      "*"
+    ]
+  },
+  {
+    "skole_navn": "Stiftelsen Bærum montessoriskole",
+    "kommune": "Bærum (2020 - 2023)",
+    "skole_id": "27296",
+    "verdier": [
+      "52,1"
+    ]
+  },
+  {
+    "skole_navn": "Vøyenenga skole",
+    "kommune": "Bærum (2020 - 2023)",
+    "skole_id": "27832",
+    "verdier": [
+      "41,3"
+    ]
+  },
+  {
+    "skole_navn": "Østerås skole",
+    "kommune": "Bærum (2020 - 2023)",
+    "skole_id": "27865",
+    "verdier": [
+      "46,9"
+    ]
+  },
+  {
+    "skole_navn": "Feiring skole",
+    "kommune": "Eidsvoll (2020 - 2023)",
+    "skole_id": "28504",
+    "verdier": [
+      "44,5"
+    ]
+  },
+  {
+    "skole_navn": "Råholt ungdomsskole",
+    "kommune": "Eidsvoll (2020 - 2023)",
+    "skole_id": "26954",
+    "verdier": [
+      "41,7"
+    ]
+  },
+  {
+    "skole_navn": "Vilberg ungdomsskole",
+    "kommune": "Eidsvoll (2020 - 2023)",
+    "skole_id": "27760",
+    "verdier": [
+      "38,5"
+    ]
+  },
+  {
+    "skole_navn": "Kirkebygden barne- og ungdomsskole",
+    "kommune": "Enebakk (2020 - 2023)",
+    "skole_id": "29162",
+    "verdier": [
+      "44,4"
+    ]
+  },
+  {
+    "skole_navn": "Mjær ungdomsskole",
+    "kommune": "Enebakk (2020 - 2023)",
+    "skole_id": "26508",
+    "verdier": [
+      "44,2"
+    ]
+  },
+  {
+    "skole_navn": "Drøbak Montessori ungdomsskole AS",
+    "kommune": "Frogn (2020 - 2023)",
+    "skole_id": "28369",
+    "verdier": [
+      "*"
+    ]
+  },
+  {
+    "skole_navn": "Dyrløkkeåsen ungdomsskole ",
+    "kommune": "Frogn (2020 - 2023)",
+    "skole_id": "28374",
+    "verdier": [
+      "44,8"
+    ]
+  },
+  {
+    "skole_navn": "Seiersten ungdomsskole",
+    "kommune": "Frogn (2020 - 2023)",
+    "skole_id": "27020",
+    "verdier": [
+      "44,1"
+    ]
+  },
+  {
+    "skole_navn": "Stiftelsen Soon sjøskole",
+    "kommune": "Frogn (2020 - 2023)",
+    "skole_id": "30216",
+    "verdier": [
+      "*"
+    ]
+  },
+  {
+    "skole_navn": "Gjerdrum ungdomsskole",
+    "kommune": "Gjerdrum (2020 - 2023)",
+    "skole_id": "28718",
+    "verdier": [
+      "43,4"
+    ]
+  },
+  {
+    "skole_navn": "Hurdal skole og kultursenter avd skole",
+    "kommune": "Hurdal (2020 - 2023)",
+    "skole_id": "29555",
+    "verdier": [
+      "40,8"
+    ]
+  },
+  {
+    "skole_navn": "Asak skole",
+    "kommune": "Lillestrøm (2020 - 2023)",
+    "skole_id": "28039",
+    "verdier": [
+      "45,8"
+    ]
+  },
+  {
+    "skole_navn": "Bingsfoss ungdomsskole",
+    "kommune": "Lillestrøm (2020 - 2023)",
+    "skole_id": "36256",
+    "verdier": [
+      "41,6"
+    ]
+  },
+  {
+    "skole_navn": "Bråtejordet skole",
+    "kommune": "Lillestrøm (2020 - 2023)",
+    "skole_id": "29590",
+    "verdier": [
+      "42,2"
+    ]
+  },
+  {
+    "skole_navn": "Frogner skole",
+    "kommune": "Lillestrøm (2020 - 2023)",
+    "skole_id": "36276",
+    "verdier": [
+      "41,8"
+    ]
+  },
+  {
+    "skole_navn": "Kjeller skole",
+    "kommune": "Lillestrøm (2020 - 2023)",
+    "skole_id": "29177",
+    "verdier": [
+      "44,6"
+    ]
+  },
+  {
+    "skole_navn": "Oks friskole Sti",
+    "kommune": "Lillestrøm (2020 - 2023)",
+    "skole_id": "28776",
+    "verdier": [
+      "42,5"
+    ]
+  },
+  {
+    "skole_navn": "Sophie Radich skole",
+    "kommune": "Lillestrøm (2020 - 2023)",
+    "skole_id": "29178",
+    "verdier": [
+      "43,6"
+    ]
+  },
+  {
+    "skole_navn": "Stav skole",
+    "kommune": "Lillestrøm (2020 - 2023)",
+    "skole_id": "27269",
+    "verdier": [
+      "42,3"
+    ]
+  },
+  {
+    "skole_navn": "Sten-Tærud skole",
+    "kommune": "Lillestrøm (2020 - 2023)",
+    "skole_id": "27293",
+    "verdier": [
+      "43,5"
+    ]
+  },
+  {
+    "skole_navn": "Tæruddalen skole",
+    "kommune": "Lillestrøm (2020 - 2023)",
+    "skole_id": "27568",
+    "verdier": [
+      "43,9"
+    ]
+  },
+  {
+    "skole_navn": "Østersund ungdomsskole",
+    "kommune": "Lillestrøm (2020 - 2023)",
+    "skole_id": "27864",
+    "verdier": [
+      "43,0"
+    ]
+  },
+  {
+    "skole_navn": "Fjellsrud skole",
+    "kommune": "Lørenskog (2020 - 2023)",
+    "skole_id": "28548",
+    "verdier": [
+      "43,2"
+    ]
+  },
+  {
+    "skole_navn": "Hammer skole",
+    "kommune": "Lørenskog (2020 - 2023)",
+    "skole_id": "28839",
+    "verdier": [
+      "41,3"
+    ]
+  },
+  {
+    "skole_navn": "Kjenn skole",
+    "kommune": "Lørenskog (2020 - 2023)",
+    "skole_id": "29179",
+    "verdier": [
+      "45,1"
+    ]
+  },
+  {
+    "skole_navn": "Løkenåsen skole",
+    "kommune": "Lørenskog (2020 - 2023)",
+    "skole_id": "29497",
+    "verdier": [
+      "40,5"
+    ]
+  },
+  {
+    "skole_navn": "Lørenskog friskole",
+    "kommune": "Lørenskog (2020 - 2023)",
+    "skole_id": "29498",
+    "verdier": [
+      "39,5"
+    ]
+  },
+  {
+    "skole_navn": "Lørenskog voksenopplæring",
+    "kommune": "Lørenskog (2020 - 2023)",
+    "skole_id": "26833",
+    "verdier": [
+      "36,6"
+    ]
+  },
+  {
+    "skole_navn": "Nannestad ungdomsskole",
+    "kommune": "Nannestad (2020 - 2023)",
+    "skole_id": "26572",
+    "verdier": [
+      "43,0"
+    ]
+  },
+  {
+    "skole_navn": "Hoppensprett Akademiet Brårud AS",
+    "kommune": "Nes (2020 - 2023)",
+    "skole_id": "28973",
+    "verdier": [
+      "*"
+    ]
+  },
+  {
+    "skole_navn": "Runni ungdomsskole",
+    "kommune": "Nes (2020 - 2023)",
+    "skole_id": "26920",
+    "verdier": [
+      "41,3"
+    ]
+  },
+  {
+    "skole_navn": "Vormsund ungdomsskole",
+    "kommune": "Nes (2020 - 2023)",
+    "skole_id": "27827",
+    "verdier": [
+      "*"
+    ]
+  },
+  {
+    "skole_navn": "Alværn ungdomsskole",
+    "kommune": "Nesodden (2020 - 2023)",
+    "skole_id": "28003",
+    "verdier": [
+      "45,5"
+    ]
+  },
+  {
+    "skole_navn": "Bakkeløkka ungdomsskole",
+    "kommune": "Nesodden (2020 - 2023)",
+    "skole_id": "28095",
+    "verdier": [
+      "41,9"
+    ]
+  },
+  {
+    "skole_navn": "Tangenåsen ungdomsskole",
+    "kommune": "Nesodden (2020 - 2023)",
+    "skole_id": "27447",
+    "verdier": [
+      "44,5"
+    ]
+  },
+  {
+    "skole_navn": "Hakadal ungdomsskole",
+    "kommune": "Nittedal (2020 - 2023)",
+    "skole_id": "28813",
+    "verdier": [
+      "40,6"
+    ]
+  },
+  {
+    "skole_navn": "Li skole",
+    "kommune": "Nittedal (2020 - 2023)",
+    "skole_id": "29403",
+    "verdier": [
+      "43,9"
+    ]
+  },
+  {
+    "skole_navn": "Nittedal ungdomsskole",
+    "kommune": "Nittedal (2020 - 2023)",
+    "skole_id": "26618",
+    "verdier": [
+      "43,9"
+    ]
+  },
+  {
+    "skole_navn": "Fløysbonn ungdomsskole",
+    "kommune": "Nordre Follo (2020 - 2023)",
+    "skole_id": "27171",
+    "verdier": [
+      "47,8"
+    ]
+  },
+  {
+    "skole_navn": "Flåtestad ungdomsskole",
+    "kommune": "Nordre Follo (2020 - 2023)",
+    "skole_id": "28586",
+    "verdier": [
+      "46,2"
+    ]
+  },
+  {
+    "skole_navn": "Haugjordet ungdomsskole",
+    "kommune": "Nordre Follo (2020 - 2023)",
+    "skole_id": "28877",
+    "verdier": [
+      "44,2"
+    ]
+  },
+  {
+    "skole_navn": "Hellerasten ungdomsskole",
+    "kommune": "Nordre Follo (2020 - 2023)",
+    "skole_id": "28911",
+    "verdier": [
+      "44,4"
+    ]
+  },
+  {
+    "skole_navn": "Ingieråsen ungdomsskole",
+    "kommune": "Nordre Follo (2020 - 2023)",
+    "skole_id": "29089",
+    "verdier": [
+      "45,7"
+    ]
+  },
+  {
+    "skole_navn": "Kråkstad skole",
+    "kommune": "Nordre Follo (2020 - 2023)",
+    "skole_id": "29273",
+    "verdier": [
+      "43,4"
+    ]
+  },
+  {
+    "skole_navn": "Magasinparken ungdomsskole ",
+    "kommune": "Nordre Follo (2020 - 2023)",
+    "skole_id": "27091",
+    "verdier": [
+      "44,1"
+    ]
+  },
+  {
+    "skole_navn": "Siggerud skole",
+    "kommune": "Nordre Follo (2020 - 2023)",
+    "skole_id": "27056",
+    "verdier": [
+      "45,3"
+    ]
+  },
+  {
+    "skole_navn": "Marikollen ungdomsskole",
+    "kommune": "Rælingen (2020 - 2023)",
+    "skole_id": "29526",
+    "verdier": [
+      "43,7"
+    ]
+  },
+  {
+    "skole_navn": "Sandbekken ungdomsskole og oppvekstsenter",
+    "kommune": "Rælingen (2020 - 2023)",
+    "skole_id": "26987",
+    "verdier": [
+      "45,1"
+    ]
+  },
+  {
+    "skole_navn": "Allergot ungdomsskole",
+    "kommune": "Ullensaker (2020 - 2023)",
+    "skole_id": "27989",
+    "verdier": [
+      "40,4"
+    ]
+  },
+  {
+    "skole_navn": "Gystadmarka ungdomsskole",
+    "kommune": "Ullensaker (2020 - 2023)",
+    "skole_id": "29564",
+    "verdier": [
+      "41,9"
+    ]
+  },
+  {
+    "skole_navn": "Hoppensprett Akademiet AS avd ungdomsskole ",
+    "kommune": "Ullensaker (2020 - 2023)",
+    "skole_id": "28971",
+    "verdier": [
+      "42,7"
+    ]
+  },
+  {
+    "skole_navn": "Nordby ungdomsskole",
+    "kommune": "Ullensaker (2020 - 2023)",
+    "skole_id": "26635",
+    "verdier": [
+      "*"
+    ]
+  },
+  {
+    "skole_navn": "Vesong ungdomsskole",
+    "kommune": "Ullensaker (2020 - 2023)",
+    "skole_id": "27709",
+    "verdier": [
+      "40,5"
+    ]
+  },
+  {
+    "skole_navn": "Voksenopplæringen for Øvre Romerike",
+    "kommune": "Ullensaker (2020 - 2023)",
+    "skole_id": "27808",
+    "verdier": [
+      "*"
+    ]
+  },
+  {
+    "skole_navn": "Grevlingen skole",
+    "kommune": "Vestby (2020 - 2023)",
+    "skole_id": "28763",
+    "verdier": [
+      "45,2"
+    ]
+  },
+  {
+    "skole_navn": "Vestby ungdomsskole",
+    "kommune": "Vestby (2020 - 2023)",
+    "skole_id": "26877",
+    "verdier": [
+      "41,9"
+    ]
+  },
+  {
+    "skole_navn": "Nordbytun ungdomsskole",
+    "kommune": "Ås (2020 - 2023)",
+    "skole_id": "36208",
+    "verdier": [
+      "41,9"
+    ]
+  },
+  {
+    "skole_navn": "Ås ungdomsskole",
+    "kommune": "Ås (2020 - 2023)",
+    "skole_id": "36251",
+    "verdier": [
+      "45,3"
+    ]
+  }
+]

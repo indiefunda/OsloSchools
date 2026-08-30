@@ -1,0 +1,578 @@
+[
+  {
+    "skole_navn": "Abildsø skole",
+    "kommune": "Oslo",
+    "skole_id": "6047",
+    "verdier": [
+      "45,0"
+    ]
+  },
+  {
+    "skole_navn": "Akademiet realfagsskole Oslo AS",
+    "kommune": "Oslo",
+    "skole_id": "20989",
+    "verdier": [
+      "44,7"
+    ]
+  },
+  {
+    "skole_navn": "Apalløkka skole",
+    "kommune": "Oslo",
+    "skole_id": "6380",
+    "verdier": [
+      "42,7"
+    ]
+  },
+  {
+    "skole_navn": "Bjørnholt ungdomsskole",
+    "kommune": "Oslo",
+    "skole_id": "7011",
+    "verdier": [
+      "36,6"
+    ]
+  },
+  {
+    "skole_navn": "Bjørnsletta skole",
+    "kommune": "Oslo",
+    "skole_id": "7013",
+    "verdier": [
+      "46,9"
+    ]
+  },
+  {
+    "skole_navn": "Bjøråsen skole",
+    "kommune": "Oslo",
+    "skole_id": "7017",
+    "verdier": [
+      "39,7"
+    ]
+  },
+  {
+    "skole_navn": "Brannfjell skole",
+    "kommune": "Oslo",
+    "skole_id": "7134",
+    "verdier": [
+      "46,4"
+    ]
+  },
+  {
+    "skole_navn": "Bøler skole",
+    "kommune": "Oslo",
+    "skole_id": "7382",
+    "verdier": [
+      "45,8"
+    ]
+  },
+  {
+    "skole_navn": "Den Tysk-Norske skolen i Oslo Avd grunnskole Sporveisgata",
+    "kommune": "Oslo",
+    "skole_id": "7631",
+    "verdier": [
+      "46,4"
+    ]
+  },
+  {
+    "skole_navn": "Ellingsrud skole",
+    "kommune": "Oslo",
+    "skole_id": "7896",
+    "verdier": [
+      "43,3"
+    ]
+  },
+  {
+    "skole_navn": "Engebråten skole",
+    "kommune": "Oslo",
+    "skole_id": "7936",
+    "verdier": [
+      "46,8"
+    ]
+  },
+  {
+    "skole_navn": "Fagerborg skole",
+    "kommune": "Oslo",
+    "skole_id": "16276",
+    "verdier": [
+      "46,8"
+    ]
+  },
+  {
+    "skole_navn": "Frydenberg skole",
+    "kommune": "Oslo",
+    "skole_id": "8761",
+    "verdier": [
+      "44,1"
+    ]
+  },
+  {
+    "skole_navn": "Fyrstikkalleen skole",
+    "kommune": "Oslo",
+    "skole_id": "8840",
+    "verdier": [
+      "43,1"
+    ]
+  },
+  {
+    "skole_navn": "Granstangen skole",
+    "kommune": "Oslo",
+    "skole_id": "16277",
+    "verdier": [
+      "39,6"
+    ]
+  },
+  {
+    "skole_navn": "Groruddalen skole",
+    "kommune": "Oslo",
+    "skole_id": "9125",
+    "verdier": [
+      "40,1"
+    ]
+  },
+  {
+    "skole_navn": "Haugenstua skole",
+    "kommune": "Oslo",
+    "skole_id": "9431",
+    "verdier": [
+      "39,8"
+    ]
+  },
+  {
+    "skole_navn": "Haugerud skole",
+    "kommune": "Oslo",
+    "skole_id": "9433",
+    "verdier": [
+      "40,4"
+    ]
+  },
+  {
+    "skole_navn": "Hauketo skole",
+    "kommune": "Oslo",
+    "skole_id": "9459",
+    "verdier": [
+      "39,8"
+    ]
+  },
+  {
+    "skole_navn": "Holmlia skole",
+    "kommune": "Oslo",
+    "skole_id": "9741",
+    "verdier": [
+      "39,7"
+    ]
+  },
+  {
+    "skole_navn": "Hovseter skole",
+    "kommune": "Oslo",
+    "skole_id": "9829",
+    "verdier": [
+      "44,1"
+    ]
+  },
+  {
+    "skole_navn": "Humanistskolen",
+    "kommune": "Oslo",
+    "skole_id": "19488",
+    "verdier": [
+      "46,1"
+    ]
+  },
+  {
+    "skole_navn": "Høyenhall skole",
+    "kommune": "Oslo",
+    "skole_id": "10123",
+    "verdier": [
+      "42,2"
+    ]
+  },
+  {
+    "skole_navn": "Jordal skole",
+    "kommune": "Oslo",
+    "skole_id": "10455",
+    "verdier": [
+      "43,2"
+    ]
+  },
+  {
+    "skole_navn": "Karlsrud skole",
+    "kommune": "Oslo",
+    "skole_id": "10565",
+    "verdier": [
+      "43,4"
+    ]
+  },
+  {
+    "skole_navn": "Kastellet skole",
+    "kommune": "Oslo",
+    "skole_id": "10583",
+    "verdier": [
+      "49,3"
+    ]
+  },
+  {
+    "skole_navn": "Kristelig gymnasium AS grunnskole",
+    "kommune": "Oslo",
+    "skole_id": "10946",
+    "verdier": [
+      "47,4"
+    ]
+  },
+  {
+    "skole_navn": "Kuben videregående skole",
+    "kommune": "Oslo",
+    "skole_id": "11027",
+    "verdier": [
+      "26,8"
+    ]
+  },
+  {
+    "skole_navn": "Lambertseter skole",
+    "kommune": "Oslo",
+    "skole_id": "11253",
+    "verdier": [
+      "43,8"
+    ]
+  },
+  {
+    "skole_navn": "Lindeberg skole",
+    "kommune": "Oslo",
+    "skole_id": "11485",
+    "verdier": [
+      "40,8"
+    ]
+  },
+  {
+    "skole_navn": "Linderud skole",
+    "kommune": "Oslo",
+    "skole_id": "11487",
+    "verdier": [
+      "38,6"
+    ]
+  },
+  {
+    "skole_navn": "Lofsrud skole",
+    "kommune": "Oslo",
+    "skole_id": "11549",
+    "verdier": [
+      "39,1"
+    ]
+  },
+  {
+    "skole_navn": "Lycee Francais Rene Cassin Doslo",
+    "kommune": "Oslo",
+    "skole_id": "11650",
+    "verdier": [
+      "*"
+    ]
+  },
+  {
+    "skole_navn": "Lønnebakken skole",
+    "kommune": "Oslo",
+    "skole_id": "11733",
+    "verdier": [
+      "*"
+    ]
+  },
+  {
+    "skole_navn": "Majorstuen skole",
+    "kommune": "Oslo",
+    "skole_id": "11782",
+    "verdier": [
+      "46,2"
+    ]
+  },
+  {
+    "skole_navn": "Manglerud skole",
+    "kommune": "Oslo",
+    "skole_id": "11810",
+    "verdier": [
+      "45,8"
+    ]
+  },
+  {
+    "skole_navn": "Marienlyst skole",
+    "kommune": "Oslo",
+    "skole_id": "11830",
+    "verdier": [
+      "45,7"
+    ]
+  },
+  {
+    "skole_navn": "Midtstuen skole",
+    "kommune": "Oslo",
+    "skole_id": "27",
+    "verdier": [
+      "48,7"
+    ]
+  },
+  {
+    "skole_navn": "Morellbakken skole",
+    "kommune": "Oslo",
+    "skole_id": "156",
+    "verdier": [
+      "46,3"
+    ]
+  },
+  {
+    "skole_navn": "Nordberg skole",
+    "kommune": "Oslo",
+    "skole_id": "538",
+    "verdier": [
+      "49,2"
+    ]
+  },
+  {
+    "skole_navn": "Nordpolen skole",
+    "kommune": "Oslo",
+    "skole_id": "643",
+    "verdier": [
+      "43,9"
+    ]
+  },
+  {
+    "skole_navn": "Nordseter skole",
+    "kommune": "Oslo",
+    "skole_id": "657",
+    "verdier": [
+      "46,2"
+    ]
+  },
+  {
+    "skole_navn": "Nordstrand ungdomsskole",
+    "kommune": "Oslo",
+    "skole_id": "38323",
+    "verdier": [
+      "46,3"
+    ]
+  },
+  {
+    "skole_navn": "Norlights International School Oslo AS",
+    "kommune": "Oslo",
+    "skole_id": "19849",
+    "verdier": [
+      "*"
+    ]
+  },
+  {
+    "skole_navn": "Nyskolen i Oslo grunnskole",
+    "kommune": "Oslo",
+    "skole_id": "3641",
+    "verdier": [
+      "46,5"
+    ]
+  },
+  {
+    "skole_navn": "Oppsal skole",
+    "kommune": "Oslo",
+    "skole_id": "1202",
+    "verdier": [
+      "42,8"
+    ]
+  },
+  {
+    "skole_navn": "Oslo montessoriskole",
+    "kommune": "Oslo",
+    "skole_id": "1315",
+    "verdier": [
+      "49,2"
+    ]
+  },
+  {
+    "skole_navn": "Oslo voksenopplæring Skullerud",
+    "kommune": "Oslo",
+    "skole_id": "1337",
+    "verdier": [
+      "*"
+    ]
+  },
+  {
+    "skole_navn": "Ris skole",
+    "kommune": "Oslo",
+    "skole_id": "2120",
+    "verdier": [
+      "47,8"
+    ]
+  },
+  {
+    "skole_navn": "Rommen skole",
+    "kommune": "Oslo",
+    "skole_id": "2199",
+    "verdier": [
+      "36,1"
+    ]
+  },
+  {
+    "skole_navn": "Ruseløkka skole",
+    "kommune": "Oslo",
+    "skole_id": "2271",
+    "verdier": [
+      "44,2"
+    ]
+  },
+  {
+    "skole_navn": "Ryenberget skole",
+    "kommune": "Oslo",
+    "skole_id": "2279",
+    "verdier": [
+      "44,5"
+    ]
+  },
+  {
+    "skole_navn": "Sagene skole",
+    "kommune": "Oslo",
+    "skole_id": "2389",
+    "verdier": [
+      "45,2"
+    ]
+  },
+  {
+    "skole_navn": "Skullerud skole",
+    "kommune": "Oslo",
+    "skole_id": "2970",
+    "verdier": [
+      "44,5"
+    ]
+  },
+  {
+    "skole_navn": "Skøyenåsen skole",
+    "kommune": "Oslo",
+    "skole_id": "2978",
+    "verdier": [
+      "44,7"
+    ]
+  },
+  {
+    "skole_navn": "Sofienberg skole",
+    "kommune": "Oslo",
+    "skole_id": "3061",
+    "verdier": [
+      "44,0"
+    ]
+  },
+  {
+    "skole_navn": "Sollerudstranda skole",
+    "kommune": "Oslo",
+    "skole_id": "3125",
+    "verdier": [
+      "36,0"
+    ]
+  },
+  {
+    "skole_navn": "St Sunniva skole avd Undervisning",
+    "kommune": "Oslo",
+    "skole_id": "3292",
+    "verdier": [
+      "47,5"
+    ]
+  },
+  {
+    "skole_navn": "Stasjonsfjellet skole",
+    "kommune": "Oslo",
+    "skole_id": "3352",
+    "verdier": [
+      "42,4"
+    ]
+  },
+  {
+    "skole_navn": "Stiftelsen montessoriskolen Lyse",
+    "kommune": "Oslo",
+    "skole_id": "3625",
+    "verdier": [
+      "48,9"
+    ]
+  },
+  {
+    "skole_navn": "Teglverket skole",
+    "kommune": "Oslo",
+    "skole_id": "16348",
+    "verdier": [
+      "41,2"
+    ]
+  },
+  {
+    "skole_navn": "Tokerud skole",
+    "kommune": "Oslo",
+    "skole_id": "4422",
+    "verdier": [
+      "38,9"
+    ]
+  },
+  {
+    "skole_navn": "Uranienborg skole",
+    "kommune": "Oslo",
+    "skole_id": "4928",
+    "verdier": [
+      "45,5"
+    ]
+  },
+  {
+    "skole_navn": "Veitvet skole",
+    "kommune": "Oslo",
+    "skole_id": "5150",
+    "verdier": [
+      "40,4"
+    ]
+  },
+  {
+    "skole_navn": "Vestre Aker skole",
+    "kommune": "Oslo",
+    "skole_id": "5256",
+    "verdier": [
+      "*"
+    ]
+  },
+  {
+    "skole_navn": "Vetland skole grunnskole",
+    "kommune": "Oslo",
+    "skole_id": "5292",
+    "verdier": [
+      "41,6"
+    ]
+  },
+  {
+    "skole_navn": "Voldsløkka skole",
+    "kommune": "Oslo",
+    "skole_id": "39058",
+    "verdier": [
+      "41,7"
+    ]
+  },
+  {
+    "skole_navn": "Vollebekk skole",
+    "kommune": "Oslo",
+    "skole_id": "20618",
+    "verdier": [
+      "44,9"
+    ]
+  },
+  {
+    "skole_navn": "Wang Ung Oslo AS",
+    "kommune": "Oslo",
+    "skole_id": "17388",
+    "verdier": [
+      "49,1"
+    ]
+  },
+  {
+    "skole_navn": "Øraker skole",
+    "kommune": "Oslo",
+    "skole_id": "5738",
+    "verdier": [
+      "44,9"
+    ]
+  },
+  {
+    "skole_navn": "Østmarka skole",
+    "kommune": "Oslo",
+    "skole_id": "5793",
+    "verdier": [
+      "42,1"
+    ]
+  },
+  {
+    "skole_navn": "Årvoll skole",
+    "kommune": "Oslo",
+    "skole_id": "5971",
+    "verdier": [
+      "43,6"
+    ]
+  }
+]
