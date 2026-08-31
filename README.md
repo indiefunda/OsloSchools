@@ -22,11 +22,21 @@ This is the honest, current state of what has been built in the bronze layer.
 | Data | Source | Files | Notes |
 |------|--------|-------|-------|
 | Grunnskole bullying (mobbing) | Elevundersøkelsen table 150 | `gs_mobbing_*.json` (5 years) | 3 questions, per school×year×trinn, both counties |
-| Grunnskole violence (vold/knives/fights) | Elevundersøkelsen table 149 | `gs_vold_*.json` (5 years) | "Trygt miljø" theme, per school×year×trinn |
+| **Mobbing composite indicator** | Elevundersøkelsen table 150 | `gs_mobbing_indeks_*.json` (5 years) | `EUIndeks_1398` "Mobbing på skolen" — single `AndelMobbet` per school×year covering all 3 bullying questions |
+| **Trivsel (wellbeing) indicator** | Elevundersøkelsen table 148 | `gs_trivsel_*.json` (5 years) | `EUIndeks_1379` — mean Score (1-5) + answer-option distribution per school×year |
+| **Trivsel: "Trives du på skolen?"** | Elevundersøkelsen table 148 | `gs_trivsel_skolen_*.json` (5 years) | `Q6832` — the individual wellbeing question feeding the composite (andel per answer option) |
+| **Bullying TYPES (what kind)** | Elevundersøkelsen table 149 | `gs_mobbing_typer_*.json` (5 years) | `Q335/355/380` "...på en eller flere av disse måtene?" — utestengt, slått, kalt stygge ting, holdt utenfor, etc. (per answer alternative) |
+| **Perpetrator (andel som mobber)** | Elevundersøkelsen table 149 | `gs_mobbing_utover_*.json` (5 years) | `Q364/667/369` — "har du selv vært med på å mobbe?" (skolen, digitalt) |
+| **Reporting culture** | Elevundersøkelsen table 149 | `gs_mobbing_sierfra_*.json` (5 years) | `Q668` — "pleier elevene å si fra til lærerne hvis noen blir mobbet?" ⚠️ sparse upstream (7-32 schools) |
+| **VGO mobbing (videregående)** | Elevundersøkelsen table 153 | `vgo_mobbing_*.json` (5 years) | `Q334/354/379` + `Q353` "gjorde skolen noe for å hjelpe deg?" + `Q668`; school level = EnhetNivaa 3; 77-83 VGS schools |
+| Grunnskole violence (vold/knives/fights) | Elevundersøkelsen table 149 | `gs_vold_*.json` (5 years) | "Trygt miljø" theme. **2021-22 to 2023-24: complete. 2024-25/2025-26: school-level data heavily suppressed upstream (~5-16 schools publish); use county/kommune level for those years** |
 | **Grunnskole grades (karakterer)** | **USS API** | `karakterer/*.json` (6y × 3 types) | Per school×subject×grade-type average grade |
 | **Grunnskolepoeng** | **USS API** | `grunnskolepoeng/*.json` (6 years) | Average grunnskolepoeng per school |
-| **Nasjonale prøver (school level)** | **USS API** | `nasjonale_proever_skole/*.json` (6y × 3 subjects) | Regning/Lesing/Engelsk per school |
+| **Nasjonale prøver 8/9 (school level)** | **USS API** | `nasjonale_proever_skole/*.json` (4y × 3 subjects) | Regning/Lesing/Engelsk, 8th+9th grade |
+| **Nasjonale prøver 5 (school level)** | **USS API** | `nasjonale_proever_skole/*_5trinn.json` (4y × 3 subjects) | Regning/Lesing/Engelsk, 5th grade |
 | **Lærer kompetanse (with/without studies)** | **USS API** | `laerer_kompetanse/*.json` (6 years) | Share of teaching by competent teachers |
+| **GSI student resources** | **USS API** | `gsi_elever/*.json` (6 years) | GSI Q1 elevtall, Q2 spesialundervisning, Q3 **forsterket opplæring i norsk** (minority-language proxy). ⚠️ Raw 48-value `verdier` arrays — column layout = Analysebrettet GSI report definition (silver-layer mapping) |
+| **School details + coordinates** | NSR API | `school_details.json` | 604 units (578 schools + 26 spesialskoler/ressurssentre), 553 with map coordinates |
 | School↔county mapping | NSR + statistikkbank | `skole_fylke_mapping.json` | **578 real schools** (240 Oslo + 338 Akershus) |
 | USS skole_id↔org mapping | USS filterVerdier | `uss_skole_id_mapping.json` | **Join key**: maps USS `skole_id` → NSR `organisasjonsnummer` |
 | School org-number list | NSR | `oslo_akershus_orgs.json` | 578 real schools (excludes gyms/companies) |
@@ -35,11 +45,12 @@ This is the honest, current state of what has been built in the bronze layer.
 **❌ NOT YET IMPLEMENTED (gaps to address):**
 | Data | Why missing | Effort |
 |------|-------------|--------|
-| **Videregående (VGO)** grades + data | USS has a VGO scheme, not yet added | Medium |
-| **Learning-environment indicators (elevundersøkelse)** | Removed to reduce volume (was 145 MB); re-add if needed | Low |
+| **Videregående (VGO)** grades/absence/completion | VGO mobbing is now done; the rest of the USS VGO scheme not yet added | Medium |
+| **Teacher/staff survey (Lærerundersøkelsen)** | ⚠️ NOT available per school in any open API (see KEY GAPS #7) | N/A |
+| **Learning-environment indicators (elevundersøkelse)** | Only Trivsel fetched so far; rest of table 148 available | Low |
 
 **The safety data you specifically asked about (drugs, knives, fights):**
-- **Knives/weapons & fights/violence** — ✅ available in `gs_vold_*.json` (Tema table 149, "Trygt miljø" theme, question 388 = "angrepet med våpen").
+- **Knives/weapons & fights/violence** — ✅ available in `gs_vold_*.json` (Tema table 149, "Trygt miljø" theme, question 388 = "angrepet med våpen") for **2021-22 to 2023-24** at school level. ⚠️ **For 2024-25 and 2025-26, Udir heavily suppresses school-level violence cells** (the redesigned survey publishes school-level vold data for only ~5-16 of 578 schools). For those years, query county/kommune-level aggregates (EnhetNivaa 2/3) instead — the school-level files contain what the API publishes.
 - **Drugs** — ❌ **NOT a topic in the Elevundersøkelsen.** The student survey does not ask about drugs/narcotics. There is no drug data in any of these sources.
 
 ### ⚠️ IMPORTANT: Real school counts (the NSR "ErSkole" filter includes JUNK)
@@ -53,8 +64,56 @@ This keeps public + private schools but excludes the junk (gyms, companies). Rea
 - **Oslo**: 240 real schools (171 grunnskoler + 80 videregående; 203 public + 37 private)
 - **Akershus**: 338 real schools (293 grunnskoler + 55 videregående; 303 public + 35 private)
 
+**Plus 26 additional educational units** (spesialskoler, ressurssentre,
+"forsterket skoletilbud", some steinerskoler) that NSR lists with
+`ErSkole == true` but WITHOUT the grunnskole/vgs flag — they are included in
+the model because they appear in the actual data (GSI, elevundersøkelsen) and
+have students. Total **604 units** (248 Oslo + 356 Akershus), of which **553
+have map coordinates**. Non-school NSR units (gyms, padel, companies) and
+kommune-level SENTRALT aggregates are excluded from the facts.
+
 ### ⚠️ IMPORTANT: Join key between USS data and NSR data
 The **USS API** (grades, grunnskolepoeng, national tests, teacher competence) uses an **internal `skole_id`** (e.g. `6047`), NOT the NSR organisation number (e.g. `974589648`). To join USS data to the NSR school master data (locations, student counts, etc.), use the **`bronze/nsr/uss_skole_id_mapping.json`** which maps `skole_id` → `organisasjonsnummer`. All USS-derived bronze files now include the `organisasjonsnummer` field.
+
+### 📊 DATA QUALITY — what we can CONFIDENTLY report on
+Coverage = distinct schools with data (after full audit).
+
+| Dataset | Oslo schools | Akershus schools | Years | Status |
+|---------|-------------|------------------|-------|--------|
+| Grades (standpunkt) | 67-70 | 87-93 | 2020-21 to 2025-26 (6y) | ✅ **Solid** |
+| Grades (muntlig/skriftlig eksamen) | 60-68 | 85-91 | 2022-23 to 2025-26 (4y) | ✅ **Solid** (exams cancelled 2020-21/2021-22 → files are `[]`) |
+| Grunnskolepoeng | 65-70 | 88-92 | 2020-21 to 2025-26 (6y) | ✅ **Solid** |
+| National tests 8/9 | 69-71 | 89-110 | 2022-23 to 2025-26 (4y) | ✅ **Solid** |
+| National tests 5 | 120-125 | 194-201 | 2022-23 to 2025-26 (4y) | ✅ **Solid** |
+| Teacher competence | 163-167 | 287-299 | 2020-21 to 2025-26 (6y) | ✅ **Solid** |
+| Bullying | yes | yes | 2021-22 to 2025-26 (5y) | ✅ **Solid** |
+| Bullying composite (andel mobbet) | ~414-429 | ~414-429 | 2021-22 to 2025-26 (5y) | ✅ **Solid** |
+| Bullying types (what kind) | ~405-417 | ~405-417 | 2021-22 to 2025-26 (5y) | ✅ **Solid** |
+| Perpetrator (andel som mobber) | ~414-429 | ~414-429 | 2021-22 to 2025-26 (5y) | ✅ **Solid** |
+| Reporting culture (Q668) | 7-32 | 7-32 | 2021-22 to 2025-26 (5y) | ⚠️ **Sparse upstream** (question rarely published at school level) |
+| VGO mobbing | 77-83 | 77-83 | 2021-22 to 2025-26 (5y) | ✅ **Solid** (of 135 VGS schools) |
+| Trivsel/wellbeing | ~414-429 | ~414-429 | 2021-22 to 2025-26 (5y) | ✅ **Solid** |
+| Trivsel "Trives du på skolen?" | ~414-429 | ~414-429 | 2021-22 to 2025-26 (5y) | ✅ **Solid** |
+| GSI student resources (elevtall/spesialundervisning/forsterket norsk) | 163-167 | 287-299 | 2020-21 to 2025-26 (6y) | ✅ **Solid** (clean school-level counts; `*` where prikket) |
+| Violence/knives | yes | yes | 2021-22 to 2025-26 (5y) | ⚠️ **Solid 2021-22→2023-24; 2024-25/2025-26 school-level heavily suppressed upstream** |
+| Map coordinates | 553 of 604 | | current | ✅ **Solid** |
+
+**Notes on coverage:**
+- **Grades/poeng/tests** only cover **grunnskoler with 10th grade** (ungdomsskoler) that have data — NOT barneskoler (1-7) or videregående. This is expected, not a gap.
+- **National tests** only exist for **2022-23 to 2025-26** (the API has no earlier years).
+- **5th-grade national tests** cover fewer schools (5th grade is held in barneskoler).
+- Coverage is consistent across years (no big year-to-year gaps).
+
+### ⚠️ CRITICAL FIXES MADE (do not repeat these bugs)
+1. **National tests used wrong year format.** The API uses `SkoleAarID` (8-digit, e.g. `20222023`), NOT the grade `TidID` format (`202106`). Using the wrong format caused the API to silently return the **default (latest) year** for all files. **Fixed** — national tests now use `SkoleAarID` and have correct per-year data.
+2. **Teacher competence used wrong TidID format.** GSI uses `TidID` ending in `10` (e.g. `202110`), NOT `06`. **Fixed.**
+3. **2023-24 school year is under Viken, not Akershus.** The 2023-24 school year ran Aug 2023-Jun 2024, before the Jan 2024 county reform. So Akershus data for 2023-24 is under Viken (-535), not Akershus (-785). **Fixed.**
+4. **National tests missing 5th grade.** Only 8th/9th (Report 1) was fetched. **Added** 5th grade (Report 2).
+5. **No map coordinates.** The NSR detailed endpoint was never run. **Added** `school_details.json` with 530 coordinates (reproducible via `scripts/build_school_details.py`).
+6. **Exam-grade year fallback (2020-21/2021-22 contamination).** The USS grades API **silently returns the latest year's data when the requested TidID has no data** — `oslo_muntlig/skriftlig_eksamen_202106/202206.json` were byte-identical to the 2025-26 files (muntlig/skriftlig eksamen were cancelled during COVID, so the API fell back). **Fixed** — `ingest_karakterer.py` never fetches exam grades for 2020-21/2021-22 (writes `[]`), and a generic fallback detector rewrites any earlier year whose content is byte-identical to a later year as `[]`. `scripts/validate_bronze.py` flags any recurrence.
+7. **Truncated Elevundersøkelsen pagination.** The statistikkbanken API paginates via `sideNummer` (pages are disjoint), but the old ingestion stopped after page 1 for large result sets — the violence table files contained only **19-33% of rows** and the Viken-era mobbing files were also truncated (missing the "mobbet av voksne" question entirely). **Fixed** — `ingest_elevundersokelsen.py` now fetches all pages, validates the row count against the API's `RaderTotalt`, and **refuses to write a truncated file** (raises instead).
+8. **Viken-era filtering dropped schools.** The old code filtered Viken(30) rows using an org-number whitelist built from a single year's data (77 Akershus schools — incl. all VGS — had no old code and their rows were dropped). **Fixed** — filtering now uses each row's own `Kommunekode` (3019-3037 = old Akershus municipalities).
+9. **`ingest_ressurser.py` was not actually incremental.** The API fetch happened *before* the file-existence check, so every re-run hammered the API. **Fixed** — fetches are now lazy (`save_if_missing`).
 
 ## Architecture
 
@@ -290,7 +349,7 @@ The **grunnskole (GSK)** tables (148, 149, 150, 151) and **videregående (VGO)**
 
 - **GSK Mobbing (150):** Each row is a school × trinn × question, with a single **`AndelMobbet`** percentage. This is the clean source for the "bullying numbers" requirement. Confirmed working with `filter=EnhetID(-12)_EnhetNivaa(4)_Fylkekode(03_32)_KjoennID(-10)_TidID({year})` → returns per-school rows.
 
-- **VGO Mobbing (153):** Has extra dimensions `ProgramomraadeID` (program area), `TemaID` (theme), and **`SvaralternativID`** (answer alternatives). It does NOT have a single `AndelMobbet` — instead it has `Score`, `Standardavvik`, `AndelBesvart`, `AntallBesvart` per answer alternative. The full dataset is much larger (`RaderTotalt` ~478k for one year). A simple `filter=Fylkekode(03)_TidID(202212)` returns rows with `SvaralternativNavn` like "Ikke særlig fornøyd". **This table is more complex and may not be needed for the core bullying metric.**
+- **VGO Mobbing (153):** Has extra dimensions `ProgramomraadeID` (program area), `TemaID` (theme), and **`SvaralternativID`** (answer alternatives). It does NOT have a single `AndelMobbet` — instead it has `Score`, `Standardavvik`, `AndelBesvart`, `AntallBesvart` per answer alternative. **Implemented** in `vgo_mobbing_*.json` (Q334/354/379 victim + Q353 "gjorde skolen noe for å hjelpe deg?" + Q668 reporting). **School level is `EnhetNivaa(3)`** for VGO (not 4 like GSK), and VGO rows carry no `Kommunekode`, so Viken-era filtering uses the NSR org whitelist. Coverage: 77-83 of the 135 videregående schools.
 
 **Recommendation:** Use the **GSK Mobbing table (150)** as the primary source for the bullying metric (`AndelMobbet`). The VGO tables are optional and require handling the answer-alternative structure.
 
@@ -321,6 +380,11 @@ The violence/knives/fights data is in the **Tema table (149)**, NOT the Mobbing 
 2. `Jeg har blitt angrepet med våpen` — **attacked with a weapon (covers knives)**
 3. `Jeg har fått synlige skader på grunn av vold` — visible injuries from violence
 4. `Jeg har mottatt legehjelp på grunn av vold` — received medical help
+
+**⚠️ Vold row structure & pagination (important for the silver layer):**
+- The Tema table (149) rows are **per answer alternative** (`SvaralternativKode`/`SvaralternativNavn`, e.g. "Flere ganger i uken"), each with `Score`, `Standardavvik`, `AndelBesvart`/`AntallBesvart`. There is **no trinn dimension** in these rows (unlike the Mobbing table).
+- The API paginates via `sideNummer`; the old ingestion stopped after page 1 and saved only 19-33% of the rows. `ingest_elevundersokelsen.py` now fetches all pages and validates against `RaderTotalt`.
+- ⚠️ **2024-25/2025-26 school-level coverage is heavily suppressed upstream** (only 16 and 5 of 578 schools publish; ~150 schools for 2021-24). For those two years use county/kommune-level aggregates (`EnhetNivaa` 2/3) instead of school level.
 
 **⚠️ Drugs are NOT in the Elevundersøkelsen.** There are no questions about drugs/narcotics in any of these sources. The survey covers bullying and violence only.
 
@@ -431,11 +495,16 @@ The CSV files are **fully anonymous at the individual-student level**. The colum
 **Score coding:** `0` = wrong/blank, `1`=1 point, `2`=2 points, `3`=3 points, `NA` = student not assigned that item. Anchor items (repeated across years) are marked with an `A` prefix.
 
 ### School-level national test results — the REAL source
-School-level national test results **are available**, but only through the **Skoleporten/Analysebrettet** (Qlik-based), NOT through the anonymous CSVs. See section 5 below. **This is a major gap for the bronze layer** — school-level national test scores require scraping the Qlik dashboard or finding an alternative.
+The anonymous CSVs above are **not** usable for school-level reporting. However, **school-level national test results ARE available** via the **USS API** (section 5) — the `NasjonaleProever` table. This was implemented in `ingest_ressurser.py`:
+- **Report 1**: 8th + 9th grade (Regning/Lesing/Engelsk)
+- **Report 2**: 5th grade (Regning/Lesing/Engelsk)
+- Years **2022-23 to 2025-26** (the API has no earlier national test data)
+- Data format: `[8.score, 8.mastery, 9.score, 9.mastery]` per school for Report 1 (Engelsk has only 2 values — the test is not held at 9th grade). **Report 2 (5th grade) rows carry a 20-value array** (score plus per-mastery-level shares); the exact column layout must be mapped from the Analysebrettet report definition in the silver layer.
+- **Critical:** uses `SkoleAarID` in 8-digit format (e.g. `20222023`), NOT the grade `TidID` format.
 
 ---
 
-## 4. GSI — Grunnskolens Informasjonssystem (Teacher competence / resource data) ⚠️ PARTIAL
+## 4. GSI — Grunnskolens Informasjonssystem (Teacher competence / resource data) ✅ VIA USS API
 
 **Website:** `https://gsi.udir.no/` (redirects to `https://www.udir.no/tall-og-forskning/innrapportering/gsi/`)
 **Dataset on data.norge.no:** "Årsverk i grunnskolen" `https://data.norge.no/datasets/2aa649c0-c343-3c9f-a7db-42e455a4bb32`
@@ -447,20 +516,32 @@ GSI is the source for detailed **resource data** in primary schools, including:
 - Årsverk (full-time equivalents) for teachers and assistants
 - Number of teacher-years with/without required competence
 
-### ⚠️ Limitation
-The **"with/without needed studies" (kompetanse) data is NOT available via a clean open REST API.** The GSI data is:
-- Reported through the GSI web portal (login required for reporting)
-- Published as aggregate statistics on Udir's statistics pages and in the Qlik-based **Analysebrettet**
-- The "Årsverk i grunnskolen" dataset on data.norge.no has **no documented API** — only a description
+### ✅ Teacher competence IS available via the USS API
+The **"share of teaching by competent teachers" (kompetanse)** data IS available through the **USS API** (section 5), in the `GSK/GSI` table, **report 2, question 17** ("Andel undervisning gitt av lærere med godkjent utdanning"). This was implemented in `ingest_ressurser.py`.
 
-**This is a gap.** To get school-level teacher-competence data for the bronze layer, you must either:
-1. Scrape the **Analysebrettet** Qlik dashboard (complex, see section 5), OR
-2. Find an alternative source (SSB / KOSTRA may have aggregate municipality-level data), OR
-3. Use the NSR `AntallAnsatte` (total employees) as a proxy (but this does NOT distinguish competent vs. non-competent teachers).
+**Endpoint:**
+```
+GET /Statistikk/GSK/GSI/2/1/data?filter=EnhetID({fylke})_TidID({year})_SpoersmaalID(17)&radSti={path}
+```
+
+**Critical notes:**
+- GSI uses `TidID` in a **different format than grades** — it ends in `10` (e.g. `202110` = 2021-22), NOT `06`.
+- The 2023-24 school year is under **Viken (-535)**, not Akershus (-785), because the school year predates the Jan 2024 county reform.
+- Other useful GSI questions: `6`=antall lærere, `8`=antall lærerårsverk, `16`=timer med godkjent utdanning, `17`=andel med godkjent utdanning.
+
+### ✅ GSI student resources (elevtall, spesialundervisning, forsterket norsk) — implemented
+`ingest_ressurser.py` also fetches GSI **report 2, questions 1+2+3** into `bronze/gsi_elever/`:
+- **Q1 = Antall elever** (per-year elevtall, unlike the NSR snapshot)
+- **Q2 = Antall elever med individuelt tilrettelagt opplæring/spesialundervisning**
+- **Q3 = Antall elever med forsterket opplæring i norsk** ← the published **minority-language proxy** (students with limited Norwegian proficiency; the modern equivalent of "minoritetsspråklige elever")
+
+**⚠️ Data-availability caveats:**
+1. **Udir suppresses the classic "minoritetsspråklige elever" figures below national level** for privacy (the GSI system states: "Noen tall er skjult på fylke, kommune og skolenivå... Dette gjelder blant annet forhold knyttet til spesialundervisning og språklige minoriteter"). School-level values come back as `*` where suppressed; non-suppressed schools show real values. For the suppressed cells you must request innsyn from Udir (`post@utdanningsdirektoratet.no`).
+2. The USS GSI rows carry **raw 48-value `verdier` arrays** whose column layout is the Analysebrettet GSI report definition — mapping those columns is a **silver-layer task** (the bronze files keep the raw arrays as-is).
 
 ---
 
-## 5. Skoleporten / Analysebrettet — GRADES + NATIONAL TESTS + COMPETENCE ⚠️ QLIK-BASED (HARD)
+## 5. Skoleporten / Analysebrettet — GRADES + NATIONAL TESTS + COMPETENCE ✅ VIA USS API
 
 **Analysebrettet:** `https://analysebrettet.udir.no/`
 **Reporting API base:** `https://statistikkportalen.udir.no/api/rapportering/rest/v1/`
@@ -613,43 +694,93 @@ python scripts/build_skole_fylke_mapping.py
 # 2. Build the USS skole_id → org number mapping (join key for USS data)
 python scripts/build_uss_skole_id_mapping.py
 
-# 3. Fetch Elevundersøkelsen (bullying + violence) — incremental, skips existing files
+# 3. Build school details (coordinates, elevtall, ansatte) - 578 API calls, ~2 min
+#    (incremental: no-op while bronze/nsr/school_details.json exists)
+python scripts/build_school_details.py
+
+# 4. Fetch Elevundersøkelsen (bullying + violence) — incremental, skips existing files
 python scripts/ingest_elevundersokelsen.py
 
-# 4. Fetch Grunnskole grades (karakterer) from USS API — incremental
+# 5. Fetch Grunnskole grades (karakterer) from USS API — incremental
 python scripts/ingest_karakterer.py
 
-# 5. Fetch grunnskolepoeng + national tests + teacher competence from USS API
+# 6. Fetch grunnskolepoeng + national tests + teacher competence from USS API
 python scripts/ingest_ressurser.py
 
-# 6. Fetch geography reference
+# 7. Fetch geography reference
 python scripts/ingest_geografi.py
+
+# 8. VALIDATE the bronze layer (catches truncated/contaminated data)
+python scripts/validate_bronze.py
+
+# 9. Build the SILVER layer (cleaned, typed parquet tables)
+python scripts/build_silver.py
+
+# 10. Build the GOLD star model for Power BI (dimensions + facts, validated)
+python scripts/build_gold.py
 ```
+
+The gold layer is the Power BI import: `gold/dim_*.parquet` + `gold/fact_*.parquet`
+(see `docs/data_dictionary.md` for the full model description, columns and
+relationships).
+
+## 🖱️ One-button update (for non-programmers)
+
+Double-click **`start.bat`**. It:
+
+1. creates a Python virtual environment (`.venv`) on first run,
+2. installs the dependencies (pandas + pyarrow) automatically,
+3. starts a small local web app and opens your browser:
+   **http://127.0.0.1:8765**
+
+On the page, click **▶ Kjør oppdatering**. The pipeline then runs step by step
+and streams the output into an integrated terminal:
+
+```
+ 1 Skolekartlegging (NSR-mapping)     6 Poeng / prøver / kompetanse / GSI
+ 2 USS nøkkelkart                     7 Geografi
+ 3 Skoledetaljer + kartkoordinater    8 Validering av bronze
+ 4 Elevundersøkelsen                  9 Silver-laget (parquet)
+ 5 Karakterer                        10 Gold-laget (Power BI-modell)
+```
+
+Each step shows ✅/❌ as it finishes; the log is the same output you would get
+from the command line. New school years (e.g. 2026-27) are picked up
+automatically when the APIs publish them — **run it once a year, no code edits
+needed**. When it says "✅ Ferdig", import `gold/` into Power BI.
+
+**Incremental behavior:** bronze re-runs skip everything already downloaded
+(only new years are fetched from the APIs), so the yearly run takes a couple of
+minutes, not hours. Silver/Gold rebuild locally in seconds.
 
 ## Recommended ingestion approach
 
-### Step 1 — NSR school master (Python script `scripts/ingest_nsr.py`)
+### Step 1 — NSR school master (Python script `scripts/build_skole_fylke_mapping.py`)
 1. Call `GET /v4/enheter/fylke/03` and `/v4/enheter/fylke/32` (paginate with `antallperside=1000` and `sidenummer`).
-2. Keep only entries where `ErSkole == true`.
+2. Keep only entries where `ErSkole == true AND (ErGrunnskole OR ErVideregaaendeSkole)` — this excludes the ~1000 junk units (gyms, companies). Real count: **578 schools**.
 3. For each school, call `GET /v4/enhet/{organisasjonsnummer}` to get `Koordinat`, `Elevtall`, `AntallAnsatte`, `Skoletrinn*`, address, etc.
 4. Save raw JSON to `/bronze/nsr/`.
-5. **Handle rate limits** — add a small delay between calls; there are ~1900+ schools in Oslo+Akershus.
+5. **Handle rate limits** — add a small delay between calls; there are 578 real schools in Oslo+Akershus.
 
 ### Step 2 — Elevundersøkelsen (Python script `scripts/ingest_elevundersokelsen.py`)
-1. For each year (`202112` … `202512`) and each table (150, 153 for mobbing; 148, 152 for indikator):
-2. Query `GET /Eksport/{id}/data?filter=TidID({year})_EnhetID(-12)_EnhetNivaa(4)_Fylkekode(03_32)_KjoennID(-10)` — get all schools in Oslo (03) and Akershus (32).
-3. Use `format=0` (JSON) or `format=1` (CSV). For large volumes, use the **full-dataset CSV zips** from the API console.
+1. For each year (`202112` … `202512`) and each table (150 for mobbing; 149 for vold):
+2. Query `GET /Eksport/{id}/data?filter=TidID({year})_EnhetID(-12)_EnhetNivaa(4)_Fylkekode(03_30/32)_KjoennID(-10)` — get all schools in Oslo (03) and Akershus (30=Viken for 2021-23, 32 for 2023-26).
+3. Use `format=0` (JSON).
 4. Save raw output to `/bronze/elevundersokelsen/`.
-5. Note: `AndelMobbet` comes as comma-decimal string; `*` = suppressed.
+5. Note: `AndelMobbet` comes as comma-decimal string; `*` = suppressed. Deduplicate rows (the API returns duplicates).
 
-### Step 3 — Nasjonale prøver (Python script `scripts/ingest_nasjonale_prover.py`)
-1. Download the CSV files (research-only; no school ID). Keep for possible national-level analysis.
+### Step 3 — Nasjonale prøver (Python script `scripts/ingest_ressurser.py`)
+1. Fetch school-level national tests via the **USS API** (`NasjonaleProever` table, Reports 1 & 2).
+2. Use `SkoleAarID` in 8-digit format (e.g. `20222023`), NOT the grade `TidID` format.
+3. Years available: 2022-23 to 2025-26.
 
 ### Step 4 — Geografi reference (Python script `scripts/ingest_geografi.py`)
 1. Pull counties/municipalities from NXR fellestjeneste (SSB Klass).
 
-### Step 5 — Grades + competence (⚠️ needs decision)
-The grade data and school-level national tests are **not** available via a clean API. **Recommended approach:** use a headless browser to scrape the **Analysebrettet** Qlik dashboard for the specific schools, OR defer this and use the Elevundersøkelsen + NSR data first. This is the known gap to flag to the user.
+### Step 5 — Grades + grunnskolepoeng + competence (Python script `scripts/ingest_karakterer.py` + `ingest_ressurser.py`)
+1. **Grades** via USS API (`ResultatFagG` table). Uses `TidID` in `06` format.
+2. **Grunnskolepoeng** via USS API (`ResultatG` table). Uses `TidID` in `06` format.
+3. **Teacher competence** via USS API (`GSI` report 2, Q17). Uses `TidID` in `10` format (different from grades!).
 
 ---
 
@@ -658,20 +789,37 @@ The grade data and school-level national tests are **not** available via a clean
 ```
 OsloSchools/
 ├── README.md              ← this file
+├── start.bat              ← ONE-CLICK updater for non-programmers
+├── app.py                 ← local web UI (stdlib only, http://127.0.0.1:8765)
 ├── docs/
-│   └── (future: data dictionary, model design)
+│   └── data_dictionary.md ← full data dictionary + Power BI model doc
 ├── bronze/                ← raw data (this phase)
-│   ├── nsr/
-│   ├── elevundersokelsen/
-│   ├── nasjonale_prover/
-│   └── geografi/
+│   ├── nsr/               ← school master, mappings, coordinates
+│   ├── elevundersokelsen/ ← mobbing, mobbing_indeks, trivsel, vold, typer, utover, sierfra, VGO
+│   ├── karakterer/        ← grades (JSON)
+│   ├── grunnskolepoeng/   ← average grunnskolepoeng (JSON)
+│   ├── nasjonale_proever_skole/ ← school-level national tests (JSON)
+│   ├── laerer_kompetanse/ ← teacher competence (JSON)
+│   ├── gsi_elever/        ← GSI raw arrays (JSON)
+│   ├── gsi_ressurs/       ← GSI clean per-school facts (decoded)
+│   ├── nasjonale_prover/  ← (unused: anonymous research CSVs, gitignored)
+│   └── geografi/          ← counties + municipalities from SSB Klass
 ├── scripts/
-│   ├── ingest_nsr.py
-│   ├── ingest_elevundersokelsen.py
-│   ├── ingest_nasjonale_prover.py
-│   └── ingest_geografi.py
-├── silver/                ← (future) cleaned/joined parquet
-└── gold/                  ← (future) star schema for Power BI
+│   ├── build_skole_fylke_mapping.py   ← school↔county mapping (REQUIRED first)
+│   ├── build_uss_skole_id_mapping.py  ← USS skole_id→orgnr join key (merged from 5 tables)
+│   ├── build_school_details.py        ← reproducible bronze/nsr/school_details.json
+│   ├── ingest_elevundersokelsen.py    ← mobbing, trivsel, vold, bullying module, VGO
+│   ├── ingest_karakterer.py           ← grades
+│   ├── ingest_ressurser.py            ← poeng + tests + competence + GSI facts
+│   ├── ingest_geografi.py             ← SSB Klass reference data
+│   ├── validate_bronze.py             ← AUDIT: catches truncated/contaminated data
+│   ├── pipeline.py                    ← one-button runner (bronze→silver→gold)
+│   ├── build_silver.py                ← silver/*.parquet (cleaned, typed, keyed)
+│   ├── build_gold.py                  ← gold/*.parquet (star schema, validated)
+│   ├── ingest_nsr.py                  ← (experimental; superseded by the build_* scripts)
+│   └── ingest_nasjonale_prover.py     ← (unused; anonymous CSVs have no school ID)
+├── silver/                ← cleaned parquet (build_silver.py)
+└── gold/                  ← Power BI star schema (build_gold.py)
 ```
 
 ---
@@ -682,12 +830,15 @@ All ingestion scripts are designed to be **idempotent and incremental** — re-r
 
 | Source | Incremental mechanism |
 |--------|----------------------|
-| **NSR API** | Uses the built-in `GET /v4/enheter/endretetter?dato={last_run}` endpoint. On first run, fetches everything. On subsequent runs, computes the max `DatoEndret` from the existing summary file and fetches only units changed since then. Per-school detail files are skipped if their `DatoEndret` is unchanged. |
-| **Elevundersøkelsen** | Skips any `{skjema}_{table}_{year}.json` file that already exists on disk. Old school years never change, so once downloaded they are never re-fetched. New years (e.g. 2026-27) are picked up automatically when they appear in the `YEARS` list. |
-| **Nasjonale prøver** | Skips any CSV file that already exists. Historical test files are static. |
+| **NSR API** | `build_skole_fylke_mapping.py` fetches the county lists each run (2 quick calls); `build_school_details.py` skips entirely while `school_details.json` exists (delete to refresh). |
+| **Elevundersøkelsen** | Skips any `{skjema}_{table}_{year}.json` file that already exists on disk. Old school years never change, so once downloaded they are never re-fetched. New years (e.g. 2026-27) are picked up automatically when they appear in the `YEARS` list. Files are only written after the full paginated result is validated against `RaderTotalt` — a truncated result raises instead of caching partial data. |
+| **Karakterer (USS)** | Skips existing files. Exam grades for 2020-21/2021-22 are never fetched (COVID cancellation; written as `[]`). A fallback detector rewrites any earlier year whose content is byte-identical to a later year as `[]`. |
+| **Grunnskolepoeng / prøver / kompetanse** | Skips existing files — the API fetch is only performed when the file is missing (`save_if_missing`). |
 | **Geografi** | Static reference data; fetch rarely. |
 
 **To force a full re-fetch** (e.g. after a schema change or bug fix), delete the relevant files in `/bronze/` and re-run the script.
+
+**After any re-run, execute `python scripts/validate_bronze.py`** — it checks every dataset for truncated results (rows vs `RaderTotalt`), year-fallback contamination (byte-identical grade files across years), missing questions, and school-coverage anomalies, and exits non-zero when errors are found.
 
 ---
 
@@ -724,7 +875,12 @@ All Udir datasets are under **Norsk lisens for offentlig data (NLOD)** — free 
 ---
 
 # KEY GAPS / DECISIONS NEEDED
-1. **Grades (karakterer):** Only behind the Qlik-based Analysebrettet. Need to decide: scrape Qlik, scrape HTML statistics tables, or defer.
-2. **School-level national test scores:** Same Qlik issue. The anonymous CSVs cannot be linked to schools.
-3. **Teacher competence (with/without studies):** Only in GSI/Analysebrettet, no clean API. NSR `AntallAnsatte` is a proxy but doesn't split by competence.
-4. **`Elevtall`/`AntallAnsatte` timeliness:** NSR values reflect GSI as of 1 Oct, published late December — may lag current year.
+1. **Videregående (VGO) data:** Partial — mobbing is done (`vgo_mobbing_*.json`). Still missing: VGO grades, absence, completion, economy (all available in the USS `VGO` scheme, e.g. `ResultatFagV`, `GjennomfoeringV`, `OekonomiV`). Medium effort.
+2. **Learning-environment indicators (elevundersøkelsen):** Only the Trivsel indicators are fetched. The rest of the `Indikator` table (148) — Støtte fra lærer, Støtte hjemmefra, Vurdering for læring, Læringskultur, Mestring, Motivasjon, Elevdemokrati, Felles regler, Faglig utfordring — is available and small (~500 rows/indicator/year). Re-add if needed.
+3. **Drugs data:** **NOT available in any source.** The Elevundersøkelsen survey does not ask about drugs/narcotics. This is a data-availability limitation, not a technical one.
+4. **`Elevtall`/`AntallAnsatte` timeliness:** NSR values reflect GSI as of 1 Oct, published late December — may lag the current school year.
+5. **National tests only 2022-2026:** The API has no national test data before 2022-23.
+6. **Violence at school level for 2024-25/2025-26:** Udir heavily suppresses school-level vold cells in the redesigned survey (~16 and 5 schools publish). For those years, either use county/kommune-level aggregates or accept sparse school-level data.
+7. **Teacher/staff survey (Lærerundersøkelsen):** ⚠️ **NOT available per school via any open API.** Udir runs the Lærer- og Foreldreundersøkelsen, but results are only published as county/national analyses (Samforsk reports) — there is no per-school endpoint (unlike Elevundersøkelsen), and the USS schemes only cover student data (GSK/VGO/BHG/OT). No open API can answer "do employees think the school is good" per school. The closest per-school quality signals that ARE available: student wellbeing/trivsel (have it), teacher competence (have it), and — via the USS VGO scheme — absence, completion and economy.
+8. **Minority-language figures:** School-level "minoritetsspråklige elever" counts are privacy-suppressed by Udir; the published proxy is GSI Q3 "forsterket opplæring i norsk" (in `gsi_elever/`, `*` where suppressed). Full access requires an innsyn request to Udir.
+9. **Silver/Gold layer:** The bronze layer is complete and validated, but no transform code exists yet — the next phase is `silver/` + `gold/` parquet + the Power BI model.

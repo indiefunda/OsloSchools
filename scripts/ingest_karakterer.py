@@ -29,6 +29,17 @@ radSti (row path) for school-level data:
   Oslo     -> *.1.3.*.*   (fag.nasjonalt.Oslo.kommune.skole)
   Akershus -> *.1.52.*.*  (fag.nasjonalt.Akershus.kommune.skole)
 
+⚠️ KNOWN API TRAP (fixed here):
+  When the requested TidID has NO data for a grade type, the USS API does NOT
+  return an error or an empty result - it SILENTLY returns the latest year's
+  data. The old version cached those responses under the wrong year label
+  (e.g. "2020-21 muntlig eksamen" files were byte-identical to "2025-26").
+  This version:
+    - never fetches muntlig/skriftlig for 2020-21 and 2021-22 (exams were
+      cancelled during COVID; the API has no data and would fall back), and
+    - detects the fallback: if two years fetch byte-identical content, the
+      earlier year is rewritten as [] (no data) with a warning.
+
 NOTE: This is the ONLY source of per-school grade data. It is NOT in the
 Elevundersøkelsen statistikkbank API. Grades are confirmed NOT available as a
 downloadable dataset (data.norge.no has 0 distributions).
@@ -36,6 +47,7 @@ downloadable dataset (data.norge.no has 0 distributions).
 
 import json
 import os
+import sys
 import time
 from pathlib import Path
 from urllib.parse import urlencode
@@ -64,16 +76,16 @@ YEARS = [
     ("202606", "2025-26", "-785", "*.1.52.*.*"),
 ]
 
+# Muntlig and skriftlig eksamen were CANCELLED in 2020-21 and 2021-22 (COVID).
+# The USS API has no data for those TidID/grade-type combinations and would
+# silently return the latest year's data - so we write [] instead of fetching.
+# (Standpunkt was still given, so it IS fetched for those years.)
+EXAM_NO_DATA_YEARS = {"202106", "202206"}
+EXAM_GRADE_TYPES = {"muntlig_eksamen", "skriftlig_eksamen"}
+
 # Oslo: always fylke -17, path *.1.3.*.*
 OSLO_ENHET = "-17"
 OSLO_PATH = "*.1.3.*.*"
-
-# Old Viken municipality EnhetIDs that belong to Akershus (parent 3140).
-# Used to filter out Buskerud + Østfold schools from Viken grade data.
-VIKEN_AKERSHUS_KOMMUNER = {
-    -546, -627, -626, -635, -629, -624, -633, -637, -631, -630,
-    -636, -634, -625, -632, -545, -628, -547, -623, -783,
-}
 
 # Akershus municipality names as they appear in Viken-era grade data
 # (with the " (2020 - 2023)" suffix).
@@ -179,48 +191,123 @@ def fetch_grades(enhet_id: str, rad_sti: str, grade_type: int, year_id: str,
     return rows
 
 
+def serialize(rows: list) -> str:
+    """Canonical serialization of a row list for content comparison."""
+    return json.dumps(rows, sort_keys=True, ensure_ascii=False)
+
+
+def write_rows(rows: list, out_file: Path) -> None:
+    with open(out_file, "w", encoding="utf-8") as f:
+        json.dump(rows, f, ensure_ascii=False, indent=2)
+
+
+def ensure_empty_file(out_file: Path) -> bool:
+    """Write [] if the file is missing or non-empty. Returns True if written."""
+    if out_file.exists() and out_file.stat().st_size <= 2:
+        return False
+    write_rows([], out_file)
+    return True
+
+
+def discover_new_years() -> list:
+    """Extend YEARS with any new school years the grade table now offers.
+
+    Queries ResultatFagG filterVerdier TidID and appends years newer than the
+    baseline, mapping each to the correct Akershus EnhetID/radSti (Viken -535
+    before 2023-24, Akershus -785 from 2023-24). Yearly updates need no code
+    edits.
+    """
+    try:
+        url = f"{API_BASE}/Statistikk/GSK/ResultatFagG/1/2/filterVerdier"
+        obj = json.loads(fetch_url(url).decode("utf-8"))
+        known = {y[0] for y in YEARS}
+        new = []
+        for v in obj.get("TidID", []):
+            tid = str(v.get("id"))
+            if not tid.isdigit() or tid in known or int(tid) < 202106:
+                continue
+            if int(tid) >= 202406:
+                ak_enhet, ak_path = "-785", "*.1.52.*.*"
+            else:
+                ak_enhet, ak_path = "-535", "*.1.46.*.*"
+            new.append((tid, v.get("navn") or tid, ak_enhet, ak_path))
+        new.sort()
+        if new:
+            print(f"Discovered new school years: {[n[0] for n in new]}")
+            return YEARS + new
+    except Exception as e:
+        print(f"WARN: school-year discovery failed ({e}); using fixed list.")
+    return list(YEARS)
+
+
 def main():
     os.makedirs(BRONZE_KAR, exist_ok=True)
     fag_map = fetch_fag_mapping()
     print(f"Loaded {len(fag_map)} subject names.")
+    years = discover_new_years()
 
-    for year_id, year_label, akershus_enhet, akershus_path in YEARS:
+    # results[(county, grade_name)][year_id] = rows (fetched or loaded from disk)
+    results: dict[tuple[str, str], dict[str, list]] = {}
+
+    for year_id, year_label, akershus_enhet, akershus_path in years:
         for grade_type, grade_name in GRADE_TYPES:
-            # Oslo
-            oslo_file = BRONZE_KAR / f"oslo_{grade_name}_{year_id}.json"
-            if not (oslo_file.exists() and oslo_file.stat().st_size > 0):
-                print(f"Fetching Oslo {grade_name} {year_label}...", end=" ", flush=True)
-                try:
-                    rows = fetch_grades(OSLO_ENHET, OSLO_PATH, grade_type, year_id, fag_map)
-                    with open(oslo_file, "w", encoding="utf-8") as f:
-                        json.dump(rows, f, ensure_ascii=False, indent=2)
-                    print(f"{len(rows)} rows")
-                except Exception as e:
-                    print(f"ERROR: {e}")
-                time.sleep(0.3)
-            else:
-                print(f"SKIP Oslo {grade_name} {year_label}")
+            # --- Known-empty (COVID) years for exam grades: never fetch ---
+            if year_id in EXAM_NO_DATA_YEARS and grade_name in EXAM_GRADE_TYPES:
+                for county, fname in (("oslo", f"oslo_{grade_name}_{year_id}.json"),
+                                      ("akershus", f"akershus_{grade_name}_{year_id}.json")):
+                    out_file = BRONZE_KAR / fname
+                    if ensure_empty_file(out_file):
+                        print(f"NO DATA (exams cancelled {year_label}): {fname} -> []")
+                continue
 
-            # Akershus / Viken
-            ak_file = BRONZE_KAR / f"akershus_{grade_name}_{year_id}.json"
-            if not (ak_file.exists() and ak_file.stat().st_size > 0):
-                print(f"Fetching Akershus {grade_name} {year_label}...", end=" ", flush=True)
+            for county, county_enhet, county_path, ak_filter in (
+                ("oslo", OSLO_ENHET, OSLO_PATH, None),
+                ("akershus", akershus_enhet, akershus_path,
+                 VIKEN_AKERSHUS_KOMMUNENAVN if akershus_enhet == "-535" else None),
+            ):
+                out_file = BRONZE_KAR / f"{county}_{grade_name}_{year_id}.json"
+                results.setdefault((county, grade_name), {})
+
+                # INCREMENTAL: load existing files into memory (also used for
+                # the year-fallback detection below); only fetch missing files.
+                if out_file.exists() and out_file.stat().st_size > 0:
+                    with open(out_file, encoding="utf-8") as f:
+                        results[(county, grade_name)][year_id] = json.load(f)
+                    print(f"SKIP {county} {grade_name} {year_label}")
+                    continue
+
+                print(f"Fetching {county} {grade_name} {year_label}...", end=" ", flush=True)
                 try:
-                    # For Viken years (akershus_enhet == -535), filter to Akershus municipalities
-                    akershus_filter = VIKEN_AKERSHUS_KOMMUNENAVN if akershus_enhet == "-535" else None
-                    rows = fetch_grades(akershus_enhet, akershus_path, grade_type, year_id,
-                                        fag_map, akershus_filter)
-                    with open(ak_file, "w", encoding="utf-8") as f:
-                        json.dump(rows, f, ensure_ascii=False, indent=2)
+                    rows = fetch_grades(county_enhet, county_path, grade_type, year_id,
+                                        fag_map, ak_filter)
+                    results[(county, grade_name)][year_id] = rows
+                    write_rows(rows, out_file)
                     print(f"{len(rows)} rows")
                 except Exception as e:
                     print(f"ERROR: {e}")
                 time.sleep(0.3)
-            else:
-                print(f"SKIP Akershus {grade_name} {year_label}")
+
+    # --- Year-fallback detection -------------------------------------------
+    # The USS API silently returns the latest year's data when the requested
+    # TidID has no data. If two years produced byte-identical content, the
+    # earlier year is a fallback artifact: rewrite it as [] (no data).
+    for (county, grade_name), by_year in results.items():
+        by_content: dict[str, list[str]] = {}
+        for year_id, rows in by_year.items():
+            by_content.setdefault(serialize(rows), []).append(year_id)
+        for content, years in by_content.items():
+            if len(years) > 1:
+                keep = max(years)
+                for year_id in years:
+                    if year_id != keep:
+                        out_file = BRONZE_KAR / f"{county}_{grade_name}_{year_id}.json"
+                        write_rows([], out_file)
+                        print(f"WARN {county} {grade_name} {year_id}: API returned "
+                              f"identical content to {keep} (no data for that year "
+                              f"-> fallback). Rewrote file as [].")
 
     print("Karakterer (grades) bronze ingestion complete.")
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

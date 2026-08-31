@@ -10,7 +10,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "913711793": {
     "navn": "Akademiet Norsk restaurantskole Sti",
@@ -23,7 +25,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "887664102": {
     "navn": "Akademiet Oslo AS",
@@ -36,7 +40,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "919233532": {
     "navn": "Akademiet realfagsskole Oslo AS",
@@ -49,7 +55,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "988938386": {
     "navn": "Akademiet Vgs Bislett AS",
@@ -62,7 +70,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974589656": {
     "navn": "Ammerud skole",
@@ -75,7 +85,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "982254701": {
     "navn": "Apalløkka skole",
@@ -88,7 +100,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590433": {
     "navn": "Bakås skole",
@@ -101,7 +115,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974589664": {
     "navn": "Bekkelaget skole",
@@ -114,7 +130,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "931816314": {
     "navn": "Bentsebrua skole",
@@ -127,7 +145,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "912697711": {
     "navn": "Berg skole",
@@ -140,7 +160,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590832": {
     "navn": "Berg videregående skole",
@@ -153,7 +175,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": false,
+    "er_spesialskole": false
   },
   "974589672": {
     "navn": "Bestum skole",
@@ -166,7 +190,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974591006": {
     "navn": "Bjerke videregående skole",
@@ -179,7 +205,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974589680": {
     "navn": "Bjølsen skole",
@@ -192,7 +220,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590514": {
     "navn": "Bjørndal skole",
@@ -205,7 +235,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "991500499": {
     "navn": "Bjørnholt skole",
@@ -218,7 +250,9 @@
     "er_grunnskole": true,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": false,
+    "er_spesialskole": false
   },
   "980953602": {
     "navn": "Bjørnholt ungdomsskole",
@@ -231,7 +265,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "990574898": {
     "navn": "Bjørnholt videregående skole",
@@ -244,7 +280,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590603": {
     "navn": "Bjørnsletta skole",
@@ -257,7 +295,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590441": {
     "navn": "Bjøråsen skole",
@@ -270,7 +310,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "912703312": {
     "navn": "Blindern videregående skole",
@@ -283,7 +325,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "987865997": {
     "navn": "Bogstad skole",
@@ -296,7 +340,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974589702": {
     "navn": "Bolteløkka skole",
@@ -309,7 +355,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590581": {
     "navn": "Brannfjell skole",
@@ -322,7 +370,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590840": {
     "navn": "Bredtvet videregående skole",
@@ -335,7 +385,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": false,
+    "er_spesialskole": false
   },
   "974589710": {
     "navn": "Bryn skole",
@@ -348,7 +400,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "916513968": {
     "navn": "Brynseng skole",
@@ -361,7 +415,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974589729": {
     "navn": "Bygdøy skole",
@@ -374,7 +430,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974589737": {
     "navn": "Bøler skole",
@@ -387,7 +445,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "996639924": {
     "navn": "Den Norske skolen i Kenya",
@@ -400,7 +460,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "879128072": {
     "navn": "Disen skole",
@@ -413,7 +475,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "912001709": {
     "navn": "Edvard Munch videregående skole",
@@ -426,7 +490,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "873626372": {
     "navn": "Eikelund videregående skole",
@@ -439,7 +505,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974589745": {
     "navn": "Ekeberg skole",
@@ -452,7 +520,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "933171574": {
     "navn": "Eksamenskontoret i Akershus",
@@ -465,7 +535,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590530": {
     "navn": "Ellingsrud skole",
@@ -478,7 +550,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974589753": {
     "navn": "Ellingsrudåsen skole",
@@ -491,7 +565,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590999": {
     "navn": "Elvebakken videregående skole",
@@ -504,7 +580,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "979127642": {
     "navn": "Engebråten skole",
@@ -517,7 +595,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974591022": {
     "navn": "Etterstad videregående skole",
@@ -530,7 +610,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "913511204": {
     "navn": "Fagerborg skole",
@@ -543,7 +625,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590859": {
     "navn": "Fagerborg videregående skole",
@@ -556,7 +640,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": false,
+    "er_spesialskole": false
   },
   "916203993": {
     "navn": "Fernanda Nissen skole",
@@ -569,7 +655,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "988421006": {
     "navn": "Filadelfia bibelskole",
@@ -582,7 +670,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "989298585": {
     "navn": "Fjellhaug bibelskole",
@@ -595,7 +685,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975079686": {
     "navn": "Forsøksgymnaset i Oslo",
@@ -608,7 +700,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": false,
+    "er_spesialskole": false
   },
   "974590867": {
     "navn": "Foss videregående skole",
@@ -621,7 +715,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "935567556": {
     "navn": "Fram videregående skole",
@@ -634,7 +730,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "996377210": {
     "navn": "Frydenberg skole",
@@ -647,7 +745,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974589761": {
     "navn": "Furuset skole",
@@ -660,7 +760,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "995821664": {
     "navn": "Fyrstikkalleen skole",
@@ -673,7 +775,9 @@
     "er_grunnskole": true,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "973626442": {
     "navn": "Gamlebyen skole",
@@ -686,7 +790,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "979927533": {
     "navn": "Godlia skole",
@@ -699,7 +805,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "874590312": {
     "navn": "Gran skole",
@@ -712,7 +820,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": false,
+    "er_spesialskole": false
   },
   "913511085": {
     "navn": "Granstangen skole",
@@ -725,7 +835,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974589788": {
     "navn": "Grefsen skole",
@@ -738,7 +850,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590875": {
     "navn": "Grefsen videregående skole",
@@ -751,7 +865,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": false,
+    "er_spesialskole": false
   },
   "974589699": {
     "navn": "Grindbakken skole",
@@ -764,7 +880,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974589796": {
     "navn": "Grorud skole",
@@ -777,7 +895,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "979125917": {
     "navn": "Groruddalen skole",
@@ -790,7 +910,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "874589802": {
     "navn": "Grünerløkka skole",
@@ -803,7 +925,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590417": {
     "navn": "Hallagerbakken skole",
@@ -816,7 +940,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "931451219": {
     "navn": "Hans Nielsen Hauge grunnskole Oslo",
@@ -829,7 +955,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590891": {
     "navn": "Hartvig Nissens skole",
@@ -842,7 +970,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974589818": {
     "navn": "Hasle skole",
@@ -855,7 +985,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "874590452": {
     "navn": "Haugen skole",
@@ -868,7 +1000,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590549": {
     "navn": "Haugenstua skole",
@@ -881,7 +1015,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590557": {
     "navn": "Haugerud skole",
@@ -894,7 +1030,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590565": {
     "navn": "Hauketo skole",
@@ -907,7 +1045,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590956": {
     "navn": "Hellerud videregående skole",
@@ -920,7 +1060,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974192020": {
     "navn": "Heltberg private gymnas",
@@ -933,7 +1075,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590573": {
     "navn": "Hersleb skole",
@@ -946,7 +1090,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": false,
+    "er_spesialskole": false
   },
   "912001008": {
     "navn": "Hersleb videregående skole",
@@ -959,7 +1105,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "917526427": {
     "navn": "Holmen skole",
@@ -972,7 +1120,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "874589772": {
     "navn": "Holmlia skole",
@@ -985,7 +1135,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590905": {
     "navn": "Holtet videregående skole",
@@ -998,7 +1150,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974589826": {
     "navn": "Hovin skole",
@@ -1011,7 +1165,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": false,
+    "er_spesialskole": false
   },
   "874590592": {
     "navn": "Hovseter skole",
@@ -1024,7 +1180,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "914415942": {
     "navn": "Humanistskolen",
@@ -1037,7 +1195,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974589834": {
     "navn": "Huseby skole",
@@ -1050,7 +1210,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974589842": {
     "navn": "Høybråten skole",
@@ -1063,7 +1225,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974589850": {
     "navn": "Høyenhall skole",
@@ -1076,7 +1240,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974589869": {
     "navn": "Ila skole",
@@ -1089,7 +1255,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590506": {
     "navn": "Jeriko skole",
@@ -1102,7 +1270,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "880954342": {
     "navn": "Jordal skole",
@@ -1115,7 +1285,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974589877": {
     "navn": "Kampen skole",
@@ -1128,7 +1300,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "979126743": {
     "navn": "Karlsrud skole",
@@ -1141,7 +1315,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "987131780": {
     "navn": "Kastellet skole",
@@ -1154,7 +1330,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "973626396": {
     "navn": "Kirkeveien videregående skole",
@@ -1167,7 +1345,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974589893": {
     "navn": "Kjelsås skole",
@@ -1180,7 +1360,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974589907": {
     "navn": "Klemetsrud skole",
@@ -1193,7 +1375,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "999173926": {
     "navn": "Kongshavn videregående skole",
@@ -1206,7 +1390,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "873626402": {
     "navn": "Kongsskogen videregående skole",
@@ -1219,7 +1405,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974589915": {
     "navn": "Korsvoll skole",
@@ -1232,7 +1420,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975960315": {
     "navn": "Kringsjå skole",
@@ -1245,7 +1435,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975013286": {
     "navn": "Kristelig gymnasium AS grunnskole",
@@ -1258,7 +1450,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974117797": {
     "navn": "Kristelig gymnasium AS videregående skole",
@@ -1271,7 +1465,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "899178092": {
     "navn": "Kuben videregående skole",
@@ -1284,7 +1480,9 @@
     "er_grunnskole": true,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "999178197": {
     "navn": "Kuben Yrkesarena",
@@ -1297,7 +1495,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974589923": {
     "navn": "Lakkegata skole",
@@ -1310,7 +1510,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974589931": {
     "navn": "Lambertseter skole",
@@ -1323,7 +1525,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590913": {
     "navn": "Lambertseter videregående skole",
@@ -1336,7 +1540,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "874589942": {
     "navn": "Lilleaker skole",
@@ -1349,7 +1555,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974589958": {
     "navn": "Lilleborg skole",
@@ -1362,7 +1570,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590468": {
     "navn": "Lindeberg skole",
@@ -1375,7 +1585,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974589966": {
     "navn": "Linderud skole",
@@ -1388,7 +1600,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974589974": {
     "navn": "Ljan skole",
@@ -1401,7 +1615,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590794": {
     "navn": "Lofsrud skole",
@@ -1414,7 +1630,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "973626450": {
     "navn": "Lusetjern skole",
@@ -1427,7 +1645,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "976811232": {
     "navn": "Lutvann skole",
@@ -1440,7 +1660,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975051293": {
     "navn": "Lycee Francais Rene Cassin avd Vidregående skole",
@@ -1453,7 +1675,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "976939190": {
     "navn": "Lycee Francais Rene Cassin Doslo",
@@ -1466,7 +1690,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590522": {
     "navn": "Lysejordet skole",
@@ -1479,7 +1705,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590786": {
     "navn": "Lønnebakken skole",
@@ -1492,7 +1720,9 @@
     "er_grunnskole": true,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": true
   },
   "912033333": {
     "navn": "Løren skole",
@@ -1505,7 +1735,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974589990": {
     "navn": "Majorstuen skole",
@@ -1518,7 +1750,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "874590002": {
     "navn": "Manglerud skole",
@@ -1531,7 +1765,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590980": {
     "navn": "Manglerud videregående skole",
@@ -1544,7 +1780,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": false,
+    "er_spesialskole": false
   },
   "974590018": {
     "navn": "Maridalen skole",
@@ -1557,7 +1795,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590026": {
     "navn": "Marienlyst skole",
@@ -1570,7 +1810,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590808": {
     "navn": "Midtstuen skole",
@@ -1583,7 +1825,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "998469635": {
     "navn": "Morellbakken skole",
@@ -1596,7 +1840,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590492": {
     "navn": "Mortensrud skole",
@@ -1609,7 +1855,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590034": {
     "navn": "Munkerud skole",
@@ -1622,7 +1870,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590042": {
     "navn": "Møllergata skole",
@@ -1635,7 +1885,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "936729916": {
     "navn": "Møllergata videregående skole",
@@ -1648,7 +1900,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974714426": {
     "navn": "Natur videregående skole Sti",
@@ -1661,7 +1915,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590476": {
     "navn": "Nedre Bekkelaget skole",
@@ -1674,7 +1930,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "979120087": {
     "navn": "Nordberg skole",
@@ -1687,7 +1945,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "997621506": {
     "navn": "Nordpolen skole",
@@ -1700,7 +1960,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590611": {
     "navn": "Nordseter skole",
@@ -1713,7 +1975,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590069": {
     "navn": "Nordstrand skole",
@@ -1726,7 +1990,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "926000705": {
     "navn": "Nordstrand ungdomsskole",
@@ -1739,7 +2005,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590921": {
     "navn": "Nordstrand videregående skole",
@@ -1752,7 +2020,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": false,
+    "er_spesialskole": false
   },
   "974590077": {
     "navn": "Nordtvet skole",
@@ -1765,7 +2035,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590816": {
     "navn": "Nordvoll skole",
@@ -1778,7 +2050,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": true
   },
   "915601618": {
     "navn": "Norlights International School Oslo AS",
@@ -1791,7 +2065,9 @@
     "er_grunnskole": true,
     "er_videregaaende": true,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "996216454": {
     "navn": "Nydalen videregående skole",
@@ -1804,7 +2080,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "885142362": {
     "navn": "Nyskolen i Oslo grunnskole",
@@ -1817,7 +2095,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590085": {
     "navn": "Nøklevann skole",
@@ -1830,7 +2110,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590093": {
     "navn": "Oppsal skole",
@@ -1843,7 +2125,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "981089065": {
     "navn": "Oslo By steinerskole Sti",
@@ -1856,7 +2140,9 @@
     "er_grunnskole": true,
     "er_videregaaende": true,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "988595039": {
     "navn": "Oslo fotokunstskole AS",
@@ -1869,7 +2155,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590883": {
     "navn": "Oslo Handelsgymnasium",
@@ -1882,7 +2170,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "874590932": {
     "navn": "Oslo katedralskole",
@@ -1895,7 +2185,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974589060": {
     "navn": "Oslo kommune Kompetanse- og Omstillingsetaten",
@@ -1908,7 +2200,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": false,
+    "er_spesialskole": false
   },
   "813993422": {
     "navn": "Oslo kommune Språksenteret",
@@ -1921,7 +2215,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "973488910": {
     "navn": "Oslo montessoriskole",
@@ -1934,7 +2230,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "972286389": {
     "navn": "Oslo private gymnasium AS",
@@ -1947,7 +2245,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "973626221": {
     "navn": "Oslo sjøskole",
@@ -1960,7 +2260,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "930744794": {
     "navn": "Oslo Vo Hovinbyen",
@@ -1973,7 +2275,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "988045500": {
     "navn": "Oslo voksenopplæring Helsfyr",
@@ -1986,7 +2290,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590735": {
     "navn": "Oslo voksenopplæring Nydalen",
@@ -1999,7 +2305,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "873626232": {
     "navn": "Oslo voksenopplæring Rosenhof",
@@ -2012,7 +2320,9 @@
     "er_grunnskole": true,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "984611412": {
     "navn": "Oslo voksenopplæring Sinsen",
@@ -2025,7 +2335,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974589885": {
     "navn": "Oslo voksenopplæring Skullerud",
@@ -2038,7 +2350,9 @@
     "er_grunnskole": true,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "971816309": {
     "navn": "Otto Treider private gymnas AS",
@@ -2051,7 +2365,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590948": {
     "navn": "Persbråten videregående skole",
@@ -2064,7 +2380,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "979594666": {
     "navn": "Planteskolen",
@@ -2077,7 +2395,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": false,
+    "er_spesialskole": false
   },
   "974590107": {
     "navn": "Prinsdal skole",
@@ -2090,7 +2410,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "987415371": {
     "navn": "Prosjektskolen AS",
@@ -2103,7 +2425,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974589982": {
     "navn": "Refstad skole",
@@ -2116,7 +2440,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590824": {
     "navn": "Ris skole",
@@ -2129,7 +2455,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590115": {
     "navn": "Rommen skole",
@@ -2142,7 +2470,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590050": {
     "navn": "Rosenholm skole",
@@ -2155,7 +2485,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974117096": {
     "navn": "Rudolf steinerskolen i Oslo Sti",
@@ -2168,7 +2500,9 @@
     "er_grunnskole": true,
     "er_videregaaende": true,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590131": {
     "navn": "Ruseløkka skole",
@@ -2181,7 +2515,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "874590142": {
     "navn": "Rustad skole",
@@ -2194,7 +2530,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975079465": {
     "navn": "Ryenberget skole",
@@ -2207,7 +2545,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590158": {
     "navn": "Rødtvet skole",
@@ -2220,7 +2560,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590166": {
     "navn": "Sagene skole",
@@ -2233,7 +2575,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974591030": {
     "navn": "Sandaker videregående skole",
@@ -2246,7 +2590,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": false,
+    "er_spesialskole": false
   },
   "979127502": {
     "navn": "Seterbråten skole",
@@ -2259,7 +2605,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590174": {
     "navn": "Sinsen skole",
@@ -2272,7 +2620,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "874590282": {
     "navn": "Skjønnhaug skole",
@@ -2285,7 +2635,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "979126352": {
     "navn": "Skullerud skole",
@@ -2298,7 +2650,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "979128134": {
     "navn": "Skøyen skole",
@@ -2311,7 +2665,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "876805022": {
     "navn": "Skøyenåsen skole",
@@ -2324,7 +2680,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590182": {
     "navn": "Slemdal skole",
@@ -2337,7 +2695,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590204": {
     "navn": "Smedstua Voksenopplæringssenter",
@@ -2350,7 +2710,9 @@
     "er_grunnskole": true,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": false,
+    "er_spesialskole": false
   },
   "974590190": {
     "navn": "Smestad skole",
@@ -2363,7 +2725,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "912187071": {
     "navn": "Sofienberg skole",
@@ -2376,7 +2740,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974591049": {
     "navn": "Sofienberg Tekniske Fagskole",
@@ -2389,7 +2755,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": false,
+    "er_spesialskole": false
   },
   "974591057": {
     "navn": "Sogn videregående skole",
@@ -2402,7 +2770,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": false,
+    "er_spesialskole": false
   },
   "973626434": {
     "navn": "Sollerudstranda skole",
@@ -2415,7 +2785,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": true
   },
   "974117088": {
     "navn": "St Sunniva skole avd Undervisning",
@@ -2428,7 +2800,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590646": {
     "navn": "Stasjonsfjellet skole",
@@ -2441,7 +2815,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974797100": {
     "navn": "Statped Oslo Diamanten skole skole for Elever Med Døvblindhet",
@@ -2454,7 +2830,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": true
   },
   "977509777": {
     "navn": "Steinerskolen på Nordstrand",
@@ -2467,7 +2845,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975960277": {
     "navn": "Stenbråten skole",
@@ -2480,7 +2860,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "930591548": {
     "navn": "Stiftelsen Den Tysk-Norske skolen i Oslo avd grunnskole og videregående",
@@ -2493,7 +2875,9 @@
     "er_grunnskole": true,
     "er_videregaaende": true,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "973465139": {
     "navn": "Stiftelsen ljabruskolen - steinerskole for Elever Med Spesielle Behov",
@@ -2506,7 +2890,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": true
   },
   "979718403": {
     "navn": "Stiftelsen montessoriskolen Lyse",
@@ -2519,7 +2905,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "984777604": {
     "navn": "Stiftelsen Spin Off Forstudium",
@@ -2532,7 +2920,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590425": {
     "navn": "Stig skole",
@@ -2545,7 +2935,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": false,
+    "er_spesialskole": false
   },
   "974590670": {
     "navn": "Stig skole",
@@ -2558,7 +2950,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": true
   },
   "974590212": {
     "navn": "Stovner skole",
@@ -2571,7 +2965,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974591065": {
     "navn": "Stovner videregående skole",
@@ -2584,7 +2980,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "973449990": {
     "navn": "Strykejernet kunstskole AS",
@@ -2597,7 +2995,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590409": {
     "navn": "Svarttjern skole",
@@ -2610,7 +3010,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "979127413": {
     "navn": "Svendstuen skole",
@@ -2623,7 +3025,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "973626477": {
     "navn": "Sykehusskolen i Oslo",
@@ -2636,7 +3040,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590220": {
     "navn": "Sørkedalen skole",
@@ -2649,7 +3055,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "913579321": {
     "navn": "Teglverket skole",
@@ -2662,7 +3070,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590123": {
     "navn": "Tiurleiken skole",
@@ -2675,7 +3085,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "874590622": {
     "navn": "Tokerud skole",
@@ -2688,7 +3100,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974720752": {
     "navn": "Tollskolen",
@@ -2701,7 +3115,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": false,
+    "er_spesialskole": false
   },
   "974590239": {
     "navn": "Tonsenhagen skole",
@@ -2714,7 +3130,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590484": {
     "navn": "Toppåsen skole",
@@ -2727,7 +3145,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590247": {
     "navn": "Trasop skole",
@@ -2740,7 +3160,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "971833793": {
     "navn": "Troens Bevis Bibel og Misjons Institutt",
@@ -2753,7 +3175,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590255": {
     "navn": "Trosterud skole",
@@ -2766,7 +3190,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590263": {
     "navn": "Tveita skole",
@@ -2779,7 +3205,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590271": {
     "navn": "Tøyen skole",
@@ -2792,7 +3220,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590298": {
     "navn": "Tåsen skole",
@@ -2805,7 +3235,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590964": {
     "navn": "Ullern videregående skole",
@@ -2818,7 +3250,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590301": {
     "navn": "Ullevål skole",
@@ -2831,7 +3265,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "973626418": {
     "navn": "Ullevål Sykehus Avdeling skole",
@@ -2844,7 +3280,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": false,
+    "er_spesialskole": true
   },
   "974590972": {
     "navn": "Ulsrud videregående skole",
@@ -2857,7 +3295,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590328": {
     "navn": "Uranienborg skole",
@@ -2870,7 +3310,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "873489502": {
     "navn": "Urtehagen videregående privatskole Sti",
@@ -2883,7 +3325,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "879126312": {
     "navn": "Vahl skole",
@@ -2896,7 +3340,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "917527067": {
     "navn": "Valle Hovin videregående skole",
@@ -2909,7 +3355,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590336": {
     "navn": "Veitvet skole",
@@ -2922,7 +3370,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590344": {
     "navn": "Vestli skole",
@@ -2935,7 +3385,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "925971782": {
     "navn": "Vetland videregående skole",
@@ -2948,7 +3400,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "925607797": {
     "navn": "Vika videregående skole",
@@ -2961,7 +3415,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590352": {
     "navn": "Vinderen skole",
@@ -2974,7 +3430,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590360": {
     "navn": "Voksen skole",
@@ -2987,7 +3445,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "929177525": {
     "navn": "Voldsløkka skole",
@@ -3000,7 +3460,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "918399267": {
     "navn": "Vollebekk skole",
@@ -3013,7 +3475,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974795310": {
     "navn": "Vox Voksenopplæringsinstituttet",
@@ -3026,7 +3490,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": false,
+    "er_spesialskole": false
   },
   "974590379": {
     "navn": "Vålerenga skole",
@@ -3039,7 +3505,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "913946065": {
     "navn": "Wang Ung Oslo AS",
@@ -3052,7 +3520,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "971816317": {
     "navn": "Wang videregående Skole/ Wang Toppidrett",
@@ -3065,7 +3535,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590638": {
     "navn": "Øraker skole",
@@ -3078,7 +3550,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590387": {
     "navn": "Østensjø skole",
@@ -3091,7 +3565,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "976207130": {
     "navn": "Østmarka skole",
@@ -3104,7 +3580,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974590395": {
     "navn": "Årvoll skole",
@@ -3117,7 +3595,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "935206693": {
     "navn": "Akademiet ungdomsskole Asker AS",
@@ -3130,7 +3610,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "931696068": {
     "navn": "Akademiet Vgs Sandvika AS",
@@ -3143,7 +3625,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272486": {
     "navn": "Algarheim skole",
@@ -3156,7 +3640,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272524": {
     "navn": "Allergot ungdomsskole",
@@ -3169,7 +3655,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975289605": {
     "navn": "Alværn ungdomsskole",
@@ -3182,7 +3670,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974552175": {
     "navn": "Anna Krefting skole",
@@ -3195,7 +3685,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "973601997": {
     "navn": "Arnestad skole",
@@ -3208,7 +3700,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "973608894": {
     "navn": "Asak skole",
@@ -3221,7 +3715,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974587742": {
     "navn": "Asker videregående skole",
@@ -3234,7 +3730,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975267644": {
     "navn": "Auli skole",
@@ -3247,7 +3745,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974583712": {
     "navn": "Aurskog-Høland kommune - Aursmoen skole",
@@ -3260,7 +3760,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974583674": {
     "navn": "Aurskog-Høland kommune - Bjørkelangen skole",
@@ -3273,7 +3775,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974583704": {
     "navn": "Aurskog-Høland kommune - Bråte skole",
@@ -3286,7 +3790,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974583658": {
     "navn": "Aurskog-Høland kommune - Haneborg skole",
@@ -3299,7 +3805,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": false,
+    "er_spesialskole": false
   },
   "974583682": {
     "navn": "Aurskog-Høland kommune - Løken skole",
@@ -3312,7 +3820,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974602326": {
     "navn": "Aurskog-Høland kommune - Rømskog skole",
@@ -3325,7 +3835,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974583666": {
     "navn": "Aurskog-Høland kommune - Setskog oppvekstsenter - skole",
@@ -3338,7 +3850,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975290387": {
     "navn": "Bakke skole",
@@ -3351,7 +3865,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "983170943": {
     "navn": "Bakkeløkka ungdomsskole",
@@ -3364,7 +3880,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "912549569": {
     "navn": "Bekkestua barneskole",
@@ -3377,7 +3895,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974552302": {
     "navn": "Bekkestua skole",
@@ -3390,7 +3910,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "980487806": {
     "navn": "Benterud skole",
@@ -3403,7 +3925,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272885": {
     "navn": "Berger skole",
@@ -3416,7 +3940,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974595974": {
     "navn": "Bergerbakken skole",
@@ -3429,7 +3955,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "973067516": {
     "navn": "Bibelskolen Oslo Kristne senter",
@@ -3442,7 +3970,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974578263": {
     "navn": "Billingstad skole",
@@ -3455,7 +3985,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272729": {
     "navn": "Bingsfoss ungdomsskole",
@@ -3468,7 +4000,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974587637": {
     "navn": "Bjertnes videregående skole",
@@ -3481,7 +4015,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974587602": {
     "navn": "Bjørkelangen videregående skole",
@@ -3494,7 +4030,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975299414": {
     "navn": "Bjørlien skole",
@@ -3507,7 +4045,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974552310": {
     "navn": "Bjørnegård skole",
@@ -3520,7 +4060,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975298671": {
     "navn": "Bjørnemyr skole",
@@ -3533,7 +4075,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "875272772": {
     "navn": "Blaker skole",
@@ -3546,7 +4090,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "979200293": {
     "navn": "Blakstad skole",
@@ -3559,7 +4105,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": true
   },
   "974587831": {
     "navn": "Bleiker videregående skole",
@@ -3572,7 +4120,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974552035": {
     "navn": "Blommenholm skole",
@@ -3585,7 +4135,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974586533": {
     "navn": "Blystadlia skole",
@@ -3598,7 +4150,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974578212": {
     "navn": "Bondi skole",
@@ -3611,7 +4165,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975299503": {
     "navn": "Borgen skole",
@@ -3624,7 +4180,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974578336": {
     "navn": "Borgen ungdomsskole",
@@ -3637,7 +4195,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975299120": {
     "navn": "Brevik skole",
@@ -3650,7 +4210,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974552043": {
     "navn": "Bryn og Hammerbakken skole Bryn skole",
@@ -3663,7 +4225,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974552213": {
     "navn": "Bryn og Hammerbakken skole Hammerbakken skole",
@@ -3676,7 +4240,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974603195": {
     "navn": "Brønnerud skole",
@@ -3689,7 +4255,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "879909252": {
     "navn": "Brånås skole",
@@ -3702,7 +4270,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "913964241": {
     "navn": "Bråtejordet skole",
@@ -3715,7 +4285,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974593785": {
     "navn": "Bøleråsen skole",
@@ -3728,7 +4300,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "994735918": {
     "navn": "Bønsmoen skole",
@@ -3741,7 +4315,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272923": {
     "navn": "Dal skole",
@@ -3754,7 +4330,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "875272322": {
     "navn": "Dal skole",
@@ -3767,7 +4345,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272702": {
     "navn": "Dalen skole",
@@ -3780,7 +4360,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "973601970": {
     "navn": "Den Alternative skolen",
@@ -3793,7 +4375,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": true
   },
   "974578220": {
     "navn": "Drengsrud skole",
@@ -3806,7 +4390,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "933131165": {
     "navn": "Drøbak Montessori barneskole AS",
@@ -3819,7 +4405,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975934993": {
     "navn": "Drøbak Montessori ungdomsskole AS",
@@ -3832,7 +4420,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272931": {
     "navn": "Drøbak skole",
@@ -3845,7 +4435,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974587882": {
     "navn": "Drømtorp videregående skole",
@@ -3858,7 +4450,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "980074919": {
     "navn": "Dyrløkkeåsen ungdomsskole",
@@ -3871,7 +4465,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975290395": {
     "navn": "Døli skole",
@@ -3884,7 +4480,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974587890": {
     "navn": "Dønski videregående skole",
@@ -3897,7 +4495,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272265": {
     "navn": "Eidsvoll Verk skole",
@@ -3910,7 +4510,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974587661": {
     "navn": "Eidsvoll videregående skole",
@@ -3923,7 +4525,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "874552062": {
     "navn": "Eikeli skole",
@@ -3936,7 +4540,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974587726": {
     "navn": "Eikeli videregående skole",
@@ -3949,7 +4555,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974552078": {
     "navn": "Eiksmarka skole",
@@ -3962,7 +4570,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974552388": {
     "navn": "Eineåsen skole",
@@ -3975,7 +4585,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272249": {
     "navn": "Eltonåsen skole",
@@ -3988,7 +4600,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "926048090": {
     "navn": "Elvetangen skole",
@@ -4001,7 +4615,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "879895782": {
     "navn": "Emma Hjorth skole",
@@ -4014,7 +4630,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974552086": {
     "navn": "Evje skole",
@@ -4027,7 +4645,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272273": {
     "navn": "Feiring skole",
@@ -4040,7 +4660,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272397": {
     "navn": "Fenstad skole",
@@ -4053,7 +4675,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975299139": {
     "navn": "Finstad skole",
@@ -4066,7 +4690,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974593513": {
     "navn": "Finstad skole",
@@ -4079,7 +4705,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975295052": {
     "navn": "Fjellfoten skole",
@@ -4092,7 +4720,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272605": {
     "navn": "Fjellhamar skole",
@@ -4105,7 +4735,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272648": {
     "navn": "Fjellsrud skole",
@@ -4118,7 +4750,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272877": {
     "navn": "Fjellstrand skole",
@@ -4131,7 +4765,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974586495": {
     "navn": "Fjerdingby skole og Ressursavdeling",
@@ -4144,7 +4780,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975289591": {
     "navn": "Fløysbonn ungdomsskole",
@@ -4157,7 +4795,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "985548277": {
     "navn": "Flåtestad ungdomsskole",
@@ -4170,7 +4810,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975285103": {
     "navn": "Folkestad skole",
@@ -4183,7 +4825,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272389": {
     "navn": "Framtun skole",
@@ -4196,7 +4840,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "988843709": {
     "navn": "Frogn videregående skole",
@@ -4209,7 +4855,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "916871422": {
     "navn": "Frogner skole",
@@ -4222,7 +4870,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "973747010": {
     "navn": "Frydenlund skole",
@@ -4235,7 +4885,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975318303": {
     "navn": "Garderåsen skole",
@@ -4248,7 +4900,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974555808": {
     "navn": "Gjellerås skole",
@@ -4261,7 +4915,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272532": {
     "navn": "Gjerdrum barneskole",
@@ -4274,7 +4930,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974547651": {
     "navn": "Gjerdrum ungdomsskole",
@@ -4287,7 +4945,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974552337": {
     "navn": "Gjettum skole",
@@ -4300,7 +4960,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974552108": {
     "navn": "Grav skole",
@@ -4313,7 +4975,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272818": {
     "navn": "Greverud skole",
@@ -4326,7 +4990,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "986236856": {
     "navn": "Grevlingen skole",
@@ -4339,7 +5005,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975273962": {
     "navn": "Grua skole",
@@ -4352,7 +5020,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "981458672": {
     "navn": "Gullhaug skole",
@@ -4365,7 +5035,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "992639490": {
     "navn": "Gystadmarka skole",
@@ -4378,7 +5050,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "913394844": {
     "navn": "Gystadmarka ungdomsskole",
@@ -4391,7 +5065,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974578239": {
     "navn": "Hagaløkka skole",
@@ -4404,7 +5080,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975299406": {
     "navn": "Hakadal ungdomsskole",
@@ -4417,7 +5095,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272621": {
     "navn": "Hammer skole",
@@ -4430,7 +5110,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "831451572": {
     "navn": "Hans Nielsen Hauges grunnskole Follo AS",
@@ -4443,7 +5125,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975273954": {
     "navn": "Harestua skole",
@@ -4456,7 +5140,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974552116": {
     "navn": "Haslum skole",
@@ -4469,7 +5155,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974552345": {
     "navn": "Hauger skole",
@@ -4482,7 +5170,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974593572": {
     "navn": "Haugjordet ungdomsskole",
@@ -4495,7 +5185,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975295036": {
     "navn": "Hauglia skole",
@@ -4508,7 +5200,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974593505": {
     "navn": "Hebekk skole",
@@ -4521,7 +5215,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975290824": {
     "navn": "Heer skole",
@@ -4534,7 +5230,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974578247": {
     "navn": "Heggedal skole",
@@ -4547,7 +5245,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272842": {
     "navn": "Hellerasten ungdomsskole",
@@ -4560,7 +5260,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974578255": {
     "navn": "Hofstad skole",
@@ -4573,7 +5275,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "973616870": {
     "navn": "Holmen videregående skole skole",
@@ -4586,7 +5290,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "976638654": {
     "navn": "Holumskogen skole",
@@ -4599,7 +5305,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "912493881": {
     "navn": "Hoppensprett Akademiet AS avd ungdomsskole",
@@ -4612,7 +5320,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "912374076": {
     "navn": "Hoppensprett Akademiet Brårud AS",
@@ -4625,7 +5335,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "913459598": {
     "navn": "Hoppensprett Akademiet Vgs Jessheim AS",
@@ -4638,7 +5350,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974552124": {
     "navn": "Hosle skole",
@@ -4651,7 +5365,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974552329": {
     "navn": "Hosletoppen skole",
@@ -4664,7 +5380,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974578344": {
     "navn": "Hovedgården ungdomsskole",
@@ -4677,7 +5395,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272508": {
     "navn": "Hovin skole",
@@ -4690,7 +5410,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272699": {
     "navn": "Hovinhøgda skole",
@@ -4703,7 +5425,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "992382597": {
     "navn": "Hundsund ungdomsskole",
@@ -4716,7 +5440,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "913180208": {
     "navn": "Hurdal skole og kultursenter avd skole",
@@ -4729,7 +5455,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "920312063": {
     "navn": "Hurdal steinerskole",
@@ -4742,7 +5470,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "980785343": {
     "navn": "Hvalstad skole",
@@ -4755,7 +5485,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974587807": {
     "navn": "Hvam videregående skole",
@@ -4768,7 +5500,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "973747045": {
     "navn": "Hyggen skole",
@@ -4781,7 +5515,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "915050212": {
     "navn": "Hølen skole",
@@ -4794,7 +5530,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974552132": {
     "navn": "Høvik skole",
@@ -4807,7 +5545,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974552140": {
     "navn": "Høvik Verk skole",
@@ -4820,7 +5560,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "875272802": {
     "navn": "Ingieråsen ungdomsskole",
@@ -4833,7 +5575,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272869": {
     "navn": "Jaer skole",
@@ -4846,7 +5590,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974578271": {
     "navn": "Jansløkka skole",
@@ -4859,7 +5605,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974552159": {
     "navn": "Jar skole",
@@ -4872,7 +5620,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272443": {
     "navn": "Jessheim skole og ressurssenter",
@@ -4885,7 +5635,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974587645": {
     "navn": "Jessheim videregående skole",
@@ -4898,7 +5650,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975274004": {
     "navn": "Jevnaker ungdomsskole",
@@ -4911,7 +5665,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974552167": {
     "navn": "Jong skole",
@@ -4924,7 +5680,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272583": {
     "navn": "Kirkeby skole",
@@ -4937,7 +5695,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": false,
+    "er_spesialskole": false
   },
   "975272664": {
     "navn": "Kirkebygden barne- og ungdomsskole",
@@ -4950,7 +5710,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974587777": {
     "navn": "Kjelle videregående skole",
@@ -4963,7 +5725,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "994736000": {
     "navn": "Kjeller skole",
@@ -4976,7 +5740,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "933632539": {
     "navn": "Kjellervolla skole",
@@ -4989,7 +5755,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "875272632": {
     "navn": "Kjenn skole",
@@ -5002,7 +5770,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272834": {
     "navn": "Kolbotn skole",
@@ -5015,7 +5785,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "979594100": {
     "navn": "Kongsskogen videregående skole Avdeling Asker",
@@ -5028,7 +5800,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272214": {
     "navn": "Kringler-Slattum skole",
@@ -5041,7 +5815,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974593580": {
     "navn": "Kråkstad skole",
@@ -5054,7 +5830,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "875296892": {
     "navn": "Kurland skole",
@@ -5067,7 +5845,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974578352": {
     "navn": "Landøya ungdomsskole",
@@ -5080,7 +5860,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974593521": {
     "navn": "Langhus skole",
@@ -5093,7 +5875,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "875272292": {
     "navn": "Langset skole",
@@ -5106,7 +5890,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974552183": {
     "navn": "Levre skole",
@@ -5119,7 +5905,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975290816": {
     "navn": "Li skole",
@@ -5132,7 +5920,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974587750": {
     "navn": "Lillestrøm videregående skole",
@@ -5145,7 +5935,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974552191": {
     "navn": "Lommedalen skole",
@@ -5158,7 +5950,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "916974302": {
     "navn": "Luhr skole",
@@ -5171,7 +5965,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "989571249": {
     "navn": "Lunner barneskole",
@@ -5184,7 +5980,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "875273922": {
     "navn": "Lunner ungdomsskole",
@@ -5197,7 +5995,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974552205": {
     "navn": "Lysaker skole",
@@ -5210,7 +6010,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "976637682": {
     "navn": "Læringsmiljøsenteret",
@@ -5223,7 +6025,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "979932634": {
     "navn": "Løkeberg skole",
@@ -5236,7 +6040,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975290557": {
     "navn": "Løkenåsen skole",
@@ -5249,7 +6055,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "981668383": {
     "navn": "Lørenskog friskole",
@@ -5262,7 +6070,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "976637690": {
     "navn": "Lørenskog kommune Voksenopplæringen",
@@ -5275,7 +6085,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": false,
+    "er_spesialskole": false
   },
   "974587610": {
     "navn": "Lørenskog videregående skole",
@@ -5288,7 +6100,9 @@
     "er_grunnskole": true,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "999038182": {
     "navn": "Lørenskog voksenopplæring",
@@ -5301,7 +6115,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974586509": {
     "navn": "Løvenstad skole",
@@ -5314,7 +6130,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974593564": {
     "navn": "Magasinparken ungdomsskole",
@@ -5327,7 +6145,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "991815325": {
     "navn": "Mailand videregående skole",
@@ -5340,7 +6160,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974586517": {
     "navn": "Marikollen ungdomsskole",
@@ -5353,7 +6175,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272222": {
     "navn": "Maura skole",
@@ -5366,7 +6190,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "874578282": {
     "navn": "Mellom-Nes skole",
@@ -5379,7 +6205,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "973747002": {
     "navn": "Midtbygda skole",
@@ -5392,7 +6220,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975297500": {
     "navn": "Mjær ungdomsskole",
@@ -5405,7 +6235,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "918941649": {
     "navn": "Modulskole Ås Stadion",
@@ -5418,7 +6250,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "875272462": {
     "navn": "Mogreina skole",
@@ -5431,7 +6265,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272893": {
     "navn": "Myklerud skole",
@@ -5444,7 +6280,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975906892": {
     "navn": "Mølladammen ungdomsskole",
@@ -5457,7 +6295,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974587734": {
     "navn": "Nadderud videregående skole",
@@ -5470,7 +6310,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272206": {
     "navn": "Nannestad ungdomsskole",
@@ -5483,7 +6325,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "988084948": {
     "navn": "Nannestad videregående skole",
@@ -5496,7 +6340,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974587653": {
     "navn": "Nes videregående skole",
@@ -5509,7 +6355,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974587599": {
     "navn": "Nesbru videregående skole",
@@ -5522,7 +6370,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "982143136": {
     "navn": "Neskollen skole",
@@ -5535,7 +6385,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974587572": {
     "navn": "Nesodden videregående skole",
@@ -5548,7 +6400,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272850": {
     "navn": "Nesoddtangen skole",
@@ -5561,7 +6415,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974578298": {
     "navn": "Nesøya skole",
@@ -5574,7 +6430,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272540": {
     "navn": "Nittedal ungdomsskole",
@@ -5587,7 +6445,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974586541": {
     "navn": "Nordby skole",
@@ -5600,7 +6460,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974603241": {
     "navn": "Nordby skole",
@@ -5613,7 +6475,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272516": {
     "navn": "Nordby ungdomsskole",
@@ -5626,7 +6490,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974603276": {
     "navn": "Nordbytun ungdomsskole",
@@ -5639,7 +6505,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272478": {
     "navn": "Nordkisa skole",
@@ -5652,7 +6520,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "921204353": {
     "navn": "Norges Realfagsgymnas Sandvika AS",
@@ -5665,7 +6535,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "816691842": {
     "navn": "Norges Realfagsungdomsskole Sandvika AS",
@@ -5678,7 +6550,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "990672962": {
     "navn": "Norges Toppidrettsgymnas Bærum AS",
@@ -5691,7 +6565,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "928563278": {
     "navn": "Norges Toppidrettsgymnas ungdomsskole Asker AS",
@@ -5704,7 +6580,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "990672938": {
     "navn": "Norges Toppidrettsgymnas ungdomsskole Bærum AS",
@@ -5717,7 +6595,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "972286745": {
     "navn": "Norsk yrkesdykkerskole AS",
@@ -5730,7 +6610,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "973747029": {
     "navn": "Nærsnes skole",
@@ -5743,7 +6625,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "973556932": {
     "navn": "Oks friskole Sti",
@@ -5756,7 +6640,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "927283204": {
     "navn": "Oks videregående skole",
@@ -5769,7 +6655,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": false,
+    "er_spesialskole": false
   },
   "922266212": {
     "navn": "Oksenøya skole",
@@ -5782,7 +6670,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "971845635": {
     "navn": "Oslo International School",
@@ -5795,7 +6685,9 @@
     "er_grunnskole": true,
     "er_videregaaende": true,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975296644": {
     "navn": "Preståsen skole",
@@ -5808,7 +6700,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974552361": {
     "navn": "Ramstad skole",
@@ -5821,7 +6715,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975300021": {
     "navn": "Rasta skole",
@@ -5834,7 +6730,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272710": {
     "navn": "Riddersand skole",
@@ -5847,7 +6745,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "874552372": {
     "navn": "Ringstabekk skole",
@@ -5860,7 +6760,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974578360": {
     "navn": "Risenga ungdomsskole",
@@ -5873,7 +6775,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974587580": {
     "navn": "Roald Amundsen videregående skole",
@@ -5886,7 +6790,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974587866": {
     "navn": "Rosenvilde videregående skole",
@@ -5899,7 +6805,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272575": {
     "navn": "Rotnes skole",
@@ -5912,7 +6820,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974586487": {
     "navn": "Rud skole",
@@ -5925,7 +6835,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974587823": {
     "navn": "Rud videregående skole",
@@ -5938,7 +6850,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "997589335": {
     "navn": "Rud videregående skole avd Ila Fengsel",
@@ -5951,7 +6865,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "873084022": {
     "navn": "Rudolf steinerskolen Lørenskog Sti",
@@ -5964,7 +6880,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "973076914": {
     "navn": "Rudolf steinerskolen stiftelsen avd Undervisning",
@@ -5977,7 +6895,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272354": {
     "navn": "Runni ungdomsskole",
@@ -5990,7 +6910,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974603217": {
     "navn": "Rustad skole",
@@ -6003,7 +6925,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974552027": {
     "navn": "Rykkinn skole",
@@ -6016,7 +6940,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974587769": {
     "navn": "Rælingen videregående skole",
@@ -6029,7 +6955,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974578301": {
     "navn": "Rønningen skole",
@@ -6042,7 +6970,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "973746952": {
     "navn": "Røyken ungdomsskole",
@@ -6055,7 +6985,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": false,
+    "er_spesialskole": false
   },
   "974605953": {
     "navn": "Røyken videregående skole",
@@ -6068,7 +7000,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272338": {
     "navn": "Råholt skole",
@@ -6081,7 +7015,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272346": {
     "navn": "Råholt ungdomsskole",
@@ -6094,7 +7030,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "873608862": {
     "navn": "Sagdalen skole",
@@ -6107,7 +7045,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974586525": {
     "navn": "Sandbekken ungdomsskole og oppvekstsenter",
@@ -6120,7 +7060,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "988835064": {
     "navn": "Sandvika videregående skole",
@@ -6133,7 +7075,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "924422459": {
     "navn": "Seiersborg videregående skole Follo AS",
@@ -6146,7 +7090,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272915": {
     "navn": "Seiersten ungdomsskole",
@@ -6159,7 +7105,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974593548": {
     "navn": "Siggerud skole",
@@ -6172,7 +7120,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "985803587": {
     "navn": "Sjøskogen skole",
@@ -6185,7 +7135,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974587629": {
     "navn": "Skedsmo videregående skole",
@@ -6198,7 +7150,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": true
   },
   "974593491": {
     "navn": "Ski skole",
@@ -6211,7 +7165,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974587696": {
     "navn": "Ski videregående skole",
@@ -6224,7 +7180,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "973608878": {
     "navn": "Skjetten skole",
@@ -6237,7 +7195,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272362": {
     "navn": "Skogbygda skole",
@@ -6250,7 +7210,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "984299443": {
     "navn": "Skogmo skole",
@@ -6263,7 +7225,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974593556": {
     "navn": "Skotbu skole",
@@ -6276,7 +7240,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974552221": {
     "navn": "Skui skole",
@@ -6289,7 +7255,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272567": {
     "navn": "Slattum skole",
@@ -6302,7 +7270,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "973747037": {
     "navn": "Slemmestad barneskole",
@@ -6315,7 +7285,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "973746979": {
     "navn": "Slemmestad ungdomsskole",
@@ -6328,7 +7300,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "994616269": {
     "navn": "Smestad skole",
@@ -6341,7 +7315,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "874552232": {
     "navn": "Snarøya skole",
@@ -6354,7 +7330,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272826": {
     "navn": "Sofiemyr skole",
@@ -6367,7 +7345,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "875272942": {
     "navn": "Sogsti skole",
@@ -6380,7 +7360,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "874603252": {
     "navn": "Solberg skole",
@@ -6393,7 +7375,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "874578312": {
     "navn": "Solberg skole",
@@ -6406,7 +7390,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272613": {
     "navn": "Solheim skole",
@@ -6419,7 +7405,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974578379": {
     "navn": "Solvang ungdomsskole",
@@ -6432,7 +7420,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975296636": {
     "navn": "Son skole",
@@ -6445,7 +7435,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974555794": {
     "navn": "Sophie Radich skole",
@@ -6458,7 +7450,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "973747053": {
     "navn": "Spikkestad skole",
@@ -6471,7 +7465,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "973746960": {
     "navn": "Spikkestad ungdomsskole",
@@ -6484,7 +7480,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974552248": {
     "navn": "Stabekk skole",
@@ -6497,7 +7495,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974587718": {
     "navn": "Stabekk videregående skole",
@@ -6510,7 +7510,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974555778": {
     "navn": "Stav skole",
@@ -6523,7 +7525,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974180022": {
     "navn": "Steinerskolen i Asker skole",
@@ -6536,7 +7540,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974122898": {
     "navn": "Steinerskolen i Bærum Grunnskoleundervisning",
@@ -6549,7 +7555,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975015785": {
     "navn": "Steinerskolen i Bærum videregående Opplæring",
@@ -6562,7 +7570,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974185385": {
     "navn": "Steinerskolen i Hurum Sti",
@@ -6575,7 +7585,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "973501186": {
     "navn": "Steinerskolen i Ås",
@@ -6588,7 +7600,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "884791162": {
     "navn": "Steinerskolen på Eidsvoll",
@@ -6601,7 +7615,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "973608886": {
     "navn": "Sten-Tærud skole",
@@ -6614,7 +7630,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "998258383": {
     "navn": "Stiftelsen Asker International School",
@@ -6627,7 +7645,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "976429184": {
     "navn": "Stiftelsen Bærum montessoriskole",
@@ -6640,7 +7660,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "915114091": {
     "navn": "Stiftelsen Romerike International School",
@@ -6653,7 +7675,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "984666675": {
     "navn": "Stiftelsen Vollen montessoriskole",
@@ -6666,7 +7690,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "998992265": {
     "navn": "Storøya skole",
@@ -6679,7 +7705,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272680": {
     "navn": "Stranden skole",
@@ -6692,7 +7720,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974587858": {
     "navn": "Strømmen videregående skole",
@@ -6705,7 +7735,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "973746987": {
     "navn": "Sydskogen skole",
@@ -6718,7 +7750,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975285111": {
     "navn": "Sætre skole",
@@ -6731,7 +7765,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975299732": {
     "navn": "Sætre ungdomsskole",
@@ -6744,7 +7780,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975296857": {
     "navn": "Sørli skole",
@@ -6757,7 +7795,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272753": {
     "navn": "Sørum skole",
@@ -6770,7 +7810,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272745": {
     "navn": "Sørumsand skole",
@@ -6783,7 +7825,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "874587842": {
     "navn": "Sørumsand videregående skole",
@@ -6796,7 +7840,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272907": {
     "navn": "Tangenåsen ungdomsskole",
@@ -6809,7 +7855,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974552256": {
     "navn": "Tanum skole",
@@ -6822,7 +7870,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "875285092": {
     "navn": "Tofte skole",
@@ -6835,7 +7885,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975285138": {
     "navn": "Tofte ungdomsskole",
@@ -6848,7 +7900,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974578387": {
     "navn": "Torstad ungdomsskole",
@@ -6861,7 +7915,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "973746995": {
     "navn": "Torvbråten skole",
@@ -6874,7 +7930,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975267571": {
     "navn": "Toso skole",
@@ -6887,7 +7945,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "979797699": {
     "navn": "Tæruddalen skole",
@@ -6900,7 +7960,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975290832": {
     "navn": "Tårnåsen skole",
@@ -6913,7 +7975,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975295877": {
     "navn": "Ulverud skole",
@@ -6926,7 +7990,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "874587702": {
     "navn": "Valler videregående skole",
@@ -6939,7 +8005,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "979149689": {
     "navn": "Vardeåsen skole",
@@ -6952,7 +8020,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "977264502": {
     "navn": "Vardåsen skole",
@@ -6965,7 +8035,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975298574": {
     "navn": "Vassbonn skole",
@@ -6978,7 +8050,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975289613": {
     "navn": "Vesong ungdomsskole",
@@ -6991,7 +8065,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975270017": {
     "navn": "Vestby skole",
@@ -7004,7 +8080,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272141": {
     "navn": "Vestby skole avd Garder",
@@ -7017,7 +8095,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975297462": {
     "navn": "Vestby ungdomsskole",
@@ -7030,7 +8110,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974587815": {
     "navn": "Vestby videregående skole",
@@ -7043,7 +8125,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "914014174": {
     "navn": "Vestby videregående skole avd grunnskole",
@@ -7056,7 +8140,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": false,
+    "er_spesialskole": false
   },
   "975272788": {
     "navn": "Vesterskaun skole",
@@ -7069,7 +8155,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975297373": {
     "navn": "Veståsen skole",
@@ -7082,7 +8170,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974578328": {
     "navn": "Vettre skole",
@@ -7095,7 +8185,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "874593532": {
     "navn": "Vevelstadåsen skole",
@@ -7108,7 +8200,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "973609033": {
     "navn": "Vigernes skole",
@@ -7121,7 +8215,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272303": {
     "navn": "Vilberg skole",
@@ -7134,7 +8230,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272257": {
     "navn": "Vilberg ungdomsskole",
@@ -7147,7 +8245,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "837098912": {
     "navn": "Viti skole",
@@ -7160,7 +8260,9 @@
     "er_grunnskole": true,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "937883641": {
     "navn": "Viti skole avd Follo",
@@ -7173,7 +8275,9 @@
     "er_grunnskole": true,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "937883609": {
     "navn": "Viti skole avd Holmen",
@@ -7186,7 +8290,9 @@
     "er_grunnskole": true,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "937883277": {
     "navn": "Viti skole avd Nordbyhagen Sone 1, 2 & 3",
@@ -7199,7 +8305,9 @@
     "er_grunnskole": true,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "937883552": {
     "navn": "Viti skole avd Romerike",
@@ -7212,7 +8320,9 @@
     "er_grunnskole": true,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "937883390": {
     "navn": "Viti skole avd Sunnaas",
@@ -7225,7 +8335,9 @@
     "er_grunnskole": true,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "837883482": {
     "navn": "Viti skole avd Østbytunet",
@@ -7238,7 +8350,9 @@
     "er_grunnskole": true,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "976822978": {
     "navn": "Voksenopplæring for Lunner og Gran",
@@ -7251,7 +8365,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "976638840": {
     "navn": "Voksenopplæringen for Øvre Romerike",
@@ -7264,7 +8380,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "973609041": {
     "navn": "Volla skole",
@@ -7277,7 +8395,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "984577311": {
     "navn": "Vollen ungdomsskole",
@@ -7290,7 +8410,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272435": {
     "navn": "Vormsund ungdomsskole",
@@ -7303,7 +8425,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "989280902": {
     "navn": "Vøyenenga skole",
@@ -7316,7 +8440,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "825308512": {
     "navn": "Wang Romerike AS",
@@ -7329,7 +8455,9 @@
     "er_grunnskole": true,
     "er_videregaaende": true,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "918530428": {
     "navn": "Wang Ung Follo AS",
@@ -7342,7 +8470,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": false,
-    "er_privat": true
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272672": {
     "navn": "Ytre Enebakk skole",
@@ -7355,7 +8485,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975289133": {
     "navn": "Østersund ungdomsskole",
@@ -7368,7 +8500,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974552353": {
     "navn": "Østerås skole",
@@ -7381,7 +8515,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272370": {
     "navn": "Østgård skole",
@@ -7394,7 +8530,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975322645": {
     "navn": "Østli skole",
@@ -7407,7 +8545,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272494": {
     "navn": "Åreppen skole",
@@ -7420,7 +8560,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272427": {
     "navn": "Årnes skole",
@@ -7433,7 +8575,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975272311": {
     "navn": "Ås skole",
@@ -7446,7 +8590,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974603268": {
     "navn": "Ås ungdomsskole",
@@ -7459,7 +8605,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974587564": {
     "navn": "Ås videregående skole",
@@ -7472,7 +8620,9 @@
     "er_grunnskole": false,
     "er_videregaaende": true,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "975290549": {
     "navn": "Åsen skole",
@@ -7485,7 +8635,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "973608908": {
     "navn": "Åsenhagen skole",
@@ -7498,7 +8650,9 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
   },
   "974603209": {
     "navn": "Åsgård skole",
@@ -7511,6 +8665,398 @@
     "er_grunnskole": true,
     "er_videregaaende": false,
     "er_offentlig": true,
-    "er_privat": false
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": false
+  },
+  "973480634": {
+    "navn": "Den Tysk-Norske skolen i Oslo avd grunnskole Sporveisgata",
+    "fylkekode_nsr": "03",
+    "kommunekode_nsr": "0301",
+    "fylkekode_gammel": "",
+    "kommunekode_gammel": "",
+    "fylkekode_ny": "03",
+    "kommunekode_ny": "0301",
+    "er_grunnskole": false,
+    "er_videregaaende": false,
+    "er_offentlig": false,
+    "er_privat": true,
+    "er_aktiv": false,
+    "er_spesialskole": false
+  },
+  "930591882": {
+    "navn": "Den Tysk-Norske skolen i Oslo avd videregående skole Sporveisgata",
+    "fylkekode_nsr": "03",
+    "kommunekode_nsr": "0301",
+    "fylkekode_gammel": "",
+    "kommunekode_gammel": "",
+    "fylkekode_ny": "03",
+    "kommunekode_ny": "0301",
+    "er_grunnskole": false,
+    "er_videregaaende": false,
+    "er_offentlig": false,
+    "er_privat": true,
+    "er_aktiv": false,
+    "er_spesialskole": false
+  },
+  "974590662": {
+    "navn": "Elverhøy skole",
+    "fylkekode_nsr": "03",
+    "kommunekode_nsr": "0301",
+    "fylkekode_gammel": "",
+    "kommunekode_gammel": "",
+    "fylkekode_ny": "03",
+    "kommunekode_ny": "0301",
+    "er_grunnskole": false,
+    "er_videregaaende": false,
+    "er_offentlig": true,
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": true
+  },
+  "974590700": {
+    "navn": "Nordre Aker skole",
+    "fylkekode_nsr": "03",
+    "kommunekode_nsr": "0301",
+    "fylkekode_gammel": "",
+    "kommunekode_gammel": "",
+    "fylkekode_ny": "03",
+    "kommunekode_ny": "0301",
+    "er_grunnskole": false,
+    "er_videregaaende": false,
+    "er_offentlig": true,
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": true
+  },
+  "974590689": {
+    "navn": "Ullevålsveien skole",
+    "fylkekode_nsr": "03",
+    "kommunekode_nsr": "0301",
+    "fylkekode_gammel": "",
+    "kommunekode_gammel": "",
+    "fylkekode_ny": "03",
+    "kommunekode_ny": "0301",
+    "er_grunnskole": false,
+    "er_videregaaende": false,
+    "er_offentlig": true,
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": true
+  },
+  "974590654": {
+    "navn": "Vestre Aker skole",
+    "fylkekode_nsr": "03",
+    "kommunekode_nsr": "0301",
+    "fylkekode_gammel": "",
+    "kommunekode_gammel": "",
+    "fylkekode_ny": "03",
+    "kommunekode_ny": "0301",
+    "er_grunnskole": false,
+    "er_videregaaende": false,
+    "er_offentlig": true,
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": true
+  },
+  "973626361": {
+    "navn": "Vetland skole grunnskole",
+    "fylkekode_nsr": "03",
+    "kommunekode_nsr": "0301",
+    "fylkekode_gammel": "",
+    "kommunekode_gammel": "",
+    "fylkekode_ny": "03",
+    "kommunekode_ny": "0301",
+    "er_grunnskole": false,
+    "er_videregaaende": false,
+    "er_offentlig": true,
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": true
+  },
+  "974590727": {
+    "navn": "Voksentoppen skole",
+    "fylkekode_nsr": "03",
+    "kommunekode_nsr": "0301",
+    "fylkekode_gammel": "",
+    "kommunekode_gammel": "",
+    "fylkekode_ny": "03",
+    "kommunekode_ny": "0301",
+    "er_grunnskole": false,
+    "er_videregaaende": false,
+    "er_offentlig": true,
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": true
+  },
+  "974590719": {
+    "navn": "Brusetkollen skole og ressurssenter",
+    "fylkekode_nsr": "32",
+    "kommunekode_nsr": "3203",
+    "fylkekode_gammel": "",
+    "kommunekode_gammel": "",
+    "fylkekode_ny": "32",
+    "kommunekode_ny": "3203",
+    "er_grunnskole": false,
+    "er_videregaaende": false,
+    "er_offentlig": true,
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": true
+  },
+  "981908902": {
+    "navn": "Bærum Alternative skole",
+    "fylkekode_nsr": "32",
+    "kommunekode_nsr": "3201",
+    "fylkekode_gammel": "30",
+    "kommunekode_gammel": "3024",
+    "fylkekode_ny": "32",
+    "kommunekode_ny": "3201",
+    "er_grunnskole": false,
+    "er_videregaaende": false,
+    "er_offentlig": true,
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": true
+  },
+  "920382797": {
+    "navn": "Childrens International School Ullensaker AS",
+    "fylkekode_nsr": "32",
+    "kommunekode_nsr": "3209",
+    "fylkekode_gammel": "",
+    "kommunekode_gammel": "",
+    "fylkekode_ny": "32",
+    "kommunekode_ny": "3209",
+    "er_grunnskole": false,
+    "er_videregaaende": false,
+    "er_offentlig": false,
+    "er_privat": true,
+    "er_aktiv": false,
+    "er_spesialskole": false
+  },
+  "974593599": {
+    "navn": "Follo barne- og ungdomsskole",
+    "fylkekode_nsr": "32",
+    "kommunekode_nsr": "3207",
+    "fylkekode_gammel": "",
+    "kommunekode_gammel": "",
+    "fylkekode_ny": "32",
+    "kommunekode_ny": "3207",
+    "er_grunnskole": false,
+    "er_videregaaende": false,
+    "er_offentlig": true,
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": true
+  },
+  "931584367": {
+    "navn": "Forsterket Skoletilbud avd Gjedsjø",
+    "fylkekode_nsr": "32",
+    "kommunekode_nsr": "3207",
+    "fylkekode_gammel": "",
+    "kommunekode_gammel": "",
+    "fylkekode_ny": "32",
+    "kommunekode_ny": "3207",
+    "er_grunnskole": false,
+    "er_videregaaende": false,
+    "er_offentlig": true,
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": true
+  },
+  "931584510": {
+    "navn": "Forsterket Skoletilbud avd Hebekk",
+    "fylkekode_nsr": "32",
+    "kommunekode_nsr": "3207",
+    "fylkekode_gammel": "",
+    "kommunekode_gammel": "",
+    "fylkekode_ny": "32",
+    "kommunekode_ny": "3207",
+    "er_grunnskole": false,
+    "er_videregaaende": false,
+    "er_offentlig": true,
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": true
+  },
+  "876637022": {
+    "navn": "Forsterket Skoletilbud avd Sofiemyråsen",
+    "fylkekode_nsr": "32",
+    "kommunekode_nsr": "3207",
+    "fylkekode_gammel": "",
+    "kommunekode_gammel": "",
+    "fylkekode_ny": "32",
+    "kommunekode_ny": "3207",
+    "er_grunnskole": false,
+    "er_videregaaende": false,
+    "er_offentlig": true,
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": true
+  },
+  "931584537": {
+    "navn": "Forsterket Skoletilbud avd Toppen",
+    "fylkekode_nsr": "32",
+    "kommunekode_nsr": "3207",
+    "fylkekode_gammel": "",
+    "kommunekode_gammel": "",
+    "fylkekode_ny": "32",
+    "kommunekode_ny": "3207",
+    "er_grunnskole": false,
+    "er_videregaaende": false,
+    "er_offentlig": true,
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": true
+  },
+  "931584529": {
+    "navn": "Forsterket Skoletilbud Avdeling Skogsland",
+    "fylkekode_nsr": "32",
+    "kommunekode_nsr": "3207",
+    "fylkekode_gammel": "",
+    "kommunekode_gammel": "",
+    "fylkekode_ny": "32",
+    "kommunekode_ny": "3207",
+    "er_grunnskole": false,
+    "er_videregaaende": false,
+    "er_offentlig": true,
+    "er_privat": false,
+    "er_aktiv": false,
+    "er_spesialskole": true
+  },
+  "974555700": {
+    "navn": "Frydenlund skole og ressurssenter",
+    "fylkekode_nsr": "32",
+    "kommunekode_nsr": "3205",
+    "fylkekode_gammel": "",
+    "kommunekode_gammel": "",
+    "fylkekode_ny": "32",
+    "kommunekode_ny": "3205",
+    "er_grunnskole": false,
+    "er_videregaaende": false,
+    "er_offentlig": true,
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": true
+  },
+  "974552280": {
+    "navn": "Haug skole og ressurssenter",
+    "fylkekode_nsr": "32",
+    "kommunekode_nsr": "3201",
+    "fylkekode_gammel": "",
+    "kommunekode_gammel": "",
+    "fylkekode_ny": "32",
+    "kommunekode_ny": "3201",
+    "er_grunnskole": false,
+    "er_videregaaende": false,
+    "er_offentlig": true,
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": true
+  },
+  "935333849": {
+    "navn": "Nittedal kommune Hus Arena",
+    "fylkekode_nsr": "32",
+    "kommunekode_nsr": "3232",
+    "fylkekode_gammel": "",
+    "kommunekode_gammel": "",
+    "fylkekode_ny": "32",
+    "kommunekode_ny": "3232",
+    "er_grunnskole": false,
+    "er_videregaaende": false,
+    "er_offentlig": true,
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": true
+  },
+  "820386272": {
+    "navn": "Romerike steinerskole AS",
+    "fylkekode_nsr": "32",
+    "kommunekode_nsr": "3205",
+    "fylkekode_gammel": "30",
+    "kommunekode_gammel": "3030",
+    "fylkekode_ny": "32",
+    "kommunekode_ny": "3205",
+    "er_grunnskole": false,
+    "er_videregaaende": false,
+    "er_offentlig": false,
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": false
+  },
+  "996201120": {
+    "navn": "Rustadtunet skole",
+    "fylkekode_nsr": "32",
+    "kommunekode_nsr": "3218",
+    "fylkekode_gammel": "",
+    "kommunekode_gammel": "",
+    "fylkekode_ny": "32",
+    "kommunekode_ny": "3218",
+    "er_grunnskole": false,
+    "er_videregaaende": false,
+    "er_offentlig": true,
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": true
+  },
+  "974590743": {
+    "navn": "Sedsvoll skole",
+    "fylkekode_nsr": "32",
+    "kommunekode_nsr": "3209",
+    "fylkekode_gammel": "",
+    "kommunekode_gammel": "",
+    "fylkekode_ny": "32",
+    "kommunekode_ny": "3209",
+    "er_grunnskole": false,
+    "er_videregaaende": false,
+    "er_offentlig": true,
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": true
+  },
+  "976822501": {
+    "navn": "Skansen skole og ressurssenter",
+    "fylkekode_nsr": "32",
+    "kommunekode_nsr": "3205",
+    "fylkekode_gammel": "",
+    "kommunekode_gammel": "",
+    "fylkekode_ny": "32",
+    "kommunekode_ny": "3205",
+    "er_grunnskole": false,
+    "er_videregaaende": false,
+    "er_offentlig": true,
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": true
+  },
+  "973599666": {
+    "navn": "Solberg skole",
+    "fylkekode_nsr": "32",
+    "kommunekode_nsr": "3201",
+    "fylkekode_gammel": "",
+    "kommunekode_gammel": "",
+    "fylkekode_ny": "32",
+    "kommunekode_ny": "3201",
+    "er_grunnskole": false,
+    "er_videregaaende": false,
+    "er_offentlig": true,
+    "er_privat": false,
+    "er_aktiv": true,
+    "er_spesialskole": true
+  },
+  "973482130": {
+    "navn": "Stiftelsen Soon sjøskole",
+    "fylkekode_nsr": "32",
+    "kommunekode_nsr": "3214",
+    "fylkekode_gammel": "30",
+    "kommunekode_gammel": "3022",
+    "fylkekode_ny": "32",
+    "kommunekode_ny": "3214",
+    "er_grunnskole": false,
+    "er_videregaaende": false,
+    "er_offentlig": false,
+    "er_privat": true,
+    "er_aktiv": true,
+    "er_spesialskole": true
   }
 }

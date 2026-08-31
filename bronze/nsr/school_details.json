@@ -9824,5 +9824,447 @@
     "poststed": "ÅS",
     "fylke": "Akershus",
     "kommune": "Ås"
+  },
+  {
+    "organisasjonsnummer": "973480634",
+    "navn": "Den Tysk-Norske skolen i Oslo avd grunnskole Sporveisgata",
+    "koordinat": {
+      "Lengdegrad": 10.72569,
+      "Breddegrad": 59.9251,
+      "Zoom": 12,
+      "GeoKilde": "GeoNorge"
+    },
+    "elevtall": null,
+    "antall_ansatte": null,
+    "adresse": "Sporveisgata 20",
+    "postnummer": "0354",
+    "poststed": "OSLO",
+    "fylke": "Oslo",
+    "kommune": "Oslo"
+  },
+  {
+    "organisasjonsnummer": "930591882",
+    "navn": "Den Tysk-Norske skolen i Oslo avd videregående skole Sporveisgata",
+    "koordinat": {
+      "Lengdegrad": 10.72569,
+      "Breddegrad": 59.9251,
+      "Zoom": 12,
+      "GeoKilde": "GeoNorge"
+    },
+    "elevtall": null,
+    "antall_ansatte": null,
+    "adresse": "Sporveisgata 20",
+    "postnummer": "0354",
+    "poststed": "OSLO",
+    "fylke": "Oslo",
+    "kommune": "Oslo"
+  },
+  {
+    "organisasjonsnummer": "974590662",
+    "navn": "Elverhøy skole",
+    "koordinat": {
+      "Lengdegrad": 10.72821,
+      "Breddegrad": 59.96292,
+      "Zoom": 12,
+      "GeoKilde": "GeoNorge"
+    },
+    "elevtall": 27,
+    "antall_ansatte": 29,
+    "adresse": "Sognsveien 212",
+    "postnummer": "0860",
+    "poststed": "OSLO",
+    "fylke": "Oslo",
+    "kommune": "Oslo"
+  },
+  {
+    "organisasjonsnummer": "974590700",
+    "navn": "Nordre Aker skole",
+    "koordinat": {
+      "Lengdegrad": 10.71752,
+      "Breddegrad": 59.95709,
+      "Zoom": 12,
+      "GeoKilde": "GeoNorge"
+    },
+    "elevtall": 0,
+    "antall_ansatte": 42,
+    "adresse": "Sognsvannsveien 67",
+    "postnummer": "0372",
+    "poststed": "OSLO",
+    "fylke": "Oslo",
+    "kommune": "Oslo"
+  },
+  {
+    "organisasjonsnummer": "974590689",
+    "navn": "Ullevålsveien skole",
+    "koordinat": {
+      "Lengdegrad": 10.73613,
+      "Breddegrad": 59.92913,
+      "Zoom": 12,
+      "GeoKilde": "GeoNorge"
+    },
+    "elevtall": 54,
+    "antall_ansatte": 58,
+    "adresse": "Bolteløkka allé 8",
+    "postnummer": "0454",
+    "poststed": "OSLO",
+    "fylke": "Oslo",
+    "kommune": "Oslo"
+  },
+  {
+    "organisasjonsnummer": "974590654",
+    "navn": "Vestre Aker skole",
+    "koordinat": {
+      "Lengdegrad": 10.73443,
+      "Breddegrad": 59.94114,
+      "Zoom": 12,
+      "GeoKilde": "GeoNorge"
+    },
+    "elevtall": 31,
+    "antall_ansatte": 42,
+    "adresse": "Ullevålsalléen 37",
+    "postnummer": "0852",
+    "poststed": "OSLO",
+    "fylke": "Oslo",
+    "kommune": "Oslo"
+  },
+  {
+    "organisasjonsnummer": "973626361",
+    "navn": "Vetland skole grunnskole",
+    "koordinat": {
+      "Lengdegrad": 10.84289,
+      "Breddegrad": 59.89785,
+      "Zoom": 12,
+      "GeoKilde": "GeoNorge"
+    },
+    "elevtall": 67,
+    "antall_ansatte": 50,
+    "adresse": "Vetlandsveien 79",
+    "postnummer": "0685",
+    "poststed": "OSLO",
+    "fylke": "Oslo",
+    "kommune": "Oslo"
+  },
+  {
+    "organisasjonsnummer": "974590727",
+    "navn": "Voksentoppen skole",
+    "koordinat": {
+      "Lengdegrad": 10.6642,
+      "Breddegrad": 59.97784,
+      "Zoom": 12,
+      "GeoKilde": "GeoNorge"
+    },
+    "elevtall": 48,
+    "antall_ansatte": 41,
+    "adresse": "Ullveien 12R",
+    "postnummer": "0791",
+    "poststed": "OSLO",
+    "fylke": "Oslo",
+    "kommune": "Oslo"
+  },
+  {
+    "organisasjonsnummer": "974590719",
+    "navn": "Brusetkollen skole og ressurssenter",
+    "koordinat": {
+      "Lengdegrad": 0,
+      "Breddegrad": 0,
+      "Zoom": 12,
+      "GeoKilde": "Undefined"
+    },
+    "elevtall": 9,
+    "antall_ansatte": 28,
+    "adresse": "Brusetkollen 33",
+    "postnummer": "1395",
+    "poststed": "HVALSTAD",
+    "fylke": "Akershus",
+    "kommune": "Asker"
+  },
+  {
+    "organisasjonsnummer": "981908902",
+    "navn": "Bærum Alternative skole",
+    "koordinat": {
+      "Lengdegrad": 10.48536,
+      "Breddegrad": 59.90915,
+      "Zoom": 12,
+      "GeoKilde": "GeoNorge"
+    },
+    "elevtall": 17,
+    "antall_ansatte": 24,
+    "adresse": "Vangkroken 20",
+    "postnummer": "1339",
+    "poststed": "VØYENENGA",
+    "fylke": "Akershus",
+    "kommune": "Bærum"
+  },
+  {
+    "organisasjonsnummer": "920382797",
+    "navn": "Childrens International School Ullensaker AS",
+    "koordinat": {
+      "Lengdegrad": 11.18943,
+      "Breddegrad": 60.16273,
+      "Zoom": 12,
+      "GeoKilde": "GeoNorge"
+    },
+    "elevtall": null,
+    "antall_ansatte": null,
+    "adresse": "Rugdevegen 89",
+    "postnummer": "2069",
+    "poststed": "JESSHEIM",
+    "fylke": "Akershus",
+    "kommune": "Ullensaker"
+  },
+  {
+    "organisasjonsnummer": "974593599",
+    "navn": "Follo barne- og ungdomsskole",
+    "koordinat": {
+      "Lengdegrad": 10.84421,
+      "Breddegrad": 59.76571,
+      "Zoom": 12,
+      "GeoKilde": "GeoNorge"
+    },
+    "elevtall": 64,
+    "antall_ansatte": 99,
+    "adresse": "Vevelstadveien 27",
+    "postnummer": "1405",
+    "poststed": "LANGHUS",
+    "fylke": "Akershus",
+    "kommune": "Nordre Follo"
+  },
+  {
+    "organisasjonsnummer": "931584367",
+    "navn": "Forsterket Skoletilbud avd Gjedsjø",
+    "koordinat": {
+      "Lengdegrad": 10.9459,
+      "Breddegrad": 59.73946,
+      "Zoom": 12,
+      "GeoKilde": "GeoNorge"
+    },
+    "elevtall": 9,
+    "antall_ansatte": 6,
+    "adresse": "Kollerøysveien 25B",
+    "postnummer": "1425",
+    "poststed": "SKI",
+    "fylke": "Akershus",
+    "kommune": "Nordre Follo"
+  },
+  {
+    "organisasjonsnummer": "931584510",
+    "navn": "Forsterket Skoletilbud avd Hebekk",
+    "koordinat": {
+      "Lengdegrad": 10.8328,
+      "Breddegrad": 59.72507,
+      "Zoom": 12,
+      "GeoKilde": "GeoNorge"
+    },
+    "elevtall": 8,
+    "antall_ansatte": 24,
+    "adresse": "Sørjordet 7",
+    "postnummer": "1423",
+    "poststed": "SKI",
+    "fylke": "Akershus",
+    "kommune": "Nordre Follo"
+  },
+  {
+    "organisasjonsnummer": "876637022",
+    "navn": "Forsterket Skoletilbud avd Sofiemyråsen",
+    "koordinat": {
+      "Lengdegrad": 10.81449,
+      "Breddegrad": 59.79443,
+      "Zoom": 12,
+      "GeoKilde": "GeoNorge"
+    },
+    "elevtall": 10,
+    "antall_ansatte": 26,
+    "adresse": "Tømteveien 23",
+    "postnummer": "1412",
+    "poststed": "SOFIEMYR",
+    "fylke": "Akershus",
+    "kommune": "Nordre Follo"
+  },
+  {
+    "organisasjonsnummer": "931584537",
+    "navn": "Forsterket Skoletilbud avd Toppen",
+    "koordinat": {
+      "Lengdegrad": 0,
+      "Breddegrad": 0,
+      "Zoom": 12,
+      "GeoKilde": "Undefined"
+    },
+    "elevtall": 4,
+    "antall_ansatte": 13,
+    "adresse": "Vevelstadåsen 30",
+    "postnummer": "1405",
+    "poststed": "LANGHUS",
+    "fylke": "Akershus",
+    "kommune": "Nordre Follo"
+  },
+  {
+    "organisasjonsnummer": "931584529",
+    "navn": "Forsterket Skoletilbud Avdeling Skogsland",
+    "koordinat": {
+      "Lengdegrad": 10.80485,
+      "Breddegrad": 59.80666,
+      "Zoom": 12,
+      "GeoKilde": "GeoNorge"
+    },
+    "elevtall": null,
+    "antall_ansatte": null,
+    "adresse": "Solbråtanveien 18",
+    "postnummer": "1410",
+    "poststed": "KOLBOTN",
+    "fylke": "Akershus",
+    "kommune": "Nordre Follo"
+  },
+  {
+    "organisasjonsnummer": "974555700",
+    "navn": "Frydenlund skole og ressurssenter",
+    "koordinat": {
+      "Lengdegrad": 11.0139,
+      "Breddegrad": 59.95074,
+      "Zoom": 12,
+      "GeoKilde": "GeoNorge"
+    },
+    "elevtall": 51,
+    "antall_ansatte": 57,
+    "adresse": "Frydenlundsgata 25",
+    "postnummer": "2010",
+    "poststed": "STRØMMEN",
+    "fylke": "Akershus",
+    "kommune": "Lillestrøm"
+  },
+  {
+    "organisasjonsnummer": "974552280",
+    "navn": "Haug skole og ressurssenter",
+    "koordinat": {
+      "Lengdegrad": 10.57571,
+      "Breddegrad": 59.93511,
+      "Zoom": 12,
+      "GeoKilde": "GeoNorge"
+    },
+    "elevtall": 123,
+    "antall_ansatte": 221,
+    "adresse": "Haugtunveien 3",
+    "postnummer": "1356",
+    "poststed": "BEKKESTUA",
+    "fylke": "Akershus",
+    "kommune": "Bærum"
+  },
+  {
+    "organisasjonsnummer": "935333849",
+    "navn": "Nittedal kommune Hus Arena",
+    "koordinat": {
+      "Lengdegrad": 0,
+      "Breddegrad": 0,
+      "Zoom": 12,
+      "GeoKilde": "Undefined"
+    },
+    "elevtall": null,
+    "antall_ansatte": null,
+    "adresse": "Lerkeveien 8",
+    "postnummer": "1488",
+    "poststed": "HAKADAL",
+    "fylke": "Akershus",
+    "kommune": "Nittedal"
+  },
+  {
+    "organisasjonsnummer": "820386272",
+    "navn": "Romerike steinerskole AS",
+    "koordinat": {
+      "Lengdegrad": 10.97539,
+      "Breddegrad": 59.97863,
+      "Zoom": 12,
+      "GeoKilde": "GeoNorge"
+    },
+    "elevtall": null,
+    "antall_ansatte": 0,
+    "adresse": "Bråteveien 200",
+    "postnummer": "2013",
+    "poststed": "SKJETTEN",
+    "fylke": "Akershus",
+    "kommune": "Lillestrøm"
+  },
+  {
+    "organisasjonsnummer": "996201120",
+    "navn": "Rustadtunet skole",
+    "koordinat": {
+      "Lengdegrad": 10.8112,
+      "Breddegrad": 59.66595,
+      "Zoom": 12,
+      "GeoKilde": "GeoNorge"
+    },
+    "elevtall": 15,
+    "antall_ansatte": 31,
+    "adresse": "Bestemors vei 2",
+    "postnummer": "1434",
+    "poststed": "ÅS",
+    "fylke": "Akershus",
+    "kommune": "Ås"
+  },
+  {
+    "organisasjonsnummer": "974590743",
+    "navn": "Sedsvoll skole",
+    "koordinat": {
+      "Lengdegrad": 11.17681,
+      "Breddegrad": 60.24997,
+      "Zoom": 12,
+      "GeoKilde": "GeoNorge"
+    },
+    "elevtall": 0,
+    "antall_ansatte": 20,
+    "adresse": "Kolonivegen 32",
+    "postnummer": "2072",
+    "poststed": "DAL",
+    "fylke": "Akershus",
+    "kommune": "Ullensaker"
+  },
+  {
+    "organisasjonsnummer": "976822501",
+    "navn": "Skansen skole og ressurssenter",
+    "koordinat": {
+      "Lengdegrad": 11.31566,
+      "Breddegrad": 59.99994,
+      "Zoom": 12,
+      "GeoKilde": "GeoNorge"
+    },
+    "elevtall": 42,
+    "antall_ansatte": 62,
+    "adresse": "Toreidveien 19",
+    "postnummer": "1925",
+    "poststed": "BLAKER",
+    "fylke": "Akershus",
+    "kommune": "Lillestrøm"
+  },
+  {
+    "organisasjonsnummer": "973599666",
+    "navn": "Solberg skole",
+    "koordinat": {
+      "Lengdegrad": 10.5406,
+      "Breddegrad": 59.90568,
+      "Zoom": 12,
+      "GeoKilde": "GeoNorge"
+    },
+    "elevtall": 0,
+    "antall_ansatte": 26,
+    "adresse": "G.F. Henriksens vei 86",
+    "postnummer": "1337",
+    "poststed": "SANDVIKA",
+    "fylke": "Akershus",
+    "kommune": "Bærum"
+  },
+  {
+    "organisasjonsnummer": "973482130",
+    "navn": "Stiftelsen Soon sjøskole",
+    "koordinat": {
+      "Lengdegrad": 10.622818400000028,
+      "Breddegrad": 59.6701901,
+      "Zoom": 12,
+      "GeoKilde": "Manuell"
+    },
+    "elevtall": 15,
+    "antall_ansatte": 11,
+    "adresse": "Oscarsborg",
+    "postnummer": "1443",
+    "poststed": "DRØBAK",
+    "fylke": "Akershus",
+    "kommune": "Frogn"
   }
 ]

@@ -8,6 +8,9 @@ venv/
 # bronze/nsr/school_details/
 # bronze/elevundersokelsen/*.json
 # bronze/nasjonale_prover/*.csv
+# The anonymous national-test CSVs are research-only (no school identifier)
+# and are never used by the Power BI pipeline - keep them out of git.
+bronze/nasjonale_prover/*.csv
 
 # OS
 .DS_Store

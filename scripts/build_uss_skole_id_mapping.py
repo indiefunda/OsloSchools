@@ -5,7 +5,17 @@ Build the USS skole_id -> org number mapping.
 The USS (statistikkportalen) API uses internal `skole_id` values (e.g. 6047)
 for schools, while the NSR API uses organisation numbers (e.g. 974589648).
 This mapping lets us join USS data (grades, grunnskolepoeng, national tests,
-teacher competence) to the NSR school master data (locations, student counts).
+teacher competence, GSI) to the NSR school master data (locations, student
+counts).
+
+IMPORTANT: the mapping is merged from MULTIPLE USS tables' filterVerdier
+EnhetID lists, because each table only lists the schools that appear in it:
+  - ResultatFagG  -> schools with 10th-grade grades (ungdomsskoler)
+  - ResultatG     -> grunnskolepoeng schools (ungdomsskoler)
+  - NasjonaleProever (report 1 AND 2) -> 8/9 AND 5th-grade schools (barneskoler!)
+  - GSI (report 2) -> ALL grunnskoler (incl. barneskoler 1-7)
+A mapping built only from grades would miss barneskoler and leave empty
+organisasjonsnummer on 5th-grade and GSI data.
 
 Output:
   bronze/nsr/uss_skole_id_mapping.json
@@ -22,6 +32,15 @@ API_BASE = "https://statistikkportalen.udir.no/api/rapportering/rest/v1"
 REPO_ROOT = Path(__file__).resolve().parents[1]
 OUT_FILE = REPO_ROOT / "bronze" / "nsr" / "uss_skole_id_mapping.json"
 
+# (skjema, table, report, version) whose filterVerdier EnhetID lists schools
+SOURCES = [
+    ("GSK", "ResultatFagG", 1, 2),
+    ("GSK", "ResultatG", 1, 1),
+    ("GSK", "NasjonaleProever", 1, 1),
+    ("GSK", "NasjonaleProever", 2, 1),
+    ("GSK", "GSI", 2, 1),
+]
+
 
 def fetch_json(url: str, timeout: int = 120):
     req = Request(url, headers={"User-Agent": "OsloSchools/1.0"})
@@ -30,24 +49,36 @@ def fetch_json(url: str, timeout: int = 120):
 
 
 def main():
-    # The grade table (ResultatFagG) filterVerdier contains the full school list
-    url = f"{API_BASE}/Statistikk/GSK/ResultatFagG/1/2/filterVerdier"
-    obj = fetch_json(url)
-
-    skole_map = {}
-    for v in obj.get("EnhetID", []):
-        if v.get("nivaa") == 4:  # school level
-            skole_map[str(v["id"])] = {
-                "orgnr": v.get("kode"),
-                "navn": v.get("navn"),
-                "kommune_id": v.get("forelder"),
-            }
+    merged = {}
+    for skjema, table, report, version in SOURCES:
+        url = (f"{API_BASE}/Statistikk/{skjema}/{table}/{report}/{version}"
+               f"/filterVerdier")
+        try:
+            obj = fetch_json(url)
+        except Exception as e:
+            print(f"WARN: could not fetch {table}/{report}/{version}: {e}")
+            continue
+        n = 0
+        for v in obj.get("EnhetID", []):
+            if v.get("nivaa") == 4 and v.get("kode"):
+                sid = str(v["id"])
+                if sid not in merged:
+                    merged[sid] = {
+                        "orgnr": v.get("kode"),
+                        "navn": v.get("navn"),
+                        "kommune_id": v.get("forelder"),
+                    }
+                    n += 1
+        print(f"  {table}/{report}/{version}: added {n} new schools "
+              f"(total {len(merged)})")
 
     os.makedirs(OUT_FILE.parent, exist_ok=True)
     with open(OUT_FILE, "w", encoding="utf-8") as f:
-        json.dump(skole_map, f, ensure_ascii=False, indent=2)
+        json.dump(merged, f, ensure_ascii=False, indent=2)
 
-    print(f"Saved {len(skole_map)} school mappings -> {OUT_FILE}")
+    with_org = sum(1 for v in merged.values() if v.get("orgnr"))
+    print(f"Saved {len(merged)} school mappings ({with_org} with org number) "
+          f"-> {OUT_FILE}")
 
 
 if __name__ == "__main__":

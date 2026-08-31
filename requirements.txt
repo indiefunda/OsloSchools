@@ -1,13 +1,14 @@
-# Python dependencies for the OsloSchools bronze layer ingestion scripts.
-# The scripts use only the Python standard library (urllib, json, pathlib),
-# so no third-party packages are strictly required.
+# Python dependencies for the OsloSchools bronze/silver/gold pipeline.
 #
-# For the SILVER/GOLD transformation layer, you will likely want:
-#   pandas
-#   pyarrow  (for parquet output)
+# The bronze ingestion scripts use only the Python standard library
+# (urllib, json, pathlib), so no third-party packages are required for them.
+#
+# The SILVER/GOLD transformation layer (scripts/build_silver.py and
+# scripts/build_gold.py) requires pandas + pyarrow for parquet output,
+# which Power BI imports natively.
 #
 # Install with:
 #   pip install -r requirements.txt
 
-# pandas>=2.0
-# pyarrow>=14.0
+pandas>=2.0
+pyarrow>=14.0

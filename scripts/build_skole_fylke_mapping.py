@@ -48,35 +48,45 @@ AKERSHUS_GAMLE_KOMMUNER = {
     "3035", "3036", "3037",
 }
 
-# Old municipality code -> new Akershus municipality code (2024 reform)
-# Note: not all 1:1 due to mergers; this is the known mapping.
-GAMMEL_TIL_NY_KOMMUNE = {
-    "3019": "3207",  # Vestby -> (merged into Nordre Follo? no, Vestby stays)
-    "3020": "3207",  # Nordre Follo
-    "3021": "3207",  # Ås -> Nordre Follo
-    "3022": "3207",  # Frogn -> Nordre Follo
-    "3023": "3207",  # Nesodden -> Nordre Follo
-    "3024": "3201",  # Bærum
-    "3025": "3203",  # Asker
-    "3026": "3228",  # Aurskog-Høland
-    "3027": "3220",  # Rælingen
-    "3028": "3209",  # Enebakk -> (part of Lillestrøm? actually stays)
-    "3029": "3218",  # Lørenskog
-    "3030": "3205",  # Lillestrøm
-    "3031": "3216",  # Nittedal
-    "3032": "3214",  # Gjerdrum
-    "3033": "3209",  # Ullensaker
-    "3034": "3212",  # Nes
-    "3035": "3222",  # Eidsvoll
-    "3036": "3224",  # Nannestad
-    "3037": "3226",  # Hurdal
-}
+# Viken-era school years to query for the old municipality codes.
+# Querying both years maximizes coverage (a school present in only one of the
+# two years still gets its old code). The new-era code (kommunekode_ny) comes
+# straight from NSR, so no hardcoded old->new mapping is needed here.
+GAMLE_KOMMUNE_QUERY_YEARS = ["202112", "202212"]
 
 
 def fetch_json(url: str, timeout: int = 120):
     req = Request(url, headers={"Accept": "application/json", "User-Agent": "OsloSchools/1.0"})
     with urlopen(req, timeout=timeout) as resp:
         return json.loads(resp.read().decode("utf-8"))
+
+
+def get_nsr_all_units(fylker: list[str]) -> dict:
+    """Get ALL ErSkole units (classified or not) from the NSR county lists.
+
+    Keeps the list-level county/municipality codes and school flags for every
+    ErSkole unit, so spesialskoler/ressurssentre (which NSR lists with
+    ErGrunnskole=False/ErVideregaaendeSkole=False) can be included when they
+    appear in the actual data.
+    """
+    result = {}
+    for fk in fylker:
+        data = fetch_json(f"{NSR_BASE}/v4/enheter/fylke/{fk}")
+        for e in data.get("EnhetListe", []):
+            if e.get("ErSkole") and e.get("Organisasjonsnummer") not in result:
+                kategorier = {c.get("Navn") for c in (e.get("Skolekategorier") or [])}
+                result[e["Organisasjonsnummer"]] = {
+                    "navn": e.get("Navn", ""),
+                    "fylkekode_nsr": e.get("Fylkesnummer", ""),
+                    "kommunekode_nsr": e.get("Kommunenummer", ""),
+                    "er_grunnskole": e.get("ErGrunnskole", False),
+                    "er_videregaaende": e.get("ErVideregaaendeSkole", False),
+                    "er_offentlig": e.get("ErOffentligSkole", False),
+                    "er_privat": e.get("ErPrivatskole", False),
+                    "er_aktiv": e.get("ErAktiv", True),
+                    "er_spesialskole": "Spesialskole" in kategorier,
+                }
+    return result
 
 
 def get_nsr_schools(fylker: list[str]) -> dict:
@@ -107,25 +117,78 @@ def get_nsr_schools(fylker: list[str]) -> dict:
     return result
 
 
+def orgs_in_bronze_data() -> set:
+    """Collect every organisasjonsnummer referenced in the bronze fact files.
+
+    Units that appear in the actual data (GSI, elevundersøkelsen, national
+    tests, grades) are real educational units - even when NSR does not classify
+    them as regular grunnskoler (e.g. spesialskoler, ressurssentre).
+    """
+    import glob
+    orgs = set()
+    patterns = [
+        "gsi_ressurs/*.json",
+        "elevundersokelsen/*.json",
+        "nasjonale_proever_skole/*.json",
+        "karakterer/*.json",
+        "grunnskolepoeng/*.json",
+        "laerer_kompetanse/*.json",
+    ]
+    for pat in patterns:
+        for p in glob.glob(str(BRONZE_NSR.parent / pat)):
+            try:
+                with open(p, encoding="utf-8") as f:
+                    for r in json.load(f):
+                        o = r.get("organisasjonsnummer") or r.get("Organisasjonsnummer")
+                        if o and str(o).isdigit():
+                            orgs.add(str(o))
+            except Exception:
+                pass
+    return orgs
+
+
 def get_gamle_kommuner(eksport_id: int = 150) -> dict:
-    """Get school -> old municipality code from the Viken (30) statistikkbanken data."""
-    # Query Viken(30) 2022-23 school-level data
-    url = (f"{API_BASE}/{eksport_id}/data"
-           f"?filter=EnhetID(-12)_EnhetNivaa(4)_Fylkekode(30)_KjoennID(-10)_TidID(202212)"
-           f"&format=0&sideNummer=1")
-    data = fetch_json(url)
-    return {
-        r["Organisasjonsnummer"]: r.get("Kommunekode")
-        for r in data if r.get("Organisasjonsnummer")
-    }
+    """Get school -> old municipality code from the Viken (30) statistikkbanken data.
+
+    Queries every Viken-era school year in GAMLE_KOMMUNE_QUERY_YEARS and
+    merges the results, so a school only present in one of those years still
+    gets its old municipality code.
+    """
+    merged = {}
+    for tid in GAMLE_KOMMUNE_QUERY_YEARS:
+        # Query Viken(30) school-level data for this year
+        url = (f"{API_BASE}/{eksport_id}/data"
+               f"?filter=EnhetID(-12)_EnhetNivaa(4)_Fylkekode(30)_KjoennID(-10)_TidID({tid})"
+               f"&format=0&sideNummer=1")
+        data = fetch_json(url)
+        for r in data:
+            orgnr = r.get("Organisasjonsnummer")
+            if orgnr and orgnr not in merged:
+                merged[orgnr] = r.get("Kommunekode")
+    return merged
 
 
 def main():
     os.makedirs(BRONZE_NSR, exist_ok=True)
 
     print("Fetching current NSR school data (Oslo 03 + Akershus 32)...")
-    nsr_schools = get_nsr_schools(["03", "32"])
-    print(f"  {len(nsr_schools)} schools from NSR.")
+    all_units = get_nsr_all_units(["03", "32"])
+    nsr_schools = {k: v for k, v in all_units.items()
+                   if v["er_grunnskole"] or v["er_videregaaende"]}
+    print(f"  {len(all_units)} ErSkole units total; {len(nsr_schools)} classified schools.")
+
+    # Include non-classified units (spesialskoler, ressurssentre, ...) that
+    # appear in the bronze data - they have students and survey data, so the
+    # model would otherwise lose them.
+    data_orgs = orgs_in_bronze_data()
+    extra = {k: v for k, v in all_units.items()
+             if k not in nsr_schools and k in data_orgs}
+    if extra:
+        print(f"  Adding {len(extra)} non-classified NSR units present in the data:")
+        for k, v in sorted(extra.items()):
+            print(f"    {k} {v['navn']} (spesialskole={v['er_spesialskole']}, "
+                  f"aktiv={v['er_aktiv']})")
+    nsr_schools.update(extra)
 
     print("Fetching old Viken(30) municipality mapping from statistikkbanken...")
     gamle_kommuner = get_gamle_kommuner()
@@ -147,6 +210,8 @@ def main():
             "er_videregaaende": nsr["er_videregaaende"],
             "er_offentlig": nsr["er_offentlig"],
             "er_privat": nsr["er_privat"],
+            "er_aktiv": nsr.get("er_aktiv", True),
+            "er_spesialskole": nsr.get("er_spesialskole", False),
         }
         mapping[orgnr] = entry
 
