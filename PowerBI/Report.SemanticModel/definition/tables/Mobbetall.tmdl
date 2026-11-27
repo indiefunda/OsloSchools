@@ -43,5 +43,5 @@ table Mobbetall
 	partition Mobbetall = m
 		mode: import
 		source =
-				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & "\Mobbetall.csv"),[Delimiter=",", Columns=6, Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"school_key", type text}, {"year_key", Int64.Type}, {"trinn", Int64.Type}, {"question_key", type text}, {"andel_mobbet", type number}, {"antall_mobbet", Int64.Type}})
+				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & "\Mobbetall.csv"),[Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"school_key", type text}, {"year_key", Int64.Type}, {"trinn", Int64.Type}, {"question_key", type text}, {"andel_mobbet", type number}, {"antall_mobbet", Int64.Type}}, "en-US")
 		annotation PBI_ResultType = Table

@@ -44,5 +44,5 @@ table Kommuner
 	partition Kommuner = m
 		mode: import
 		source =
-				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & "\Kommuner.csv"),[Delimiter=",", Columns=6, Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"kommunekode", type text}, {"kommunenavn", type text}, {"fylkeskode", type text}, {"fylkesnavn", type text}, {"latitude", type number}, {"longitude", type number}})
+				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & "\Kommuner.csv"),[Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"kommunekode", type text}, {"kommunenavn", type text}, {"fylkeskode", type text}, {"fylkesnavn", type text}, {"latitude", type number}, {"longitude", type number}}, "en-US")
 		annotation PBI_ResultType = Table

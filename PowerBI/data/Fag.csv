@@ -85,11 +85,11 @@ fag:39132,"Engelsk for hørselshemmede 10. årstrinn, muntlig",Karakter,Engelsk,
 fag:39014,"Samisk som førstespråk, nordsamisk 1, 10. årstrinn, skriftlig",Karakter,Samisk som førstespråk,,
 fag:39092,"Samisk som førstespråk, nordsamisk 1, 10. årstrinn, muntlig",Karakter,Samisk som førstespråk,,
 fag:38621,"Arabisk I, 10. årstrinn",Karakter,Arabisk I,,
-test:Engelsk:8,Engelsk (8. trinn),Nasjonal prøve,Engelsk,8.0,Engelsk
-test:Engelsk:5,Engelsk (5. trinn),Nasjonal prøve,Engelsk,5.0,Engelsk
-test:Lesing:8,Lesing (8. trinn),Nasjonal prøve,Lesing,8.0,Lesing
-test:Lesing:9,Lesing (9. trinn),Nasjonal prøve,Lesing,9.0,Lesing
-test:Lesing:5,Lesing (5. trinn),Nasjonal prøve,Lesing,5.0,Lesing
-test:Regning:8,Regning (8. trinn),Nasjonal prøve,Regning,8.0,Regning
-test:Regning:9,Regning (9. trinn),Nasjonal prøve,Regning,9.0,Regning
-test:Regning:5,Regning (5. trinn),Nasjonal prøve,Regning,5.0,Regning
+test:Engelsk:8,Engelsk (8. trinn),Nasjonal prøve,Engelsk,8,Engelsk
+test:Engelsk:5,Engelsk (5. trinn),Nasjonal prøve,Engelsk,5,Engelsk
+test:Lesing:8,Lesing (8. trinn),Nasjonal prøve,Lesing,8,Lesing
+test:Lesing:9,Lesing (9. trinn),Nasjonal prøve,Lesing,9,Lesing
+test:Lesing:5,Lesing (5. trinn),Nasjonal prøve,Lesing,5,Lesing
+test:Regning:8,Regning (8. trinn),Nasjonal prøve,Regning,8,Regning
+test:Regning:9,Regning (9. trinn),Nasjonal prøve,Regning,9,Regning
+test:Regning:5,Regning (5. trinn),Nasjonal prøve,Regning,5,Regning

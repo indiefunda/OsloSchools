@@ -169,6 +169,31 @@ class TestPBIPQuality(unittest.TestCase):
             self.assertTrue((SM / "tables" / f"{t['name']}.tmdl").exists())
         expr_txt = (SM / "expressions.tmdl").read_text(encoding="utf-8")
         self.assertIn("expression DataFolder =", expr_txt)
+        self.assertFalse(
+            (PBI / "Report.pbix").exists(),
+            "Stale binary PowerBI/Report.pbix should not coexist with Report.pbip",
+        )
+
+    def test_m_queries_match_csv_and_en_us_culture(self):
+        """Every TMDL M partition must match its CSV header, enforce en-US, and have clean Int64 values."""
+        for spec in build_pbip.TABLES:
+            if not spec.get("csv"):
+                continue
+            tname = spec["name"]
+            csv_path = CSV_DIR / f"{spec['csv']}.csv"
+            tmdl_txt = (SM / "tables" / f"{tname}.tmdl").read_text(encoding="utf-8")
+            self.assertNotIn("Columns=", tmdl_txt, f"{tname}.tmdl must not hardcode Columns=N")
+            self.assertIn(', "en-US")', tmdl_txt, f"{tname}.tmdl must enforce en-US culture")
+            # Exact CSV header parity
+            with open(csv_path, encoding="utf-8") as f:
+                header = f.readline().strip().split(",")
+            self.assertEqual(header, [c for c, _ in spec["cols"]], f"{tname} CSV header mismatch")
+            # No .0 floats in Int64 columns
+            raw_df = pd.read_csv(csv_path, dtype=str, keep_default_na=False)
+            for col, typ in spec["cols"]:
+                if typ == "int":
+                    bad = raw_df[col].str.contains(r"\.", regex=True)
+                    self.assertFalse(bad.any(), f"{tname}.{col} has decimal '.' in int column")
 
     def test_pbir_schemas_semantics_and_layout(self):
         store, schemas = build_pbip.validator_store()

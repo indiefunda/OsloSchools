@@ -36,5 +36,5 @@ table Elevtall
 	partition Elevtall = m
 		mode: import
 		source =
-				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & "\Elevtall.csv"),[Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"school_key", type text}, {"year_key", Int64.Type}, {"elevtall", Int64.Type}, {"spesial", type number}, {"forsterket", type number}})
+				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & "\Elevtall.csv"),[Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"school_key", type text}, {"year_key", Int64.Type}, {"elevtall", Int64.Type}, {"spesial", type number}, {"forsterket", type number}}, "en-US")
 		annotation PBI_ResultType = Table

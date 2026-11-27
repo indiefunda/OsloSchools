@@ -48,5 +48,5 @@ table Kompetanse
 	partition Kompetanse = m
 		mode: import
 		source =
-				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & "\Kompetanse.csv"),[Delimiter=",", Columns=7, Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"school_key", type text}, {"year_key", Int64.Type}, {"kompetanse_alle", type number}, {"laerertetthet_alle", type number}, {"laerertetthet_tg1_4", type number}, {"laerertetthet_tg5_7", type number}, {"laerertetthet_tg8_10", type number}})
+				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & "\Kompetanse.csv"),[Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"school_key", type text}, {"year_key", Int64.Type}, {"kompetanse_alle", type number}, {"laerertetthet_alle", type number}, {"laerertetthet_tg1_4", type number}, {"laerertetthet_tg5_7", type number}, {"laerertetthet_tg8_10", type number}}, "en-US")
 		annotation PBI_ResultType = Table

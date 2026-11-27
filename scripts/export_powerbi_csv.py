@@ -177,6 +177,11 @@ def main():
         school.loc[miss, "koordinat_kilde"] = "kommune-sentroid"
     print("  koordinat_kilde:", school["koordinat_kilde"].value_counts().to_dict())
 
+    def to_int64(series):
+        """Convert numeric series to nullable Int64 so CSVs write '486' not '486.0'."""
+        return pd.to_numeric(series, errors="coerce").round().astype("Int64")
+
+
     skoler = pd.DataFrame({
         "school_key": school["school_key"],
         "navn": school["navn"],
@@ -192,8 +197,8 @@ def main():
         "poststed": clean_str(school["poststed"]),
         "latitude": school["latitude"].round(6),
         "longitude": school["longitude"].round(6),
-        "elevtall": school["elevtall"],
-        "antall_ansatte": school["antall_ansatte"],
+        "elevtall": to_int64(school["elevtall"]),
+        "antall_ansatte": to_int64(school["antall_ansatte"]),
         "koordinat_kilde": school["koordinat_kilde"],
     })
     write(skoler, "Skoler")
@@ -217,6 +222,7 @@ def main():
     fag = subj[["subject_key", "subject_navn", "subject_kategori",
                 "fag_gruppe", "trinn"]].copy()
     fag["subject_navn"] = clean_str(fag["subject_navn"])
+    fag["trinn"] = to_int64(fag["trinn"])
     # Populate test_fag ONLY for national tests (not grade subjects!)
     def test_family(row):
         if row["subject_kategori"] != "Nasjonal prøve":
@@ -266,6 +272,8 @@ def main():
                "mestringsnivaa_1_pct", "mestringsnivaa_2_pct",
                "mestringsnivaa_3_pct", "fritatt_pct"]
     np_ = np_[np_cols].copy()
+    np_["trinn"] = to_int64(np_["trinn"])
+    np_["elever_deltatt"] = to_int64(np_["elever_deltatt"])
     for c in ("score", "usikkerhet", "mestringsnivaa_1_pct",
               "mestringsnivaa_2_pct", "mestringsnivaa_3_pct", "fritatt_pct"):
         np_[c] = np_[c].round(1)
@@ -273,6 +281,7 @@ def main():
 
     elever = g("fact_elever")
     elever = elever[["school_key", "year_key", "elevtall"]].copy()
+    elever["elevtall"] = to_int64(elever["elevtall"])
     ress = g("fact_gsi_ressurs")[
         ["school_key", "year_key", "spesial_alle", "forsterket_alle"]]
     ress = ress.rename(columns={"spesial_alle": "spesial",
@@ -312,6 +321,8 @@ def main():
         ["school_key", "year_key", "trinn", "question_key", "andel_mobbet",
          "antall_mobbet"]].copy()
     mob = pd.concat([mob, comp], ignore_index=True)
+    mob["trinn"] = to_int64(mob["trinn"])
+    mob["antall_mobbet"] = to_int64(mob["antall_mobbet"])
     mob["andel_mobbet"] = mob["andel_mobbet"].round(2)
     write(keep(mob, kept), "Mobbetall")
 
@@ -320,6 +331,8 @@ def main():
         ["school_key", "year_key", "trinn", "question_key", "score",
          "andel_svar1", "andel_svar2", "andel_svar3", "andel_svar4",
          "andel_svar5", "antall_besvart"]].copy()
+    triv["trinn"] = to_int64(triv["trinn"])
+    triv["antall_besvart"] = to_int64(triv["antall_besvart"])
     for c in ["score", "andel_svar1", "andel_svar2", "andel_svar3",
               "andel_svar4", "andel_svar5"]:
         triv[c] = triv[c].round(2)

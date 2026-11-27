@@ -769,13 +769,14 @@ def m_expression(csv_path: Path, cols: list) -> list:
         raise SystemExit(f"CSV header mismatch for {csv_path.name}: "
                          f"{header} vs {[c for c, _ in cols]}")
     m_pairs = ", ".join(f'{{"{name}", {TYPES[t][1]}}}' for name, t in cols)
-    n = len(cols)
     fname = csv_path.name
+    # Omit hardcoded Columns=N so Power Query never truncates added columns,
+    # and enforce "en-US" culture so dot decimals parse identically on nb-NO Windows.
     return [
         f'Table.TransformColumnTypes(Table.PromoteHeaders('
-        f'Csv.Document(File.Contents(DataFolder & "\\{fname}"),[Delimiter=",", Columns={n}, '
+        f'Csv.Document(File.Contents(DataFolder & "\\{fname}"),[Delimiter=",", '
         f'Encoding=65001, QuoteStyle=QuoteStyle.Csv]),'
-        f' [PromoteAllScalars=true]), {{{m_pairs}}})'
+        f' [PromoteAllScalars=true]), {{{m_pairs}}}, "en-US")'
     ]
 
 

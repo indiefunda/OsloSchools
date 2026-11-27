@@ -28,5 +28,5 @@ table Sporsmal
 	partition Sporsmal = m
 		mode: import
 		source =
-				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & "\Sporsmal.csv"),[Delimiter=",", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"question_key", type text}, {"question_navn", type text}, {"question_gruppe", type text}, {"question_kategori", type text}})
+				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & "\Sporsmal.csv"),[Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"question_key", type text}, {"question_navn", type text}, {"question_gruppe", type text}, {"question_kategori", type text}}, "en-US")
 		annotation PBI_ResultType = Table
