@@ -72,6 +72,7 @@ table Trivselstall
 
 	partition Trivselstall = m
 		mode: import
-		source =
-				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & "\Trivselstall.csv"),[Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"school_key", type text}, {"year_key", Int64.Type}, {"trinn", Int64.Type}, {"question_key", type text}, {"score", type number}, {"andel_svar1", type number}, {"andel_svar2", type number}, {"andel_svar3", type number}, {"andel_svar4", type number}, {"andel_svar5", type number}, {"antall_besvart", Int64.Type}}, "en-US")
+		source = Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & "\Trivselstall.csv"),[Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"school_key", type text}, {"year_key", Int64.Type}, {"trinn", Int64.Type}, {"question_key", type text}, {"score", type number}, {"andel_svar1", type number}, {"andel_svar2", type number}, {"andel_svar3", type number}, {"andel_svar4", type number}, {"andel_svar5", type number}, {"antall_besvart", Int64.Type}}, "en-US")
+
 		annotation PBI_ResultType = Table
+

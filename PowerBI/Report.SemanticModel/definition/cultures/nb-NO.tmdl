@@ -12,19 +12,7 @@ cultureInfo nb-NO
 			          "ConceptualProperty": "Antall elever"
 			        }
 			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "Antall elever": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        }
-			      ]
+			      "State": "Generated"
 			    },
 			    "skoler.antall_skoler": {
 			      "Definition": {
@@ -33,19 +21,7 @@ cultureInfo nb-NO
 			          "ConceptualProperty": "Antall skoler"
 			        }
 			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "Antall skoler": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        }
-			      ]
+			      "State": "Generated"
 			    },
 			    "skoler.latitude": {
 			      "Definition": {
@@ -54,19 +30,7 @@ cultureInfo nb-NO
 			          "ConceptualProperty": "latitude"
 			        }
 			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "latitude": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        }
-			      ]
+			      "State": "Generated"
 			    },
 			    "skoler.longitude": {
 			      "Definition": {
@@ -75,19 +39,7 @@ cultureInfo nb-NO
 			          "ConceptualProperty": "longitude"
 			        }
 			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "longitude": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        }
-			      ]
+			      "State": "Generated"
 			    },
 			    "skoler.navn": {
 			      "Definition": {
@@ -96,19 +48,7 @@ cultureInfo nb-NO
 			          "ConceptualProperty": "navn"
 			        }
 			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "navn": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        }
-			      ]
+			      "State": "Generated"
 			    },
 			    "skoler.kommunenavn": {
 			      "Definition": {
@@ -121,6 +61,16 @@ cultureInfo nb-NO
 			      "Terms": [
 			        {
 			          "kommunenavn": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Kommune": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -168,19 +118,7 @@ cultureInfo nb-NO
 			          "ConceptualProperty": "Snitt karakter"
 			        }
 			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "Snitt karakter": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        }
-			      ]
+			      "State": "Generated"
 			    },
 			    "dato.skoleaar": {
 			      "Definition": {
@@ -231,19 +169,7 @@ cultureInfo nb-NO
 			          "ConceptualProperty": "Snitt grunnskolepoeng"
 			        }
 			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "Snitt grunnskolepoeng": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        }
-			      ]
+			      "State": "Generated"
 			    },
 			    "mobbetall.andel_mobbet_sammensatt": {
 			      "Definition": {
@@ -252,19 +178,7 @@ cultureInfo nb-NO
 			          "ConceptualProperty": "Andel mobbet (sammensatt)"
 			        }
 			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "Andel mobbet (sammensatt)": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        }
-			      ]
+			      "State": "Generated"
 			    },
 			    "trivselstall.trivsel_snitt": {
 			      "Definition": {
@@ -273,19 +187,7 @@ cultureInfo nb-NO
 			          "ConceptualProperty": "Trivsel (snitt)"
 			        }
 			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "Trivsel (snitt)": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        }
-			      ]
+			      "State": "Generated"
 			    },
 			    "skoler.skolekategori": {
 			      "Definition": {
@@ -305,6 +207,16 @@ cultureInfo nb-NO
 			            },
 			            "Weight": 0.9
 			          }
+			        },
+			        {
+			          "Skolenivå": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -315,19 +227,7 @@ cultureInfo nb-NO
 			          "ConceptualProperty": "Boblestørrelse"
 			        }
 			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "Boblestørrelse": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        }
-			      ]
+			      "State": "Generated"
 			    },
 			    "nasjonaleprover.snitt_nasjonal_prøve": {
 			      "Definition": {
@@ -336,19 +236,7 @@ cultureInfo nb-NO
 			          "ConceptualProperty": "Snitt nasjonal prøve"
 			        }
 			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "Snitt nasjonal prøve": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        }
-			      ]
+			      "State": "Generated"
 			    },
 			    "nasjonaleprover.trinn": {
 			      "Definition": {
@@ -378,19 +266,7 @@ cultureInfo nb-NO
 			          "ConceptualProperty": "Antall ansatte"
 			        }
 			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "Antall ansatte": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        }
-			      ]
+			      "State": "Generated"
 			    },
 			    "skoler.elever_per_ansatt": {
 			      "Definition": {
@@ -399,19 +275,7 @@ cultureInfo nb-NO
 			          "ConceptualProperty": "Elever per ansatt"
 			        }
 			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "Elever per ansatt": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        }
-			      ]
+			      "State": "Generated"
 			    },
 			    "ansatte.årsverk_i_alt": {
 			      "Definition": {
@@ -429,19 +293,7 @@ cultureInfo nb-NO
 			          "ConceptualProperty": "Assistentårsverk"
 			        }
 			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "Assistentårsverk": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        }
-			      ]
+			      "State": "Generated"
 			    },
 			    "ansatte.elever_per_lærerårsverk": {
 			      "Definition": {
@@ -450,19 +302,7 @@ cultureInfo nb-NO
 			          "ConceptualProperty": "Elever per lærerårsverk"
 			        }
 			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "Elever per lærerårsverk": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        }
-			      ]
+			      "State": "Generated"
 			    },
 			    "ansatte.lærerårsverk": {
 			      "Definition": {
@@ -471,19 +311,7 @@ cultureInfo nb-NO
 			          "ConceptualProperty": "Lærerårsverk"
 			        }
 			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "Lærerårsverk": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        }
-			      ]
+			      "State": "Generated"
 			    },
 			    "ansatte.lærere_antall": {
 			      "Definition": {
@@ -501,19 +329,7 @@ cultureInfo nb-NO
 			          "ConceptualProperty": "Andel forsterket norsk"
 			        }
 			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "Andel forsterket norsk": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        }
-			      ]
+			      "State": "Generated"
 			    },
 			    "elevtall.andel_spesialundervisning": {
 			      "Definition": {
@@ -522,19 +338,7 @@ cultureInfo nb-NO
 			          "ConceptualProperty": "Andel spesialundervisning"
 			        }
 			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "Andel spesialundervisning": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        }
-			      ]
+			      "State": "Generated"
 			    },
 			    "elevtall.elever_med_spesialundervisning": {
 			      "Definition": {
@@ -543,19 +347,7 @@ cultureInfo nb-NO
 			          "ConceptualProperty": "Elever med spesialundervisning"
 			        }
 			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "Elever med spesialundervisning": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        }
-			      ]
+			      "State": "Generated"
 			    },
 			    "ansatte.assistenter_per_100_elever": {
 			      "Definition": {
@@ -564,19 +356,7 @@ cultureInfo nb-NO
 			          "ConceptualProperty": "Assistenter per 100 elever"
 			        }
 			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "Assistenter per 100 elever": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        }
-			      ]
+			      "State": "Generated"
 			    },
 			    "ansatte.lærere_per_100_elever": {
 			      "Definition": {
@@ -585,19 +365,7 @@ cultureInfo nb-NO
 			          "ConceptualProperty": "Lærere per 100 elever"
 			        }
 			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "Lærere per 100 elever": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        }
-			      ]
+			      "State": "Generated"
 			    },
 			    "ansatte.assistentårsverk_per_100_lærerårsverk": {
 			      "Definition": {
@@ -606,10 +374,83 @@ cultureInfo nb-NO
 			          "ConceptualProperty": "Assistentårsverk per 100 lærerårsverk"
 			        }
 			      },
+			      "State": "Generated"
+			    },
+			    "nasjonaleprover.akademisk_indeks": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "NasjonaleProver",
+			          "ConceptualProperty": "Akademisk indeks"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "nasjonaleprover.forklaring_akademisk_indeks": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "NasjonaleProver",
+			          "ConceptualProperty": "Forklaring akademisk indeks"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "nasjonaleprover.indeks_barnetrinn": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "NasjonaleProver",
+			          "ConceptualProperty": "Indeks barnetrinn"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "nasjonaleprover.indeks_ungdomstrinn": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "NasjonaleProver",
+			          "ConceptualProperty": "Indeks ungdomstrinn"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "nasjonaleprover.forklaring_akademisk_indeks_detaljert": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "NasjonaleProver",
+			          "ConceptualProperty": "Forklaring akademisk indeks detaljert"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "nasjonaleprover.siste_prøveår": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "NasjonaleProver",
+			          "ConceptualProperty": "Siste prøveår"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "skoler.navn_unik": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Skoler",
+			          "ConceptualProperty": "navn_unik"
+			        }
+			      },
 			      "State": "Generated",
 			      "Terms": [
 			        {
-			          "Assistentårsverk per 100 lærerårsverk": {
+			          "Skole": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "navn_unik": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -620,15 +461,25 @@ cultureInfo nb-NO
 			        }
 			      ]
 			    },
-			    "nasjonaleprover.akademisk_indeks": {
+			    "measuresarchive.akademisk_indeks": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "NasjonaleProver",
+			          "ConceptualEntity": "MeasuresArchive",
 			          "ConceptualProperty": "Akademisk indeks"
 			        }
 			      },
 			      "State": "Generated",
 			      "Terms": [
+			        {
+			          "Akademisk indeks": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
 			        {
 			          "Akademisk indeks*": {
 			            "State": "Suggested",
@@ -640,7 +491,7 @@ cultureInfo nb-NO
 			          }
 			        },
 			        {
-			          "Akademisk indeks": {
+			          "Indeks*": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -651,10 +502,185 @@ cultureInfo nb-NO
 			        }
 			      ]
 			    },
-			    "nasjonaleprover.forklaring_akademisk_indeks": {
+			    "measuresarchive.antall_elever": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "NasjonaleProver",
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Antall elever"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Antall elever": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Elever": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measuresarchive.godkjent_lærerkompetanse_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Godkjent lærerkompetanse %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Godkjent lærerkompetanse %": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Kompetanse": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Kompetanse %": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Komp. %": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measuresarchive.andel_mobbet_sammensatt": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Andel mobbet (sammensatt)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Andel mobbet (sammensatt)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Mobbing": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Andel mobbet": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measuresarchive.antall_skoler": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Antall skoler"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Antall skoler": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Skoler": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measuresarchive.datakvalitetnotat": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Datakvalitet-notat"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Datakvalitet-notat": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measuresarchive.forklaring_akademisk_indeks": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresArchive",
 			          "ConceptualProperty": "Forklaring akademisk indeks"
 			        }
 			      },
@@ -672,17 +698,37 @@ cultureInfo nb-NO
 			        }
 			      ]
 			    },
-			    "nasjonaleprover.indeks_barnetrinn": {
+			    "measuresarchive.trivsel_snitt": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "NasjonaleProver",
-			          "ConceptualProperty": "Indeks barnetrinn"
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Trivsel (snitt)"
 			        }
 			      },
 			      "State": "Generated",
 			      "Terms": [
 			        {
-			          "Indeks barnetrinn": {
+			          "Trivsel (snitt)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Trivsel": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Trivsel (1–5)": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -693,17 +739,17 @@ cultureInfo nb-NO
 			        }
 			      ]
 			    },
-			    "nasjonaleprover.indeks_ungdomstrinn": {
+			    "measuresarchive.avvik_fra_snitt_indeks": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "NasjonaleProver",
-			          "ConceptualProperty": "Indeks ungdomstrinn"
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Avvik fra snitt (indeks)"
 			        }
 			      },
 			      "State": "Generated",
 			      "Terms": [
 			        {
-			          "Indeks ungdomstrinn": {
+			          "Avvik snitt": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -714,10 +760,871 @@ cultureInfo nb-NO
 			        }
 			      ]
 			    },
-			    "nasjonaleprover.forklaring_akademisk_indeks_detaljert": {
+			    "measuresarchive.snitt_karakter": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "NasjonaleProver",
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Snitt karakter"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Standpunkt": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Snitt karakter": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measuresarchive.lærerårsverk": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Lærerårsverk"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Lærerårsverk": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measuresarchive.elever_per_lærerårsverk": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Elever per lærerårsverk"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Elever per lærerårsverk": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Elever / underv.årsv.": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Elever/lær.": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measuresarchive.boblestørrelse": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Boblestørrelse"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Boblestørrelse": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measuresarchive.mestringsnivå_1__lavest": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Mestringsnivå 1 % (lavest)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Mestringsnivå 1 % (lavest)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Nivå 1 (5. tr.)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measuresarchive.mestringsnivå_2__middels": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Mestringsnivå 2 % (middels)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Mestringsnivå 2 % (middels)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Nivå 2 (5. tr.)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measuresarchive.mestringsnivå_3__høyest": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Mestringsnivå 3 % (høyest)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Mestringsnivå 3 % (høyest)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Nivå 3 (5. tr.)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measuresarchive.snitt_nasjonal_prøve": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Snitt nasjonal prøve"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Snitt nasjonal prøve": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Skalapoeng": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measuresarchive.usikkerhet__poeng": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Usikkerhet (± poeng)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Usikkerhet (± poeng)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Usikkerhet": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measuresarchive.snitt_grunnskolepoeng": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Snitt grunnskolepoeng"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Snitt grunnskolepoeng": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measuresarchive.snitt_eksamen": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Snitt eksamen"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Snitt eksamen": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measuresarchive.karaktergap_standpunkt__eksamen": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Karaktergap (Standpunkt - Eksamen)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Karaktergap (Standpunkt - Eksamen)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measuresarchive.datadekning_mobbing_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Datadekning mobbing %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Datadekning mobbing %": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measuresarchive.endring_mobbing_åoå": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Endring mobbing (ÅoÅ)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Endring mobbing (ÅoÅ)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Endring ÅoÅ": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measuresarchive.skoler_over_lærernorm_14": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Skoler over lærernorm 1-4"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Skoler over lærernorm 1-4": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measuresarchive.lærertetthet_1_4__trinn": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Lærertetthet 1.-4. trinn"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Lærertetthet 1.-4. trinn": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Tetthet 1–4": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Norm 1–4": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measuresarchive.lærertetthet_5_7__trinn": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Lærertetthet 5.-7. trinn"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Lærertetthet 5.-7. trinn": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Tetthet 5–7": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measuresarchive.uten_godkjent_kompetanse_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Uten godkjent kompetanse %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Uten godkjent kompetanse %": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Uten komp.": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measuresarchive.lærertetthet_8_10__trinn": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Lærertetthet 8.-10. trinn"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Lærertetthet 8.-10. trinn": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Tetthet 8–10": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measuresarchive.lærertetthet_alle_trinn": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Lærertetthet (alle trinn)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Lærertetthet (alle trinn)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measuresarchive.assistentårsverk": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Assistentårsverk"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Assistentårsverk": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measuresarchive.assistenter_per_100_elever": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Assistenter per 100 elever"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Assistenter per 100 elever": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Assistenter / 100": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measuresarchive.lærere_per_100_elever": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Lærere per 100 elever"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Lærere per 100 elever": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Lærere / 100": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measuresarchive.andel_spesialundervisning": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Andel spesialundervisning"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Andel spesialundervisning": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Andel spesial.": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Spesial.": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measuresarchive.assistentårsverk_per_100_lærerårsverk": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Assistentårsverk per 100 lærerårsverk"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Ass. per 100 lær.": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measuresarchive.andel_forsterket_norsk": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Andel forsterket norsk"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Andel forsterket norsk": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Forsterket norsk": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Forst. norsk": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measuresarchive.elever_med_spesialundervisning": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Elever med spesialundervisning"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Elever med spesialundervisning": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Spesialunderv. (ant.)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measuresarchive.skoler_under_90__kompetanse": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Skoler under 90 % kompetanse"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Skoler under 90 % kompetanse": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measuresarchive.skoler_med_høy_mobbing_15_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Skoler med høy mobbing (>15 %)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Skoler med høy mobbing (>15 %)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measuresarchive.andel_oppfyller_lærernorm_14": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Andel oppfyller lærernorm 1-4"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Andel oppfyller lærernorm 1-4": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measuresarchive.endring_akademisk_indeks_åoå": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Endring Akademisk indeks (ÅoÅ)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Endring ÅoÅ": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measuresarchive.forklaring_akademisk_indeks_detaljert": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresArchive",
 			          "ConceptualProperty": "Forklaring akademisk indeks detaljert"
 			        }
 			      },
@@ -725,27 +1632,6 @@ cultureInfo nb-NO
 			      "Terms": [
 			        {
 			          "Forklaring akademisk indeks detaljert": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        }
-			      ]
-			    },
-			    "nasjonaleprover.siste_prøveår": {
-			      "Definition": {
-			        "Binding": {
-			          "ConceptualEntity": "NasjonaleProver",
-			          "ConceptualProperty": "Siste prøveår"
-			        }
-			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "Siste prøveår": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",

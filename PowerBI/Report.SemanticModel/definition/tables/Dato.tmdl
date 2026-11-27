@@ -9,25 +9,32 @@ table Dato
 
 	column skoleaar
 		dataType: string
-		sortByColumn: year_key
 		lineageTag: aa9d71bb-8f0b-5fb0-ab36-4ac70961400f
 		summarizeBy: none
 		sourceColumn: skoleaar
+		sortByColumn: year_key
 
 	column start_date
 		dataType: dateTime
+		formatString: Long Date
 		lineageTag: 0b405714-3af4-596b-8889-6f6652f8c238
 		summarizeBy: none
 		sourceColumn: start_date
 
+		annotation UnderlyingDateTimeDataType = Date
+
 	column end_date
 		dataType: dateTime
+		formatString: Long Date
 		lineageTag: 25dd84b2-aff9-5bd8-98cd-8ba25ff4b58e
 		summarizeBy: none
 		sourceColumn: end_date
 
+		annotation UnderlyingDateTimeDataType = Date
+
 	partition Dato = m
 		mode: import
-		source =
-				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & "\Dato.csv"),[Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"year_key", Int64.Type}, {"skoleaar", type text}, {"start_date", type date}, {"end_date", type date}}, "en-US")
+		source = Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & "\Dato.csv"),[Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"year_key", Int64.Type}, {"skoleaar", type text}, {"start_date", type date}, {"end_date", type date}}, "en-US")
+
 		annotation PBI_ResultType = Table
+

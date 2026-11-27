@@ -9,8 +9,8 @@ table Kommuner
 
 	column kommunenavn
 		dataType: string
-		dataCategory: City
 		lineageTag: b70d67c8-9bd1-5de6-ad60-2629c097dc00
+		dataCategory: City
 		summarizeBy: none
 		sourceColumn: kommunenavn
 
@@ -22,27 +22,28 @@ table Kommuner
 
 	column fylkesnavn
 		dataType: string
-		dataCategory: County
 		lineageTag: c93b8d0f-9eca-5eb7-a9bd-5ad66446d8b0
+		dataCategory: County
 		summarizeBy: none
 		sourceColumn: fylkesnavn
 
 	column latitude
 		dataType: double
-		dataCategory: Latitude
 		lineageTag: e6eabec3-1c96-51d5-8eb0-ba045ced40de
+		dataCategory: Latitude
 		summarizeBy: none
 		sourceColumn: latitude
 
 	column longitude
 		dataType: double
-		dataCategory: Longitude
 		lineageTag: 47925590-be06-5838-9d9b-484b0aae607b
+		dataCategory: Longitude
 		summarizeBy: none
 		sourceColumn: longitude
 
 	partition Kommuner = m
 		mode: import
-		source =
-				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & "\Kommuner.csv"),[Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"kommunekode", type text}, {"kommunenavn", type text}, {"fylkeskode", type text}, {"fylkesnavn", type text}, {"latitude", type number}, {"longitude", type number}}, "en-US")
+		source = Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & "\Kommuner.csv"),[Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"kommunekode", type text}, {"kommunenavn", type text}, {"fylkeskode", type text}, {"fylkesnavn", type text}, {"latitude", type number}, {"longitude", type number}}, "en-US")
+
 		annotation PBI_ResultType = Table
+

@@ -6,7 +6,7 @@ table MeasuresArchive
 		displayFolder: Skoler
 		lineageTag: 575143cb-fa95-5c42-b383-388877da783f
 
-	measure 'Boblestørrelse' = COALESCE([Antall elever], SUM(Skoler[antall_ansatte]), 1)
+	measure Boblestørrelse = COALESCE([Antall elever], SUM(Skoler[antall_ansatte]), 1)
 		formatString: #,##0
 		displayFolder: Skoler
 		lineageTag: 994d0199-6117-57c6-806f-eedf5ca4f4a2
@@ -109,7 +109,7 @@ table MeasuresArchive
 		displayFolder: Hjelp og forklaring
 		lineageTag: e1451762-223d-5280-9bc8-006642b421e2
 
-	measure 'Datakvalitet-notat' = "Datakvalitet: Prikking (*) håndteres som NULL (aldri 0). Andeler for spesialundervisning og forsterket norsk beregnes kun over skoler med uprikkede tall. Alle KPI-er viser siste tilgjengelige år i utvalget."
+	measure Datakvalitet-notat = "Datakvalitet: Prikking (*) håndteres som NULL (aldri 0). Andeler for spesialundervisning og forsterket norsk beregnes kun over skoler med uprikkede tall. Alle KPI-er viser siste tilgjengelige år i utvalget."
 		displayFolder: Hjelp og forklaring
 		lineageTag: 2e4e153d-1f16-5ec1-92a1-c2c14c44868c
 
@@ -133,12 +133,12 @@ table MeasuresArchive
 		displayFolder: Elever
 		lineageTag: 2a3d08b7-b672-5a4d-aeb9-71258253c6c1
 
-	measure 'Lærerårsverk' = VAR y = MAX(Ansatte[year_key]) RETURN CALCULATE(SUM(Ansatte[laererarsverk]), Ansatte[year_key] = y)
+	measure Lærerårsverk = VAR y = MAX(Ansatte[year_key]) RETURN CALCULATE(SUM(Ansatte[laererarsverk]), Ansatte[year_key] = y)
 		formatString: #,##0.0
 		displayFolder: Bemanning
 		lineageTag: bbda63c6-b96c-5f09-a828-5b2113c28cff
 
-	measure 'Assistentårsverk' = VAR y = MAX(Ansatte[year_key]) RETURN CALCULATE(SUM(Ansatte[assistentarsverk]), Ansatte[year_key] = y)
+	measure Assistentårsverk = VAR y = MAX(Ansatte[year_key]) RETURN CALCULATE(SUM(Ansatte[assistentarsverk]), Ansatte[year_key] = y)
 		formatString: #,##0.0
 		displayFolder: Bemanning
 		lineageTag: 9afd6801-bb8e-55ec-a4a6-455d7c236fe0
@@ -262,6 +262,7 @@ table MeasuresArchive
 
 	partition MeasuresArchive = m
 		mode: import
-		source =
-				#table(type table [Dummy = text], {})
+		source = #table(type table [Dummy = text], {})
+
 		annotation PBI_ResultType = Table
+

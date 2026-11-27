@@ -33,6 +33,19 @@
           }
         }
       }
+    ],
+    "outspacePane": [
+      {
+        "properties": {
+          "expanded": {
+            "expr": {
+              "Literal": {
+                "Value": "false"
+              }
+            }
+          }
+        }
+      }
     ]
   },
   "resourcePackages": [
@@ -53,7 +66,7 @@
       "items": [
         {
           "name": "OsloSchoolsNordic",
-          "path": "OsloSchoolsNordic.json",
+          "path": "OsloSchoolsNordic",
           "type": "CustomTheme"
         }
       ]

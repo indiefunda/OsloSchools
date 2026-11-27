@@ -47,6 +47,7 @@ table Fag
 
 	partition Fag = m
 		mode: import
-		source =
-				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & "\Fag.csv"),[Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"subject_key", type text}, {"subject_navn", type text}, {"subject_kategori", type text}, {"fag_gruppe", type text}, {"trinn", Int64.Type}, {"test_fag", type text}}, "en-US")
+		source = Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & "\Fag.csv"),[Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"subject_key", type text}, {"subject_navn", type text}, {"subject_kategori", type text}, {"fag_gruppe", type text}, {"trinn", Int64.Type}, {"test_fag", type text}}, "en-US")
+
 		annotation PBI_ResultType = Table
+

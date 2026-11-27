@@ -34,8 +34,8 @@ table Skoler
 
 	column fylkesnavn
 		dataType: string
-		dataCategory: County
 		lineageTag: 26750973-1e16-5aaf-b332-ce83c66acbc5
+		dataCategory: County
 		summarizeBy: none
 		sourceColumn: fylkesnavn
 
@@ -48,8 +48,8 @@ table Skoler
 
 	column kommunenavn
 		dataType: string
-		dataCategory: City
 		lineageTag: e50e1521-3418-5402-ac7f-d4c3ffe62080
+		dataCategory: City
 		summarizeBy: none
 		sourceColumn: kommunenavn
 
@@ -61,8 +61,8 @@ table Skoler
 
 	column postnummer
 		dataType: string
-		dataCategory: PostalCode
 		lineageTag: db06d0fa-a598-5342-af75-950de0dbf44d
+		dataCategory: PostalCode
 		summarizeBy: none
 		sourceColumn: postnummer
 
@@ -74,15 +74,15 @@ table Skoler
 
 	column latitude
 		dataType: double
-		dataCategory: Latitude
 		lineageTag: 32ba1a54-47c4-5ba7-abf7-522d8b2a0df1
+		dataCategory: Latitude
 		summarizeBy: none
 		sourceColumn: latitude
 
 	column longitude
 		dataType: double
-		dataCategory: Longitude
 		lineageTag: e1480cfb-530e-5502-b788-ca1d07d9e708
+		dataCategory: Longitude
 		summarizeBy: none
 		sourceColumn: longitude
 
@@ -106,6 +106,7 @@ table Skoler
 
 	partition Skoler = m
 		mode: import
-		source =
-				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & "\Skoler.csv"),[Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"school_key", type text}, {"navn", type text}, {"navn_unik", type text}, {"skoletype", type text}, {"skolekategori", type text}, {"fylkesnavn", type text}, {"kommunekode", type text}, {"kommunenavn", type text}, {"adresse", type text}, {"postnummer", type text}, {"poststed", type text}, {"latitude", type number}, {"longitude", type number}, {"elevtall", Int64.Type}, {"antall_ansatte", Int64.Type}, {"koordinat_kilde", type text}}, "en-US")
+		source = Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & "\Skoler.csv"),[Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"school_key", type text}, {"navn", type text}, {"navn_unik", type text}, {"skoletype", type text}, {"skolekategori", type text}, {"fylkesnavn", type text}, {"kommunekode", type text}, {"kommunenavn", type text}, {"adresse", type text}, {"postnummer", type text}, {"poststed", type text}, {"latitude", type number}, {"longitude", type number}, {"elevtall", Int64.Type}, {"antall_ansatte", Int64.Type}, {"koordinat_kilde", type text}}, "en-US")
+
 		annotation PBI_ResultType = Table
+

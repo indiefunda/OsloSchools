@@ -72,6 +72,7 @@ table NasjonaleProver
 
 	partition NasjonaleProver = m
 		mode: import
-		source =
-				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & "\NasjonaleProver.csv"),[Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"school_key", type text}, {"year_key", Int64.Type}, {"subject_key", type text}, {"trinn", Int64.Type}, {"score", type number}, {"usikkerhet", type number}, {"elever_deltatt", Int64.Type}, {"mestringsnivaa_1_pct", type number}, {"mestringsnivaa_2_pct", type number}, {"mestringsnivaa_3_pct", type number}, {"fritatt_pct", type number}}, "en-US")
+		source = Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & "\NasjonaleProver.csv"),[Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"school_key", type text}, {"year_key", Int64.Type}, {"subject_key", type text}, {"trinn", Int64.Type}, {"score", type number}, {"usikkerhet", type number}, {"elever_deltatt", Int64.Type}, {"mestringsnivaa_1_pct", type number}, {"mestringsnivaa_2_pct", type number}, {"mestringsnivaa_3_pct", type number}, {"fritatt_pct", type number}}, "en-US")
+
 		annotation PBI_ResultType = Table
+

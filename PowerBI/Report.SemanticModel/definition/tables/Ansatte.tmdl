@@ -41,6 +41,7 @@ table Ansatte
 
 	partition Ansatte = m
 		mode: import
-		source =
-				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & "\Ansatte.csv"),[Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"school_key", type text}, {"year_key", Int64.Type}, {"laerere", type number}, {"laererarsverk", type number}, {"laererarsverk_undervisning", type number}, {"assistentarsverk", type number}}, "en-US")
+		source = Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & "\Ansatte.csv"),[Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"school_key", type text}, {"year_key", Int64.Type}, {"laerere", type number}, {"laererarsverk", type number}, {"laererarsverk_undervisning", type number}, {"assistentarsverk", type number}}, "en-US")
+
 		annotation PBI_ResultType = Table
+

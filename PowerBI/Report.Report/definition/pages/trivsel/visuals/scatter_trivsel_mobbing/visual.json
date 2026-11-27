@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
   "name": "scatter_trivsel_mobbing",
   "position": {
     "x": 1096,
     "y": 212,
     "z": 1000,
-    "width": 808,
     "height": 396,
+    "width": 808,
     "tabOrder": 0
   },
   "visual": {
@@ -28,48 +28,28 @@
               },
               "queryRef": "Skoler.navn_unik",
               "nativeQueryRef": "Skole",
-              "displayName": "Skole",
-              "active": true
+              "active": true,
+              "displayName": "Skole"
             }
           ]
         },
-        "X": {
+        "Series": {
           "projections": [
             {
               "field": {
-                "Measure": {
+                "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "MeasuresArchive"
+                      "Entity": "Skoler"
                     }
                   },
-                  "Property": "Trivsel (snitt)"
+                  "Property": "fylkesnavn"
                 }
               },
-              "queryRef": "MeasuresArchive.Trivsel (snitt)",
-              "nativeQueryRef": "Trivsel (snitt)",
-              "displayName": "Trivsel (snitt)",
-              "format": "0.00"
-            }
-          ]
-        },
-        "Y": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "MeasuresArchive"
-                    }
-                  },
-                  "Property": "Andel mobbet (sammensatt)"
-                }
-              },
-              "queryRef": "MeasuresArchive.Andel mobbet (sammensatt)",
-              "nativeQueryRef": "Andel mobbet (sammensatt)",
-              "displayName": "Andel mobbet (sammensatt)",
-              "format": "0.0%"
+              "queryRef": "Skoler.fylkesnavn",
+              "nativeQueryRef": "fylkesnavn",
+              "active": true,
+              "displayName": "fylkesnavn"
             }
           ]
         },
@@ -90,26 +70,6 @@
               "nativeQueryRef": "Antall elever",
               "displayName": "Antall elever",
               "format": "#,##0"
-            }
-          ]
-        },
-        "Series": {
-          "projections": [
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Skoler"
-                    }
-                  },
-                  "Property": "fylkesnavn"
-                }
-              },
-              "queryRef": "Skoler.fylkesnavn",
-              "nativeQueryRef": "fylkesnavn",
-              "displayName": "fylkesnavn",
-              "active": true
             }
           ]
         },
@@ -148,10 +108,134 @@
               "format": "#,##0"
             }
           ]
+        },
+        "X": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MeasuresArchive"
+                    }
+                  },
+                  "Property": "Trivsel (snitt)"
+                }
+              },
+              "queryRef": "MeasuresArchive.Trivsel (snitt)",
+              "nativeQueryRef": "Trivsel (snitt)",
+              "active": true,
+              "displayName": "Trivsel (snitt)",
+              "format": "0.00"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MeasuresArchive"
+                    }
+                  },
+                  "Property": "Andel mobbet (sammensatt)"
+                }
+              },
+              "queryRef": "MeasuresArchive.Andel mobbet (sammensatt)",
+              "nativeQueryRef": "Andel mobbet (sammensatt)",
+              "displayName": "Andel mobbet (sammensatt)",
+              "format": "0.0%"
+            }
+          ]
         }
       }
     },
-    "drillFilterOtherVisuals": true,
+    "objects": {
+      "categoryAxis": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            },
+            "gridlineShow": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "gridlineColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F1F5F9'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "valueAxis": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            },
+            "gridlineShow": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "gridlineColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F1F5F9'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "legend": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "position": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Top'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
     "visualContainerObjects": {
       "background": [
         {
@@ -351,89 +435,6 @@
         }
       ]
     },
-    "objects": {
-      "categoryAxis": [
-        {
-          "properties": {
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "9D"
-                }
-              }
-            },
-            "gridlineShow": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "gridlineColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#F1F5F9'"
-                    }
-                  }
-                }
-              }
-            }
-          }
-        }
-      ],
-      "valueAxis": [
-        {
-          "properties": {
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "9D"
-                }
-              }
-            },
-            "gridlineShow": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "gridlineColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#F1F5F9'"
-                    }
-                  }
-                }
-              }
-            }
-          }
-        }
-      ],
-      "legend": [
-        {
-          "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "position": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Top'"
-                }
-              }
-            }
-          }
-        }
-      ]
-    }
+    "drillFilterOtherVisuals": true
   }
 }
