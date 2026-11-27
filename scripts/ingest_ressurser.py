@@ -384,9 +384,9 @@ def ingest_gsi_fakta():
                 continue  # incremental
             print(f"  GSI fakta {county} {year_label}...", flush=True)
 
-            # --- Q2 + Q3 school totals from report 1 (TrinnID -10) ---
+            # --- Q1 (elevtall) + Q2 + Q3 school totals from report 1 (TrinnID -10) ---
             totals = {}
-            for q_id, prefix in ((2, "spesial"), (3, "forsterket")):
+            for q_id, prefix in ((1, "elevtall"), (2, "spesial"), (3, "forsterket")):
                 rows = fetch_school_rows(
                     c_enhet, c_path, "GSI", 1, 1,
                     [f"EnhetID({c_enhet})", f"TidID({tidid})",
@@ -434,6 +434,85 @@ def ingest_gsi_fakta():
             print(f"    saved {len(totals)} schools -> {out_file.name}")
 
 
+# GSI questions that describe staffing (report 1). Names come back in the
+# response metadata, so the mapping below is by label, not by position.
+ARSVERK_QUESTIONS = [6, 7, 8, 9, 10, 11]
+ARSVERK_LABELS = {
+    "Antall lærere": "laerere",
+    "Antall lærere med kontaktlærerfunksjon": "laerere_kontakt",
+    "Antall lærerårsverk": "laererarsverk",
+    "Antall lærerårsverk til undervisning": "laererarsverk_undervisning",
+    "Antall assistentårsverk i undervisningen": "assistentarsverk",
+    "Antall elever per lærerårsverk til undervisning":
+        "elever_per_laererarsverk",
+}
+
+
+def _fetch_arsverk(enhet_id: str, rad_sti: str, tidid: str,
+                   ekskluder_kommuner: set | None = None) -> list:
+    """Fetch staff figures (lærere / årsverk / assistenter) for one county-year.
+
+    The GSI report returns a positional ``data`` array; the column order comes
+    from ``metadata.columns[-1]`` (the Spoersmaal dimension), so questions are
+    matched by their published label.
+    """
+    filter_str = "_".join([
+        f"EnhetID({enhet_id})", f"TidID({tidid})", "TrinnID(-10)",
+        "KjoennID(-10)", "KommunalitetID(-10)",
+        f"SpoersmaalID({'_'.join(str(q) for q in ARSVERK_QUESTIONS)})",
+    ])
+    url = (f"{API_BASE}/Statistikk/GSK/GSI/1/1/data"
+           f"?filter={filter_str}&radSti={rad_sti}")
+    obj = json.loads(fetch_url(url).decode("utf-8"))
+    cols = (obj.get("metadata") or {}).get("columns") or []
+    names = [c.get("name") for c in (cols[-1] if cols else [])]
+
+    skole_id_map = load_skole_id_map()
+    kommune_navn = {}
+    for row in obj.get("rows", []):
+        parts = str(row.get("id", "")).split(".")
+        if len(parts) == 3:
+            kommune_navn[parts[2]] = (row.get("navn") or "").strip()
+
+    out = []
+    for row in obj.get("rows", []):
+        parts = str(row.get("id", "")).split(".")
+        if len(parts) != 4:
+            continue
+        kommune = kommune_navn.get(parts[2], "")
+        if ekskluder_kommuner is not None and kommune not in ekskluder_kommuner:
+            continue
+        verdier = row.get("data") or []
+        rec = {
+            "skole_id": parts[3],
+            "organisasjonsnummer": skole_id_map.get(parts[3], {}).get("orgnr"),
+            "skole_navn": (row.get("navn") or "").strip(),
+            "kommune": kommune,
+        }
+        for i, name in enumerate(names):
+            key = ARSVERK_LABELS.get((name or "").strip())
+            if key and i < len(verdier):
+                rec[key] = verdier[i]
+        out.append(rec)
+    return out
+
+
+def ingest_arsverk():
+    """Staff per school per year: lærere, lærerårsverk, assistentårsverk."""
+    out_dir = BRONZE / "gsi_arsverk"
+    years = _discover("GSI", 1, 1, "TidID", GSI_YEARS, 2020, 2024)
+    for tidid, year_label, ak_enhet, ak_path, ak_filter in years:
+        f = f"oslo_{tidid}.json"
+        if save_if_missing(out_dir / f,
+                           lambda: _fetch_arsverk(OSLO_ENHET, OSLO_PATH, tidid)):
+            print(f"  Oslo årsverk {year_label}")
+        f = f"akershus_{tidid}.json"
+        if save_if_missing(out_dir / f,
+                           lambda: _fetch_arsverk(ak_enhet, ak_path, tidid,
+                                                  ak_filter)):
+            print(f"  Akershus årsverk {year_label}")
+
+
 def main():
     print("=== Grunnskolepoeng ===")
     ingest_grunnskolepoeng()
@@ -445,6 +524,8 @@ def main():
     ingest_gsi_elever()
     print("=== GSI fakta (clean per-TG: spesialundervisning, forsterket norsk, kompetanse) ===")
     ingest_gsi_fakta()
+    print("=== GSI årsverk (lærere, lærerårsverk, assistentårsverk) ===")
+    ingest_arsverk()
     print("Complete.")
 
 

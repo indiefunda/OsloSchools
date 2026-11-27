@@ -1,0 +1,131 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "table_np",
+  "position": {
+    "x": 280,
+    "y": 568,
+    "z": 9000,
+    "height": 400,
+    "width": 1624,
+    "tabOrder": 9000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Skoler"
+                    }
+                  },
+                  "Property": "navn"
+                }
+              },
+              "queryRef": "Skoler.navn",
+              "nativeQueryRef": "navn",
+              "displayName": "navn"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Skoler"
+                    }
+                  },
+                  "Property": "kommunenavn"
+                }
+              },
+              "queryRef": "Skoler.kommunenavn",
+              "nativeQueryRef": "kommunenavn",
+              "displayName": "kommunenavn"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "NasjonaleProver"
+                    }
+                  },
+                  "Property": "trinn"
+                }
+              },
+              "queryRef": "NasjonaleProver.trinn",
+              "nativeQueryRef": "trinn",
+              "displayName": "trinn"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MeasuresArchive"
+                    }
+                  },
+                  "Property": "Snitt nasjonal prøve"
+                }
+              },
+              "queryRef": "MeasuresArchive.Snitt nasjonal prøve",
+              "nativeQueryRef": "Snitt nasjonal prøve",
+              "displayName": "Snitt nasjonal prøve",
+              "format": "0.0"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "MeasuresArchive"
+                  }
+                },
+                "Property": "Snitt nasjonal prøve"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Skoler – valgt prøve'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,44 @@
+table Mobbetall
+	lineageTag: 8039c4e9-b12b-4f4c-9fef-1d6f815e37f4
+
+	column school_key
+		dataType: string
+		lineageTag: 6b39cc58-29f8-40d4-9161-0d380ad3b9a9
+		summarizeBy: none
+		sourceColumn: school_key
+
+	column year_key
+		dataType: int64
+		lineageTag: 3801b758-ee95-4aba-bf16-c93876aa6f2f
+		summarizeBy: none
+		sourceColumn: year_key
+
+	column trinn
+		dataType: int64
+		lineageTag: c119ad8e-67b8-4437-9020-d9312031006a
+		summarizeBy: none
+		sourceColumn: trinn
+
+	column question_key
+		dataType: string
+		lineageTag: 794b7185-15fb-4b01-870a-4f93010c97ac
+		summarizeBy: none
+		sourceColumn: question_key
+
+	column andel_mobbet
+		dataType: double
+		lineageTag: cf5406db-0b7f-4eea-89ef-fb7e3013602b
+		summarizeBy: none
+		sourceColumn: andel_mobbet
+
+	column antall_besvart
+		dataType: int64
+		lineageTag: a7be3d71-67e8-4da1-b94e-90fee0eb571b
+		summarizeBy: none
+		sourceColumn: antall_besvart
+
+	partition Mobbetall = m
+		mode: import
+		source =
+				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents("F:\MyRepository\OsloSchools\PowerBI\data\Mobbetall.csv"),[Delimiter=",", Columns=6, Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"school_key", type text}, {"year_key", Int64.Type}, {"trinn", Int64.Type}, {"question_key", type text}, {"andel_mobbet", type number}, {"antall_besvart", Int64.Type}})
+		annotation PBI_ResultType = Table

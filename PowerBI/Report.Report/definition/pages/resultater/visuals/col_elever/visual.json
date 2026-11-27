@@ -1,0 +1,89 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "col_elever",
+  "position": {
+    "x": 1096,
+    "y": 568,
+    "z": 3000,
+    "height": 400,
+    "width": 808,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Skoler"
+                    }
+                  },
+                  "Property": "kommunenavn"
+                }
+              },
+              "queryRef": "Skoler.kommunenavn",
+              "nativeQueryRef": "kommunenavn",
+              "active": true,
+              "displayName": "kommunenavn"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MeasuresArchive"
+                    }
+                  },
+                  "Property": "Antall elever"
+                }
+              },
+              "queryRef": "MeasuresArchive.Antall elever",
+              "nativeQueryRef": "Antall elever",
+              "displayName": "Antall elever",
+              "format": "#,##0"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Antall elever per kommune'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

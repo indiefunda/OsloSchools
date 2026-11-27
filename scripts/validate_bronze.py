@@ -356,10 +356,11 @@ def validate_gsi_ressurs():
             # School-level counts from GSI report 1 (TrinnID -10) must be present
             missing = [r for r in rows
                        if "forsterket_alle" not in r or "spesial_alle" not in r
+                       or "elevtall_alle" not in r
                        or "kompetanse_alle" not in r]
             if missing:
                 warn(f"{rel}: {len(missing)} rows missing "
-                     f"spesial_alle/forsterket_alle/kompetanse_alle")
+                     f"elevtall_alle/spesial_alle/forsterket_alle/kompetanse_alle")
 
 
 def validate_join_keys():

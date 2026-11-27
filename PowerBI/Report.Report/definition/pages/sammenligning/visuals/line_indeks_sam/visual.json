@@ -1,0 +1,109 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "line_indeks_sam",
+  "position": {
+    "x": 280,
+    "y": 16,
+    "z": 1000,
+    "height": 420,
+    "width": 800,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dato"
+                    }
+                  },
+                  "Property": "skoleaar"
+                }
+              },
+              "queryRef": "Dato.skoleaar",
+              "nativeQueryRef": "skoleaar",
+              "active": true,
+              "displayName": "skoleaar"
+            }
+          ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Skoler"
+                    }
+                  },
+                  "Property": "navn"
+                }
+              },
+              "queryRef": "Skoler.navn",
+              "nativeQueryRef": "navn",
+              "active": true,
+              "displayName": "navn"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MeasuresArchive"
+                    }
+                  },
+                  "Property": "Akademisk indeks"
+                }
+              },
+              "queryRef": "MeasuresArchive.Akademisk indeks",
+              "nativeQueryRef": "Akademisk indeks",
+              "displayName": "Akademisk indeks",
+              "format": "0.0"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Akademisk indeks* per skole over tid'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "table_spesial",
+  "position": {
+    "x": 280,
+    "y": 568,
+    "z": 0,
+    "width": 1624,
+    "height": 400,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Skoler"
+                    }
+                  },
+                  "Property": "navn"
+                }
+              },
+              "queryRef": "Skoler.navn",
+              "nativeQueryRef": "navn",
+              "displayName": "navn"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Skoler"
+                    }
+                  },
+                  "Property": "kommunenavn"
+                }
+              },
+              "queryRef": "Skoler.kommunenavn",
+              "nativeQueryRef": "kommunenavn",
+              "displayName": "kommunenavn"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Skoler"
+                    }
+                  },
+                  "Property": "skolekategori"
+                }
+              },
+              "queryRef": "Skoler.skolekategori",
+              "nativeQueryRef": "skolekategori",
+              "displayName": "skolekategori"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Elevtall"
+                    }
+                  },
+                  "Property": "Antall elever"
+                }
+              },
+              "queryRef": "Elevtall.Antall elever",
+              "nativeQueryRef": "Antall elever",
+              "displayName": "Antall elever",
+              "format": "#,##0"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Elevtall"
+                    }
+                  },
+                  "Property": "Elever med spesialundervisning"
+                }
+              },
+              "queryRef": "Elevtall.Elever med spesialundervisning",
+              "nativeQueryRef": "Elever med spesialundervisning",
+              "displayName": "Elever med spesialundervisning",
+              "format": "#,##0"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Elevtall"
+                    }
+                  },
+                  "Property": "Andel spesialundervisning"
+                }
+              },
+              "queryRef": "Elevtall.Andel spesialundervisning",
+              "nativeQueryRef": "Andel spesialundervisning",
+              "displayName": "Andel spesialundervisning",
+              "format": "0.0"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Elevtall"
+                  }
+                },
+                "Property": "Andel spesialundervisning"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Skoler med høyest andel spesialundervisning'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

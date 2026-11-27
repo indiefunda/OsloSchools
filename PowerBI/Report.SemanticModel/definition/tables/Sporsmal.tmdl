@@ -1,0 +1,32 @@
+table Sporsmal
+	lineageTag: c49a2a9d-7e0a-4441-b2a7-e6247aeddef8
+
+	column question_key
+		dataType: string
+		lineageTag: e6782435-0a4d-4fdf-8402-758c8cc2cdcc
+		summarizeBy: none
+		sourceColumn: question_key
+
+	column question_navn
+		dataType: string
+		lineageTag: 097b0c2c-e4c5-428f-aee7-13dac237fc22
+		summarizeBy: none
+		sourceColumn: question_navn
+
+	column question_gruppe
+		dataType: string
+		lineageTag: 407c51ef-eccc-4900-9f5b-31211d397fd2
+		summarizeBy: none
+		sourceColumn: question_gruppe
+
+	column question_kategori
+		dataType: string
+		lineageTag: 83c03214-18f3-404f-b477-6b14fbc339c3
+		summarizeBy: none
+		sourceColumn: question_kategori
+
+	partition Sporsmal = m
+		mode: import
+		source =
+				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents("F:\MyRepository\OsloSchools\PowerBI\data\Sporsmal.csv"),[Delimiter=",", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"question_key", type text}, {"question_navn", type text}, {"question_gruppe", type text}, {"question_kategori", type text}})
+		annotation PBI_ResultType = Table

@@ -1,0 +1,109 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "line_spesial",
+  "position": {
+    "x": 280,
+    "y": 152,
+    "z": 0,
+    "width": 800,
+    "height": 400,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dato"
+                    }
+                  },
+                  "Property": "skoleaar"
+                }
+              },
+              "queryRef": "Dato.skoleaar",
+              "nativeQueryRef": "skoleaar",
+              "displayName": "skoleaar",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Elevtall"
+                    }
+                  },
+                  "Property": "Andel spesialundervisning"
+                }
+              },
+              "queryRef": "Elevtall.Andel spesialundervisning",
+              "nativeQueryRef": "Andel spesialundervisning",
+              "displayName": "Andel spesialundervisning",
+              "format": "0.0"
+            }
+          ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Skoler"
+                    }
+                  },
+                  "Property": "fylkesnavn"
+                }
+              },
+              "queryRef": "Skoler.fylkesnavn",
+              "nativeQueryRef": "fylkesnavn",
+              "displayName": "fylkesnavn",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Andel spesialundervisning over tid'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

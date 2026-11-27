@@ -1,0 +1,178 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 836.33112652759053,
+            "y": 178.89943197109642
+          },
+          "nodeIndex": "Dato",
+          "nodeLineageTag": "7ceac589-0f63-4fcb-93c5-e0af4a265d74",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 983.02335566226975,
+            "y": 786.61043330757218
+          },
+          "nodeIndex": "Elevtall",
+          "nodeLineageTag": "6caecd83-2820-47cc-aa59-004ff8e76d51",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 391.01622469744837
+          },
+          "nodeIndex": "Fag",
+          "nodeLineageTag": "72ab50bf-2945-426d-9071-ce13415504cc",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 623.20038031647812,
+            "y": -50
+          },
+          "nodeIndex": "Grunnskolepoeng",
+          "nodeLineageTag": "5f889253-100d-4d6b-8217-d42763b6ffcb",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 333.28867319685139,
+            "y": 112.20858264144817
+          },
+          "nodeIndex": "Karakterer",
+          "nodeLineageTag": "db34b14d-d133-447e-9aa4-4dba0bcdc8db",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 693.13200851591671,
+            "y": 973.1133937827301
+          },
+          "nodeIndex": "Kommuner",
+          "nodeLineageTag": "39d030d9-6013-41e4-91b7-019eb3836809",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1161.7510740180603,
+            "y": 101.75083445021119
+          },
+          "nodeIndex": "Mobbetall",
+          "nodeLineageTag": "708490ae-ad34-4466-a1fd-d2c3fbc1dccd",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 486.80614465896809,
+            "y": 648.33232507716957
+          },
+          "nodeIndex": "NasjonaleProver",
+          "nodeLineageTag": "03f5ddc1-afe1-4e9e-9bd1-5761eb332c1a",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 776.21171456040463,
+            "y": 410.76884315675557
+          },
+          "nodeIndex": "Skoler",
+          "nodeLineageTag": "008e86d3-786c-4988-9fc0-e84ca18f66e0",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1531.8366660657443,
+            "y": 295.65879307872035
+          },
+          "nodeIndex": "Sporsmal",
+          "nodeLineageTag": "30256cef-7773-4347-a437-91adaff72831",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1241.9390162850591,
+            "y": 430.64236098978176
+          },
+          "nodeIndex": "Trivselstall",
+          "nodeLineageTag": "399ccb3b-6702-4ae8-8139-b341c03f42fe",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1765.8366660657443,
+            "y": 473.55669689136505
+          },
+          "nodeIndex": "Ansatte",
+          "nodeLineageTag": "51c92479-dad4-497c-90c1-83835574c04e",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "Alle tabeller",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "Alle tabeller",
+  "defaultDiagram": "Alle tabeller"
+}

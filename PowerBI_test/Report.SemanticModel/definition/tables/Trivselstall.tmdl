@@ -1,0 +1,72 @@
+table Trivselstall
+	lineageTag: 6103d6b9-0e3c-4eae-bc40-9103e1d3e239
+
+	measure 'Trivsel (snitt)' = CALCULATE(AVERAGE(Trivselstall[score]), Trivselstall[question_key] = "EUIndeks_1379")
+		formatString: 0.0
+		lineageTag: 3a3a9382-d9d7-4ade-9147-8595c4120862
+
+	column school_key
+		dataType: string
+		lineageTag: 54efb474-ebc5-4b96-9e60-b2d09b22af2a
+		summarizeBy: none
+		sourceColumn: school_key
+
+	column year_key
+		dataType: int64
+		lineageTag: 6b6c929f-8b12-44b4-abf9-8e9826cd7c84
+		summarizeBy: none
+		sourceColumn: year_key
+
+	column trinn
+		dataType: int64
+		lineageTag: e8560664-5c23-432c-ad89-0d5b41da1581
+		summarizeBy: none
+		sourceColumn: trinn
+
+	column question_key
+		dataType: string
+		lineageTag: b5d05f08-e831-4257-960d-2960a9860907
+		summarizeBy: none
+		sourceColumn: question_key
+
+	column score
+		dataType: double
+		lineageTag: 6cdde284-d35a-40c1-97f2-f03c36f95842
+		summarizeBy: none
+		sourceColumn: score
+
+	column andel_svar1
+		dataType: double
+		lineageTag: e117da53-da40-4cb7-833f-b7db9a84de9f
+		summarizeBy: none
+		sourceColumn: andel_svar1
+
+	column andel_svar2
+		dataType: double
+		lineageTag: bf27f78e-81b7-44fa-a610-a5911407416f
+		summarizeBy: none
+		sourceColumn: andel_svar2
+
+	column andel_svar3
+		dataType: double
+		lineageTag: 6507909a-a53c-4963-857d-ac4511c493a1
+		summarizeBy: none
+		sourceColumn: andel_svar3
+
+	column andel_svar4
+		dataType: double
+		lineageTag: 0066b9ea-acbb-418f-b2e7-03b309c5736c
+		summarizeBy: none
+		sourceColumn: andel_svar4
+
+	column andel_svar5
+		dataType: double
+		lineageTag: 4dac05a4-11e5-4de1-82c7-34eb6d795502
+		summarizeBy: none
+		sourceColumn: andel_svar5
+
+	partition Trivselstall = m
+		mode: import
+		source =
+				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents("F:\MyRepository\OsloSchools\PowerBI\data\Trivselstall.csv"),[Delimiter=",", Columns=10, Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"school_key", type text}, {"year_key", Int64.Type}, {"trinn", Int64.Type}, {"question_key", type text}, {"score", type number}, {"andel_svar1", type number}, {"andel_svar2", type number}, {"andel_svar3", type number}, {"andel_svar4", type number}, {"andel_svar5", type number}})
+		annotation PBI_ResultType = Table

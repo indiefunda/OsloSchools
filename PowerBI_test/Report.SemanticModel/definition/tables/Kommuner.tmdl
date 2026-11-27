@@ -1,0 +1,44 @@
+table Kommuner
+	lineageTag: 50f11f86-15a2-4db6-8913-f68caf744532
+
+	column kommunekode
+		dataType: string
+		lineageTag: 6456adf9-ab54-4002-8eec-a84fef4e7812
+		summarizeBy: none
+		sourceColumn: kommunekode
+
+	column kommunenavn
+		dataType: string
+		lineageTag: 6ae1ffe5-5d10-4480-93e7-b2f88ccb0f33
+		summarizeBy: none
+		sourceColumn: kommunenavn
+
+	column fylkeskode
+		dataType: string
+		lineageTag: 599c71ae-f32f-41d2-9217-67e4e5c70834
+		summarizeBy: none
+		sourceColumn: fylkeskode
+
+	column fylkesnavn
+		dataType: string
+		lineageTag: 4e650509-e2fe-4298-876c-96249da4ce46
+		summarizeBy: none
+		sourceColumn: fylkesnavn
+
+	column latitude
+		dataType: double
+		lineageTag: b5bcddb9-a6e4-428a-a96f-37655b2d0578
+		summarizeBy: none
+		sourceColumn: latitude
+
+	column longitude
+		dataType: double
+		lineageTag: 0c4ca43e-8dde-417f-b963-891f4457f2b0
+		summarizeBy: none
+		sourceColumn: longitude
+
+	partition Kommuner = m
+		mode: import
+		source =
+				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents("F:\MyRepository\OsloSchools\PowerBI\data\Kommuner.csv"),[Delimiter=",", Columns=6, Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"kommunekode", type text}, {"kommunenavn", type text}, {"fylkeskode", type text}, {"fylkesnavn", type text}, {"latitude", type number}, {"longitude", type number}})
+		annotation PBI_ResultType = Table

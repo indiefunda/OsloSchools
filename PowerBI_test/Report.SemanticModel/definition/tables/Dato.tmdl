@@ -1,0 +1,32 @@
+table Dato
+	lineageTag: 1f6d5584-1948-4efa-b58c-252756ced6b2
+
+	column year_key
+		dataType: int64
+		lineageTag: cecff7e1-7dc9-41ed-a2c6-92391dce91bd
+		summarizeBy: none
+		sourceColumn: year_key
+
+	column skoleaar
+		dataType: string
+		lineageTag: abf7c53a-f137-4d7d-89b5-520763d5d922
+		summarizeBy: none
+		sourceColumn: skoleaar
+
+	column start_date
+		dataType: dateTime
+		lineageTag: b1143eef-89fb-48e3-8aca-59f2fb101c93
+		summarizeBy: none
+		sourceColumn: start_date
+
+	column end_date
+		dataType: dateTime
+		lineageTag: 55a69cc8-5e65-45e0-9533-e26e1576fa29
+		summarizeBy: none
+		sourceColumn: end_date
+
+	partition Dato = m
+		mode: import
+		source =
+				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents("F:\MyRepository\OsloSchools\PowerBI\data\Dato.csv"),[Delimiter=",", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"year_key", Int64.Type}, {"skoleaar", type text}, {"start_date", type date}, {"end_date", type date}})
+		annotation PBI_ResultType = Table

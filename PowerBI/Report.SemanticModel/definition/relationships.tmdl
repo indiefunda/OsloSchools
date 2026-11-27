@@ -1,0 +1,76 @@
+relationship b00b5b74-93e4-4c3f-bce6-157194e8d0aa
+	fromColumn: Karakterer.school_key
+	toColumn: Skoler.school_key
+
+relationship ef4e407c-4104-4287-95a2-495720b3ff9b
+	fromColumn: Karakterer.year_key
+	toColumn: Dato.year_key
+
+relationship 00231e75-128c-42a2-8f3d-2c046d2ab7a7
+	fromColumn: Karakterer.subject_key
+	toColumn: Fag.subject_key
+
+relationship 5e9972b0-819a-46a3-8f19-b8e8f777ec92
+	fromColumn: Grunnskolepoeng.school_key
+	toColumn: Skoler.school_key
+
+relationship a3c77219-be82-4e6b-a73b-1a571676e0a0
+	fromColumn: Grunnskolepoeng.year_key
+	toColumn: Dato.year_key
+
+relationship 4dd23041-c6fe-4a96-9fa3-25e879e0c08d
+	fromColumn: NasjonaleProver.school_key
+	toColumn: Skoler.school_key
+
+relationship 78bcf84c-c70c-412c-9507-b9b2f0415e03
+	fromColumn: NasjonaleProver.year_key
+	toColumn: Dato.year_key
+
+relationship f20d3d55-1010-4a68-99fd-a0525a84b157
+	fromColumn: NasjonaleProver.subject_key
+	toColumn: Fag.subject_key
+
+relationship a9e94931-1ffd-406f-b224-90263d246e32
+	fromColumn: Elevtall.school_key
+	toColumn: Skoler.school_key
+
+relationship 4f0717ba-4dba-463b-b082-6ab0edcf279b
+	fromColumn: Elevtall.year_key
+	toColumn: Dato.year_key
+
+relationship a2b06238-0949-4c3e-ac56-4c2ccca08bc4
+	fromColumn: Ansatte.school_key
+	toColumn: Skoler.school_key
+
+relationship 7cb59634-4cb9-4792-9742-14dd991dd6dc
+	fromColumn: Ansatte.year_key
+	toColumn: Dato.year_key
+
+relationship cf885742-2f28-4a8e-98ec-fc9affa297cf
+	fromColumn: Mobbetall.school_key
+	toColumn: Skoler.school_key
+
+relationship 6fdb92c9-ef10-433a-af11-e4bd52d6217b
+	fromColumn: Mobbetall.year_key
+	toColumn: Dato.year_key
+
+relationship bb5db859-bde3-46e2-9566-62f00281ac1c
+	fromColumn: Mobbetall.question_key
+	toColumn: Sporsmal.question_key
+
+relationship 6ce71155-596d-4141-a9fa-adf8c57ce722
+	fromColumn: Trivselstall.school_key
+	toColumn: Skoler.school_key
+
+relationship 1c2ec3e6-da75-426b-94a9-b2acb0055048
+	fromColumn: Trivselstall.year_key
+	toColumn: Dato.year_key
+
+relationship 61bc0d50-1e48-45fe-a52f-b67907a94300
+	fromColumn: Trivselstall.question_key
+	toColumn: Sporsmal.question_key
+
+relationship 08392856-80e7-4730-99df-f811e0bc60b4
+	fromColumn: Skoler.kommunekode
+	toColumn: Kommuner.kommunekode
+

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "indeks_hjelp",
+  "displayName": "Indeks – forklaring",
+  "displayOption": "FitToPage",
+  "height": 260,
+  "width": 360,
+  "type": "Tooltip"
+}

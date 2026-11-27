@@ -1,0 +1,109 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "line_assist",
+  "position": {
+    "x": 1096,
+    "y": 152,
+    "z": 4000,
+    "height": 400,
+    "width": 808,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dato"
+                    }
+                  },
+                  "Property": "skoleaar"
+                }
+              },
+              "queryRef": "Dato.skoleaar",
+              "nativeQueryRef": "skoleaar",
+              "active": true,
+              "displayName": "skoleaar"
+            }
+          ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Skoler"
+                    }
+                  },
+                  "Property": "fylkesnavn"
+                }
+              },
+              "queryRef": "Skoler.fylkesnavn",
+              "nativeQueryRef": "fylkesnavn",
+              "active": true,
+              "displayName": "fylkesnavn"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MeasuresArchive"
+                    }
+                  },
+                  "Property": "Assistenter per 100 elever"
+                }
+              },
+              "queryRef": "MeasuresArchive.Assistenter per 100 elever",
+              "nativeQueryRef": "Assistenter per 100 elever",
+              "displayName": "Assistenter per 100 elever",
+              "format": "0.0"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Assistenter per 100 elever over tid'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

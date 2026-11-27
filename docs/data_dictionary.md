@@ -120,6 +120,7 @@ grunnskole/vgs flag).*
 | `fact_nasjonaleprover` | school x year x subject x trinn | `score`, `mastery` |
 | `fact_kompetanse` | school x year | `kompetanse_alle`, `kompetanse_tg1_4/5_7/8_10` (andel) |
 | `fact_gsi_ressurs` | school x year | `spesial_alle`, `forsterket_alle` (counts) |
+| `fact_elever` | school x year | `elevtall` (per-year student count from GSI Q1) |
 
 ### Relationships (1:many)
 
@@ -131,6 +132,29 @@ fact_grades       subject_key       -> dim_subject.subject_key
 fact_nasjonaleprover subject_key    -> dim_subject.subject_key
 fact_bullying / fact_trivsel / fact_tema  question_key -> dim_question.question_key
 ```
+
+## 4b. Power BI Project (`PowerBI/`)
+
+The showcase report is a **PBIP** (Power BI Project) imported from the CSV
+extract in `PowerBI/data/` (file-based, comma-separated, UTF-8, dot decimals —
+no database). The semantic model is in TMDL under
+`PowerBI/Report.SemanticModel/definition/`:
+
+- **Dimensions:** `Skoler` (map lat/long), `Kommuner` (with centroids),
+  `Dato`, `Fag`, `Sporsmal`.
+- **Facts:** `Karakterer`, `Grunnskolepoeng`, `NasjonaleProver`, `Elevtall`,
+  `Mobbetall`, `Trivselstall`.
+- **Measures:** `Snitt karakter`, `Snitt grunnskolepoeng`,
+  `Snitt nasjonal prøve`, `Snitt mestringsnivå`, `Antall elever`,
+  `Antall skoler`, `Andel mobbet (sammensatt)`, `Andel mobbet (alle spørsmål)`,
+  `Trivsel (snitt)`.
+- **Report pages:** `kart` (map + slicers + hover tooltips + best-schools
+  table), `resultater` (trends and per-municipality), `trivsel` (mobbing and
+  wellbeing).
+- Every authored JSON is validated against Microsoft's official PBIR schemas
+  and all relationships/visual projections are checked by `build_pbip.py`.
+- Open `PowerBI/Report.pbip` in Power BI Desktop; the data source is
+  `PowerBI/data/*.csv` (absolute paths, refresh with Home → Refresh).
 
 ---
 

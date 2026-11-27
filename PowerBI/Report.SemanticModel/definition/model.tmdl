@@ -1,0 +1,33 @@
+model Model
+	culture: nb-NO
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_ProTooling = ["DevMode"]
+
+annotation PBI_QueryOrder = ["Dato","Elevtall","Fag","Grunnskolepoeng","Karakterer","Kommuner","Mobbetall","NasjonaleProver","Skoler","Sporsmal","Trivselstall","Ansatte"]
+
+ref table Dato
+ref table Elevtall
+ref table Fag
+ref table Grunnskolepoeng
+ref table Karakterer
+ref table Kommuner
+ref table Mobbetall
+ref table NasjonaleProver
+ref table Skoler
+ref table Sporsmal
+ref table Trivselstall
+ref table Ansatte
+ref table DateTableTemplate_be524098-6b14-41f1-995b-26661b3b479e
+ref table LocalDateTable_38436ac0-994d-4994-a56c-f600e481f043
+ref table LocalDateTable_f794bd4f-602e-465d-a426-a160c58a7c8c
+
+ref cultureInfo nb-NO
+

@@ -332,6 +332,32 @@ def build_poeng():
     write_frame(df, "poeng")
 
 
+def build_arsverk():
+    """Staff per school per year (GSI report 1, questions 6-11)."""
+    print("Årsverk (lærere / assistenter):")
+    rows = []
+    for p in sorted((BRONZE / "gsi_arsverk").glob("*.json")):
+        tidid = p.stem.split("_")[-1]
+        for r in load_json(p):
+            rows.append({
+                "organisasjonsnummer": r.get("organisasjonsnummer"),
+                "year_key": year_key_from_tidid(tidid),
+                "skoleaar": label_from_tidid(tidid),
+                "kommune": r.get("kommune"),
+                "laerere": parse_num(r.get("laerere")),
+                "laerere_kontakt": parse_num(r.get("laerere_kontakt")),
+                "laererarsverk": parse_num(r.get("laererarsverk")),
+                "laererarsverk_undervisning":
+                    parse_num(r.get("laererarsverk_undervisning")),
+                "assistentarsverk": parse_num(r.get("assistentarsverk")),
+                "elever_per_laererarsverk":
+                    parse_num(r.get("elever_per_laererarsverk")),
+            })
+    df = pd.DataFrame(rows)
+    df = df[df["organisasjonsnummer"].notna()]
+    write_frame(df, "arsverk")
+
+
 NP_FAG = {"regning": "Regning", "lesing": "Lesing", "engelsk": "Engelsk"}
 
 
@@ -404,6 +430,7 @@ def main():
     build_poeng()
     build_nasjonaleprover()
     build_gsi_ressurs()
+    build_arsverk()
     with open(SILVER / "manifest.json", "w", encoding="utf-8") as f:
         json.dump(manifest, f, ensure_ascii=False, indent=2)
     print(f"\nSilver layer complete: {len(manifest)} tables -> {SILVER}")

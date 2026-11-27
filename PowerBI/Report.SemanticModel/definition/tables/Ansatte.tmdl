@@ -1,0 +1,44 @@
+table Ansatte
+	lineageTag: aac11c2c-c41c-429a-88a4-993c7cc089b6
+
+	column school_key
+		dataType: string
+		lineageTag: 8d1c1966-2657-408e-894f-3c1f07785c59
+		summarizeBy: none
+		sourceColumn: school_key
+
+	column year_key
+		dataType: int64
+		lineageTag: c1af8a37-cff6-4066-bf04-c22c73d879c2
+		summarizeBy: none
+		sourceColumn: year_key
+
+	column laerere
+		dataType: double
+		lineageTag: 6456479d-5622-4872-bc52-034370616bb5
+		summarizeBy: none
+		sourceColumn: laerere
+
+	column laererarsverk
+		dataType: double
+		lineageTag: 427eff48-b10f-4c45-a0b5-2e283fa0106f
+		summarizeBy: none
+		sourceColumn: laererarsverk
+
+	column laererarsverk_undervisning
+		dataType: double
+		lineageTag: 43de039d-ed9c-4536-8176-70a535fb1fb2
+		summarizeBy: none
+		sourceColumn: laererarsverk_undervisning
+
+	column assistentarsverk
+		dataType: double
+		lineageTag: 03ee2c4b-09b6-4e02-9691-be0b9f16771f
+		summarizeBy: none
+		sourceColumn: assistentarsverk
+
+	partition Ansatte = m
+		mode: import
+		source =
+				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents("F:\MyRepository\OsloSchools\PowerBI\data\Ansatte.csv"),[Delimiter=",", Columns=6, Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"school_key", type text}, {"year_key", Int64.Type}, {"laerere", type number}, {"laererarsverk", type number}, {"laererarsverk_undervisning", type number}, {"assistentarsverk", type number}})
+		annotation PBI_ResultType = Table

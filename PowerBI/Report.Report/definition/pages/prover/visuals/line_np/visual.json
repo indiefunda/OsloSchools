@@ -1,0 +1,109 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "line_np",
+  "position": {
+    "x": 280,
+    "y": 152,
+    "z": 3000,
+    "height": 400,
+    "width": 800,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dato"
+                    }
+                  },
+                  "Property": "skoleaar"
+                }
+              },
+              "queryRef": "Dato.skoleaar",
+              "nativeQueryRef": "skoleaar",
+              "active": true,
+              "displayName": "skoleaar"
+            }
+          ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Skoler"
+                    }
+                  },
+                  "Property": "fylkesnavn"
+                }
+              },
+              "queryRef": "Skoler.fylkesnavn",
+              "nativeQueryRef": "fylkesnavn",
+              "active": true,
+              "displayName": "fylkesnavn"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MeasuresArchive"
+                    }
+                  },
+                  "Property": "Snitt nasjonal prøve"
+                }
+              },
+              "queryRef": "MeasuresArchive.Snitt nasjonal prøve",
+              "nativeQueryRef": "Snitt nasjonal prøve",
+              "displayName": "Snitt nasjonal prøve",
+              "format": "0.0"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Nasjonale prøver over tid'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

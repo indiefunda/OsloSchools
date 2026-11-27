@@ -1,0 +1,54 @@
+table Elevtall
+	lineageTag: b446d50c-03d3-43ac-9e3d-c7423140c724
+
+	measure 'Andel spesialundervisning' = DIVIDE(SUM(Elevtall[spesial]), SUM(Elevtall[elevtall])) * 100
+		formatString: 0.0
+		lineageTag: c1a5d5bb-b1c2-4fab-a666-cea8d388a83b
+
+	measure 'Elever med spesialundervisning' = SUM(Elevtall[spesial])
+		formatString: #,##0
+		lineageTag: c55333db-ba9d-4a71-9d0c-2843a26ecba0
+
+	measure 'Andel forsterket norsk' = DIVIDE(SUM(Elevtall[forsterket]), SUM(Elevtall[elevtall])) * 100
+		formatString: 0.0
+		lineageTag: d250eb58-a583-4027-8595-ea8ac4c3b533
+
+	measure 'Antall elever' = VAR f = CALCULATE(SUM(Elevtall[elevtall]), Dato[year_key] = MAX(Dato[year_key])) VAR d = SUM(Skoler[elevtall]) RETURN IF(NOT ISBLANK(f), f, d)
+		formatString: #,##0
+		lineageTag: f2cc32f5-5abc-4545-978e-5bbf47a9dec4
+
+	column school_key
+		dataType: string
+		lineageTag: 44fffe0a-2af7-4e4c-ba84-0fd267008d03
+		summarizeBy: none
+		sourceColumn: school_key
+
+	column year_key
+		dataType: int64
+		lineageTag: 78f25d0b-3d0e-41ed-a158-2975d1d19fde
+		summarizeBy: none
+		sourceColumn: year_key
+
+	column elevtall
+		dataType: int64
+		lineageTag: 44049768-9fae-4d51-b349-63cf4c471830
+		summarizeBy: none
+		sourceColumn: elevtall
+
+	column spesial
+		dataType: double
+		lineageTag: 01f50be5-dacb-41aa-862d-ecebe0fcf4f8
+		summarizeBy: none
+		sourceColumn: spesial
+
+	column forsterket
+		dataType: double
+		lineageTag: 7527a947-c7df-4ea4-ba0f-31ab45604450
+		summarizeBy: none
+		sourceColumn: forsterket
+
+	partition Elevtall = m
+		mode: import
+		source =
+				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents("F:\MyRepository\OsloSchools\PowerBI\data\Elevtall.csv"),[Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"school_key", type text}, {"year_key", Int64.Type}, {"elevtall", Int64.Type}, {"spesial", type number}, {"forsterket", type number}})
+		annotation PBI_ResultType = Table

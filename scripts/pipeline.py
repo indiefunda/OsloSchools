@@ -42,6 +42,8 @@ STEPS = [
     ("Validering av bronze", "validate_bronze.py"),
     ("Silver-laget (renset parquet)", "build_silver.py"),
     ("Gold-laget (Power BI stjernemodell)", "build_gold.py"),
+    ("Power BI CSV-uttrekk", "export_powerbi_csv.py"),
+    ("Power BI-prosjekt (PBIP)", "build_pbip.py"),
 ]
 
 REQUIREMENTS = ["pandas", "pyarrow"]

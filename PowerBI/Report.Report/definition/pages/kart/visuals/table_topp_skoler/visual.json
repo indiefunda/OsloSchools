@@ -1,0 +1,213 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "table_topp_skoler",
+  "position": {
+    "x": 1439.678872485616,
+    "y": 155.68261897328398,
+    "z": 7000,
+    "height": 884.7705276303465,
+    "width": 467.0478569198519,
+    "tabOrder": 7000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Skoler"
+                    }
+                  },
+                  "Property": "navn"
+                }
+              },
+              "queryRef": "Skoler.navn",
+              "nativeQueryRef": "navn",
+              "displayName": "navn"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Skoler"
+                    }
+                  },
+                  "Property": "kommunenavn"
+                }
+              },
+              "queryRef": "Skoler.kommunenavn",
+              "nativeQueryRef": "kommunenavn",
+              "displayName": "kommunenavn"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MeasuresArchive"
+                    }
+                  },
+                  "Property": "Antall elever"
+                }
+              },
+              "queryRef": "MeasuresArchive.Antall elever",
+              "nativeQueryRef": "Antall elever",
+              "displayName": "Antall elever",
+              "format": "#,##0"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MeasuresArchive"
+                    }
+                  },
+                  "Property": "Antall ansatte"
+                }
+              },
+              "queryRef": "MeasuresArchive.Antall ansatte",
+              "nativeQueryRef": "Antall ansatte",
+              "displayName": "Antall ansatte",
+              "format": "#,##0"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MeasuresArchive"
+                    }
+                  },
+                  "Property": "Elever per ansatt"
+                }
+              },
+              "queryRef": "MeasuresArchive.Elever per ansatt",
+              "nativeQueryRef": "Elever per ansatt",
+              "displayName": "Elever per ansatt",
+              "format": "0.0"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "MeasuresArchive"
+                  }
+                },
+                "Property": "Antall elever"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "columnWidth": [
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "87.44401369906825D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Skoler.navn"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "92.5858732672172D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Skoler.kommunenavn"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "54.880334996913696D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Elevtall.Antall elever"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "75.87881310510771D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Skoler.Antall ansatte"
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {}
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Skoler – elever og ansatte'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

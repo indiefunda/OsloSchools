@@ -94,6 +94,12 @@ def build_dim_school(schools):
 
 def build_dim_area(geografi, schools):
     df = geografi.copy()
+    # SSB Klass lists multiple name variants (Norwegian + Sami/Kvensk) for some
+    # municipalities, e.g. 0301 Oslo/Oslo - Oslove, 5006 Steinkjer/Steinkjer -
+    # Stïentje, 5536 Lyngen/Lyngen - Ivgu - Yykeä. kommunekode is the primary key
+    # of dim_area (1:many to dim_school.area_key) so it MUST be unique. Keep the
+    # first (primary Norwegian) name per municipality.
+    df = df.drop_duplicates(subset="kommunekode", keep="first").reset_index(drop=True)
     # computed municipality centroid from school coordinates (for area maps)
     pts = schools[schools["latitude"].notna() & schools["longitude"].notna()][
         ["kommunekode", "latitude", "longitude"]]
@@ -281,6 +287,14 @@ def main():
     fact(np_g, "fact_nasjonaleprover", [d_school, d_year, d_subj],
          measures=("score", "mastery"))
 
+    # staffing per school per year (GSI report 1): teachers, teacher FTE,
+    # assistant FTE - this is the real "ansatte" series, unlike the
+    # single NSR snapshot.
+    ars = load_silver("arsverk")
+    fact(ars, "fact_ansatte", [d_school, d_year], renames=R,
+         measures=("laerere", "laererarsverk", "laererarsverk_undervisning",
+                   "assistentarsverk", "elever_per_laererarsverk"))
+
     # GSI facts (already have school_key via rename)
     kcols = [c for c in gsi.columns if c.startswith("kompetanse_")]
     fk = gsi[["organisasjonsnummer", "year_key"] + kcols].rename(
@@ -291,6 +305,13 @@ def main():
     fr = gsi[["organisasjonsnummer", "year_key"] + res_cols].rename(
         columns={"organisasjonsnummer": "school_key"})
     fact(fr, "fact_gsi_ressurs", [d_school, d_year], measures=res_cols)
+
+    # per-year student counts (GSI report 1, Q1 = Antall elever)
+    if "elevtall_alle" in gsi.columns:
+        el = gsi[["organisasjonsnummer", "year_key", "elevtall_alle"]].rename(
+            columns={"organisasjonsnummer": "school_key",
+                     "elevtall_alle": "elevtall"})
+        fact(el, "fact_elever", [d_school, d_year], measures=("elevtall",))
 
     # Area relationship: every school must map to a known municipality
     bad_area = dim_school["area_key"].notna() & ~dim_school["area_key"].astype(str).isin(
@@ -316,7 +337,9 @@ def main():
                                    ("fact_poeng", "poeng"),
                                    ("fact_nasjonaleprover", "nasjonaleprover"),
                                    ("fact_kompetanse", "gsi_ressurs"),
-                                   ("fact_gsi_ressurs", "gsi_ressurs")):
+                                   ("fact_gsi_ressurs", "gsi_ressurs"),
+                                   ("fact_elever", "gsi_ressurs"),
+                                 ("fact_ansatte", "arsverk")):
         g = len(pd.read_parquet(GOLD / f"{gold_name}.parquet"))
         s = int(manifest.get(silver_name, 0))
         excl = excluded_counts.get(gold_name, 0)

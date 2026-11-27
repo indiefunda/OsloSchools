@@ -1,0 +1,38 @@
+table Karakterer
+	lineageTag: 67cac6cd-64b0-4d40-bfee-968bfdad3d41
+
+	column school_key
+		dataType: string
+		lineageTag: 45f135de-1312-446b-940d-c2140e39a893
+		summarizeBy: none
+		sourceColumn: school_key
+
+	column year_key
+		dataType: int64
+		lineageTag: 0ac4129f-ba4a-45cc-bfe8-35393b22e8e5
+		summarizeBy: none
+		sourceColumn: year_key
+
+	column gradetype
+		dataType: string
+		lineageTag: 38b17454-7b04-4681-8fa7-d1219812a07b
+		summarizeBy: none
+		sourceColumn: gradetype
+
+	column subject_key
+		dataType: string
+		lineageTag: 876d7c4f-0d0f-4292-ab45-8554d4c3a96f
+		summarizeBy: none
+		sourceColumn: subject_key
+
+	column snittkarakter
+		dataType: double
+		lineageTag: dda48aae-f281-42a6-a6a8-e0ca65f3d91e
+		summarizeBy: none
+		sourceColumn: snittkarakter
+
+	partition Karakterer = m
+		mode: import
+		source =
+				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents("F:\MyRepository\OsloSchools\PowerBI\data\Karakterer.csv"),[Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"school_key", type text}, {"year_key", Int64.Type}, {"gradetype", type text}, {"subject_key", type text}, {"snittkarakter", type number}})
+		annotation PBI_ResultType = Table

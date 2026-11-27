@@ -1,0 +1,52 @@
+table Mobbetall
+	lineageTag: 97becf8a-7ffa-4fa5-8269-68b0e1316a94
+
+	measure 'Andel mobbet (sammensatt)' = CALCULATE(AVERAGE(Mobbetall[andel_mobbet]), Mobbetall[question_key] = "EUIndeks_1398")
+		formatString: 0.0
+		lineageTag: 29d88ddc-1530-4275-accb-c6b41533f37b
+
+	measure 'Andel mobbet (alle spørsmål)' = AVERAGE(Mobbetall[andel_mobbet])
+		formatString: 0.0
+		lineageTag: bd09145a-c7a4-4160-9923-03c9180e89b9
+
+	column school_key
+		dataType: string
+		lineageTag: b38e52d5-8dd3-4bfa-8472-9333eeb8f4a1
+		summarizeBy: none
+		sourceColumn: school_key
+
+	column year_key
+		dataType: int64
+		lineageTag: 3f11905b-b769-4419-9b60-668d6b8241e1
+		summarizeBy: none
+		sourceColumn: year_key
+
+	column trinn
+		dataType: int64
+		lineageTag: 24853a2e-7bdf-46e7-9343-091696f298f7
+		summarizeBy: none
+		sourceColumn: trinn
+
+	column question_key
+		dataType: string
+		lineageTag: a10dfa6a-f144-4bc7-b0a6-f59e9d173397
+		summarizeBy: none
+		sourceColumn: question_key
+
+	column andel_mobbet
+		dataType: double
+		lineageTag: 25a510aa-0897-4d84-94f4-333ec5cf903c
+		summarizeBy: none
+		sourceColumn: andel_mobbet
+
+	column antall_besvart
+		dataType: int64
+		lineageTag: b43dd6ae-c763-4c1a-8c79-2d35f57b3342
+		summarizeBy: none
+		sourceColumn: antall_besvart
+
+	partition Mobbetall = m
+		mode: import
+		source =
+				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents("F:\MyRepository\OsloSchools\PowerBI\data\Mobbetall.csv"),[Delimiter=",", Columns=6, Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"school_key", type text}, {"year_key", Int64.Type}, {"trinn", Int64.Type}, {"question_key", type text}, {"andel_mobbet", type number}, {"antall_besvart", Int64.Type}})
+		annotation PBI_ResultType = Table

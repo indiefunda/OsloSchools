@@ -1,0 +1,46 @@
+table Karakterer
+	lineageTag: 1f3de8a0-7df2-474c-99eb-22393b526280
+
+	measure 'Snitt karakter' = CALCULATE(AVERAGE(Karakterer[snittkarakter]), Karakterer[gradetype] = "Standpunkt")
+		formatString: 0.0
+		lineageTag: e39f65c8-4ff2-4cad-af7e-1a328ee8e99b
+
+	measure 'Snitt eksamen' = CALCULATE(AVERAGE(Karakterer[snittkarakter]), Karakterer[gradetype] <> "Standpunkt")
+		formatString: 0.0
+		lineageTag: 1d963f14-f877-46b3-84f0-b4bbf2b51df7
+
+	column school_key
+		dataType: string
+		lineageTag: 8f5c1bba-d1d6-4a81-9120-6dee5be95123
+		summarizeBy: none
+		sourceColumn: school_key
+
+	column year_key
+		dataType: int64
+		lineageTag: 1dcd58f9-73db-4df4-a22a-740925aa7284
+		summarizeBy: none
+		sourceColumn: year_key
+
+	column gradetype
+		dataType: string
+		lineageTag: 0045cca9-9a8f-4cbe-bc5c-00c3b603aebb
+		summarizeBy: none
+		sourceColumn: gradetype
+
+	column subject_key
+		dataType: string
+		lineageTag: 28e6b8b2-5633-46ef-bfe5-09cf03e86424
+		summarizeBy: none
+		sourceColumn: subject_key
+
+	column snittkarakter
+		dataType: double
+		lineageTag: 9707e97f-e0ad-428d-8a1b-21c61c5b0356
+		summarizeBy: none
+		sourceColumn: snittkarakter
+
+	partition Karakterer = m
+		mode: import
+		source =
+				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents("F:\MyRepository\OsloSchools\PowerBI\data\Karakterer.csv"),[Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"school_key", type text}, {"year_key", Int64.Type}, {"gradetype", type text}, {"subject_key", type text}, {"snittkarakter", type number}})
+		annotation PBI_ResultType = Table

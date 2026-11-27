@@ -1,0 +1,68 @@
+table Trivselstall
+	lineageTag: d1c4d8e4-5919-4037-893a-4b496c3add60
+
+	column school_key
+		dataType: string
+		lineageTag: c1a1ebf9-c5f6-4fda-ad37-a449ab94d97e
+		summarizeBy: none
+		sourceColumn: school_key
+
+	column year_key
+		dataType: int64
+		lineageTag: c1451cd5-0300-4911-9dcb-1f942f1b7392
+		summarizeBy: none
+		sourceColumn: year_key
+
+	column trinn
+		dataType: int64
+		lineageTag: 69a506ca-ab66-4ac8-9ef1-e57ce35f7b6e
+		summarizeBy: none
+		sourceColumn: trinn
+
+	column question_key
+		dataType: string
+		lineageTag: ec4f19ab-5c24-42db-9759-2b41e00c1971
+		summarizeBy: none
+		sourceColumn: question_key
+
+	column score
+		dataType: double
+		lineageTag: 5833d067-11b6-40d5-b190-33a159c6aac1
+		summarizeBy: none
+		sourceColumn: score
+
+	column andel_svar1
+		dataType: double
+		lineageTag: e0d4497e-96fb-4ea4-b21a-0c8e4c2dcb85
+		summarizeBy: none
+		sourceColumn: andel_svar1
+
+	column andel_svar2
+		dataType: double
+		lineageTag: 525e51d2-cc84-4066-9b15-ed49a8135a5b
+		summarizeBy: none
+		sourceColumn: andel_svar2
+
+	column andel_svar3
+		dataType: double
+		lineageTag: 00eefb4c-ade8-4a78-9f9c-607fe1b1f703
+		summarizeBy: none
+		sourceColumn: andel_svar3
+
+	column andel_svar4
+		dataType: double
+		lineageTag: 9095a21f-df18-4da8-b83d-2f3d322ef02f
+		summarizeBy: none
+		sourceColumn: andel_svar4
+
+	column andel_svar5
+		dataType: double
+		lineageTag: ef92d391-89ba-4a80-badc-f154bb3990d8
+		summarizeBy: none
+		sourceColumn: andel_svar5
+
+	partition Trivselstall = m
+		mode: import
+		source =
+				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents("F:\MyRepository\OsloSchools\PowerBI\data\Trivselstall.csv"),[Delimiter=",", Columns=10, Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"school_key", type text}, {"year_key", Int64.Type}, {"trinn", Int64.Type}, {"question_key", type text}, {"score", type number}, {"andel_svar1", type number}, {"andel_svar2", type number}, {"andel_svar3", type number}, {"andel_svar4", type number}, {"andel_svar5", type number}})
+		annotation PBI_ResultType = Table

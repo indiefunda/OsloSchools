@@ -1,0 +1,26 @@
+table Grunnskolepoeng
+	lineageTag: 6d045b37-62a0-4ddd-9e7e-96c673d7357f
+
+	column school_key
+		dataType: string
+		lineageTag: ff2222fe-7e93-455b-9ea7-c97471551441
+		summarizeBy: none
+		sourceColumn: school_key
+
+	column year_key
+		dataType: int64
+		lineageTag: ddf582a8-551e-4945-b4d3-8128d6da99ea
+		summarizeBy: none
+		sourceColumn: year_key
+
+	column grunnskolepoeng
+		dataType: double
+		lineageTag: a84cb496-fb18-4cd3-9247-6c6f619a0403
+		summarizeBy: none
+		sourceColumn: grunnskolepoeng
+
+	partition Grunnskolepoeng = m
+		mode: import
+		source =
+				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents("F:\MyRepository\OsloSchools\PowerBI\data\Grunnskolepoeng.csv"),[Delimiter=",", Columns=3, Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"school_key", type text}, {"year_key", Int64.Type}, {"grunnskolepoeng", type number}})
+		annotation PBI_ResultType = Table

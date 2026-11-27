@@ -1,0 +1,38 @@
+table NasjonaleProver
+	lineageTag: d5ce43d7-c838-4b3a-a3fc-7f1476ef8121
+
+	column school_key
+		dataType: string
+		lineageTag: 857cc100-0faa-4b44-ba62-1ac10cd21233
+		summarizeBy: none
+		sourceColumn: school_key
+
+	column year_key
+		dataType: int64
+		lineageTag: d1a14432-e2a1-4245-8ad2-a02d3ae2ed71
+		summarizeBy: none
+		sourceColumn: year_key
+
+	column subject_key
+		dataType: string
+		lineageTag: 88c6708f-b90b-4110-a9c9-a555afe1b0af
+		summarizeBy: none
+		sourceColumn: subject_key
+
+	column trinn
+		dataType: int64
+		lineageTag: 04f1f027-772e-467f-b0a6-91f6a815bb1b
+		summarizeBy: none
+		sourceColumn: trinn
+
+	column score
+		dataType: double
+		lineageTag: 5f28802f-e243-4d5b-874a-dc831414da43
+		summarizeBy: none
+		sourceColumn: score
+
+	partition NasjonaleProver = m
+		mode: import
+		source =
+				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents("F:\MyRepository\OsloSchools\PowerBI\data\NasjonaleProver.csv"),[Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"school_key", type text}, {"year_key", Int64.Type}, {"subject_key", type text}, {"trinn", Int64.Type}, {"score", type number}})
+		annotation PBI_ResultType = Table

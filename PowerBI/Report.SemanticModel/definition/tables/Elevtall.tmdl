@@ -1,0 +1,38 @@
+table Elevtall
+	lineageTag: 43520d80-692c-4f01-b9db-45558cefb06b
+
+	column school_key
+		dataType: string
+		lineageTag: fbb6b401-6088-4118-b271-8237095bcc79
+		summarizeBy: none
+		sourceColumn: school_key
+
+	column year_key
+		dataType: int64
+		lineageTag: 0eee33f5-0ad1-4e67-814d-5ba12cda0708
+		summarizeBy: none
+		sourceColumn: year_key
+
+	column elevtall
+		dataType: int64
+		lineageTag: dd96eb43-fd61-4538-b709-8c4778fd78dc
+		summarizeBy: none
+		sourceColumn: elevtall
+
+	column spesial
+		dataType: double
+		lineageTag: 97d9e9a7-0584-448c-9431-d9895536ac69
+		summarizeBy: none
+		sourceColumn: spesial
+
+	column forsterket
+		dataType: double
+		lineageTag: 00331eea-8f74-47e5-a450-89c63d941030
+		summarizeBy: none
+		sourceColumn: forsterket
+
+	partition Elevtall = m
+		mode: import
+		source =
+				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents("F:\MyRepository\OsloSchools\PowerBI\data\Elevtall.csv"),[Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"school_key", type text}, {"year_key", Int64.Type}, {"elevtall", Int64.Type}, {"spesial", type number}, {"forsterket", type number}})
+		annotation PBI_ResultType = Table

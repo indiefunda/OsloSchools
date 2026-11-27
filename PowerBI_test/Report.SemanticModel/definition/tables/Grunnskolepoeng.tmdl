@@ -1,0 +1,30 @@
+table Grunnskolepoeng
+	lineageTag: 5ef5bce6-6113-4d82-918f-096b29e24eee
+
+	measure 'Snitt grunnskolepoeng' = AVERAGE(Grunnskolepoeng[grunnskolepoeng])
+		formatString: 0.0
+		lineageTag: b4f032d5-fa91-4cc1-b97e-ea42733d5dd4
+
+	column school_key
+		dataType: string
+		lineageTag: 7f53f3c8-7905-4316-b9ae-ccd349f7dcbe
+		summarizeBy: none
+		sourceColumn: school_key
+
+	column year_key
+		dataType: int64
+		lineageTag: 670f69a1-235f-4630-af67-f6e7ce277890
+		summarizeBy: none
+		sourceColumn: year_key
+
+	column grunnskolepoeng
+		dataType: double
+		lineageTag: 7c6ffbbe-3866-478b-b4dc-0b803503b57e
+		summarizeBy: none
+		sourceColumn: grunnskolepoeng
+
+	partition Grunnskolepoeng = m
+		mode: import
+		source =
+				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents("F:\MyRepository\OsloSchools\PowerBI\data\Grunnskolepoeng.csv"),[Delimiter=",", Columns=3, Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"school_key", type text}, {"year_key", Int64.Type}, {"grunnskolepoeng", type number}})
+		annotation PBI_ResultType = Table

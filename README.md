@@ -718,11 +718,50 @@ python scripts/build_silver.py
 
 # 10. Build the GOLD star model for Power BI (dimensions + facts, validated)
 python scripts/build_gold.py
+
+# 11. Export the compact CSV set for the Power BI project (PowerBI/data/*.csv)
+python scripts/export_powerbi_csv.py
+
+# 12. Build the PBIP (TMDL semantic model + report pages), schema-validated
+python scripts/build_pbip.py
 ```
 
 The gold layer is the Power BI import: `gold/dim_*.parquet` + `gold/fact_*.parquet`
 (see `docs/data_dictionary.md` for the full model description, columns and
 relationships).
+
+## 📊 Power BI demo (Statped interview)
+
+The repo ships a ready **Power BI Project (PBIP)** in `PowerBI/`:
+a TMDL semantic model (star schema: `Skoler`, `Kommuner`, `Dato`, `Fag`,
+`Sporsmal`, `Ansatte` + six fact tables) and six report pages, built on the CSV
+extract in `PowerBI/data/` (file-based, comma-separated, UTF-8).
+
+**Scope: grunnskole only** — 457 schools (251 barneskole 1-7, 106 ungdomsskole
+8-10, 73 combined 1-10, 27 special schools that teach grunnskole), 161 Oslo /
+296 Akershus. Pure videregående, combined grunnskole+VGS units, VGS-only
+special schools and administrative/adult-education units are excluded, so the
+dataset stays concentrated on the grunnskole types.
+
+- **Skolekart** — map of the 430 schools (lat/long) with the filter rail on the
+  left (fylke, kommune, skolenivå, skoleår); hover shows school name, average
+  grade and number of students; a table lists the best schools per filter.
+- **Resultater** — grades (standpunkt) and grunnskolepoeng over time / per
+  municipality, plus number of students.
+- **Trivsel og mobbing** — composite mobbing indicator and wellbeing, over
+  time and per municipality, with a "highest bullying" school table.
+- **Nasjonale prøver** — Regning/Lesing/Engelsk per trinn (5/8/9), score over
+  time, per municipality and per school.
+- **Oversikt** — one row per school: students, teacher FTE, assistant FTE and
+  students per teacher FTE.
+- **Ansatte** — real staffing per school per year (GSI): lærere, lærerårsverk,
+  assistentårsverk and Udir's students-per-teacher-FTE ratio, 2020-21 → 2025-26.
+
+All pages except Skolekart share the same left-hand filter rail.
+
+To open it: double-click `PowerBI/Report.pbip` in **Power BI Desktop**, then
+refresh (data source = `PowerBI/data/*.csv`). The full demo script (Norwegian)
+is in [`docs/statped_demo.md`](docs/statped_demo.md).
 
 ## 🖱️ One-button update (for non-programmers)
 
@@ -737,17 +776,19 @@ On the page, click **▶ Kjør oppdatering**. The pipeline then runs step by ste
 and streams the output into an integrated terminal:
 
 ```
- 1 Skolekartlegging (NSR-mapping)     6 Poeng / prøver / kompetanse / GSI
- 2 USS nøkkelkart                     7 Geografi
- 3 Skoledetaljer + kartkoordinater    8 Validering av bronze
- 4 Elevundersøkelsen                  9 Silver-laget (parquet)
- 5 Karakterer                        10 Gold-laget (Power BI-modell)
+ 1 Skolekartlegging (NSR-mapping)     7 Geografi
+ 2 USS nøkkelkart                     8 Validering av bronze
+ 3 Skoledetaljer + kartkoordinater    9 Silver-laget (parquet)
+ 4 Elevundersøkelsen                 10 Gold-laget (Power BI-modell)
+ 5 Karakterer                        11 Power BI CSV-uttrekk
+ 6 Poeng / prøver / kompetanse / GSI 12 Power BI-prosjekt (PBIP)
 ```
 
 Each step shows ✅/❌ as it finishes; the log is the same output you would get
 from the command line. New school years (e.g. 2026-27) are picked up
 automatically when the APIs publish them — **run it once a year, no code edits
-needed**. When it says "✅ Ferdig", import `gold/` into Power BI.
+needed**. When it says "✅ Ferdig", open `PowerBI/Report.pbip` in Power BI
+Desktop (or import `gold/` for a fresh model).
 
 **Incremental behavior:** bronze re-runs skip everything already downloaded
 (only new years are fetched from the APIs), so the yearly run takes a couple of
@@ -792,7 +833,13 @@ OsloSchools/
 ├── start.bat              ← ONE-CLICK updater for non-programmers
 ├── app.py                 ← local web UI (stdlib only, http://127.0.0.1:8765)
 ├── docs/
-│   └── data_dictionary.md ← full data dictionary + Power BI model doc
+│   ├── data_dictionary.md ← full data dictionary + Power BI model doc
+│   └── statped_demo.md    ← Norwegian demo script + interview talking points
+├── PowerBI/               ← Power BI Project (PBIP): TMDL model + 3 report pages
+│   ├── Report.pbip        ← open this in Power BI Desktop
+│   ├── Report.SemanticModel/definition/   ← tables/*.tmdl + relationships.tmdl
+│   ├── Report.Report/definition/pages/    ← kart / resultater / trivsel
+│   └── data/*.csv         ← compact CSV extract (imported by the model)
 ├── bronze/                ← raw data (this phase)
 │   ├── nsr/               ← school master, mappings, coordinates
 │   ├── elevundersokelsen/ ← mobbing, mobbing_indeks, trivsel, vold, typer, utover, sierfra, VGO
