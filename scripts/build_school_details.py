@@ -93,16 +93,26 @@ def main():
         orgs = json.load(f)
     print(f"Loaded {len(orgs)} real school org numbers.")
 
-    # INCREMENTAL: keep the existing file unless --force.
+    # INCREMENTAL: load existing records and fetch only newly added schools
+    # unless --force is passed (so newly opened schools in future years get
+    # coordinates automatically).
+    existing = []
     if OUT_FILE.exists() and not args.force:
-        print(f"SKIP: {OUT_FILE} already exists (use --force to re-fetch).")
-        return 0
+        with open(OUT_FILE, encoding="utf-8") as f:
+            existing = json.load(f)
+        existing_orgs = {d.get("organisasjonsnummer") for d in existing}
+        missing_orgs = [o for o in orgs if o not in existing_orgs]
+        if not missing_orgs:
+            print(f"SKIP: {OUT_FILE} already covers all {len(orgs)} schools (use --force to re-fetch).")
+            return 0
+        print(f"Incremental delta: fetching {len(missing_orgs)} new school(s) not yet in {OUT_FILE.name}.")
+        orgs = missing_orgs
 
     if args.limit:
         orgs = orgs[:args.limit]
         print(f"LIMIT mode: fetching only {len(orgs)} schools.")
 
-    details = []
+    details = list(existing)
     for i, orgnr in enumerate(orgs, 1):
         try:
             detail = fetch_json(f"{NSR_BASE}/v4/enhet/{orgnr}")

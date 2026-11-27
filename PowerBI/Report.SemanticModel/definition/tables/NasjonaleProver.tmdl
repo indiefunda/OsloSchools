@@ -1,38 +1,77 @@
 table NasjonaleProver
-	lineageTag: d5ce43d7-c838-4b3a-a3fc-7f1476ef8121
+	lineageTag: 4365dfee-3c32-5ef4-85da-0c16d0aee40d
 
 	column school_key
 		dataType: string
-		lineageTag: 857cc100-0faa-4b44-ba62-1ac10cd21233
+		isHidden
+		lineageTag: e71b7294-eeec-5c36-aa31-ba2a3e033d6d
 		summarizeBy: none
 		sourceColumn: school_key
 
 	column year_key
 		dataType: int64
-		lineageTag: d1a14432-e2a1-4245-8ad2-a02d3ae2ed71
+		isHidden
+		lineageTag: 93cacb7f-6ca5-5e24-aecb-c1f163dae116
 		summarizeBy: none
 		sourceColumn: year_key
 
 	column subject_key
 		dataType: string
-		lineageTag: 88c6708f-b90b-4110-a9c9-a555afe1b0af
+		isHidden
+		lineageTag: 01a437e8-8f96-5d6e-9b00-2c883ab69132
 		summarizeBy: none
 		sourceColumn: subject_key
 
 	column trinn
 		dataType: int64
-		lineageTag: 04f1f027-772e-467f-b0a6-91f6a815bb1b
+		lineageTag: 7e8c42a2-a540-57e8-9234-dd85e739a533
 		summarizeBy: none
 		sourceColumn: trinn
 
 	column score
 		dataType: double
-		lineageTag: 5f28802f-e243-4d5b-874a-dc831414da43
+		lineageTag: a2f1f62f-0e83-51ca-985c-3a6bff66e34d
 		summarizeBy: none
 		sourceColumn: score
+
+	column usikkerhet
+		dataType: double
+		lineageTag: e4ab8914-f3cb-54fd-80fb-ce790c627adc
+		summarizeBy: none
+		sourceColumn: usikkerhet
+
+	column elever_deltatt
+		dataType: int64
+		lineageTag: 5148dd6d-cfd1-5708-942a-ef45d056b4fd
+		summarizeBy: none
+		sourceColumn: elever_deltatt
+
+	column mestringsnivaa_1_pct
+		dataType: double
+		lineageTag: fef0b22c-f8f4-50f5-a758-3579d60243c9
+		summarizeBy: none
+		sourceColumn: mestringsnivaa_1_pct
+
+	column mestringsnivaa_2_pct
+		dataType: double
+		lineageTag: 61519a91-2ba5-5f26-baab-8b2bd25cc811
+		summarizeBy: none
+		sourceColumn: mestringsnivaa_2_pct
+
+	column mestringsnivaa_3_pct
+		dataType: double
+		lineageTag: 56a74353-8d07-5a71-b966-7346632358a6
+		summarizeBy: none
+		sourceColumn: mestringsnivaa_3_pct
+
+	column fritatt_pct
+		dataType: double
+		lineageTag: e178041d-95a4-5c3a-b8ed-802fe4cb2cc6
+		summarizeBy: none
+		sourceColumn: fritatt_pct
 
 	partition NasjonaleProver = m
 		mode: import
 		source =
-				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents("F:\MyRepository\OsloSchools\PowerBI\data\NasjonaleProver.csv"),[Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"school_key", type text}, {"year_key", Int64.Type}, {"subject_key", type text}, {"trinn", Int64.Type}, {"score", type number}})
+				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & "\NasjonaleProver.csv"),[Delimiter=",", Columns=11, Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"school_key", type text}, {"year_key", Int64.Type}, {"subject_key", type text}, {"trinn", Int64.Type}, {"score", type number}, {"usikkerhet", type number}, {"elever_deltatt", Int64.Type}, {"mestringsnivaa_1_pct", type number}, {"mestringsnivaa_2_pct", type number}, {"mestringsnivaa_3_pct", type number}, {"fritatt_pct", type number}})
 		annotation PBI_ResultType = Table

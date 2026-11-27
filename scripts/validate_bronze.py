@@ -369,11 +369,19 @@ def validate_join_keys():
     if map_file.exists():
         mapping = load_json(map_file) or {}
         known_orgs = {v.get("orgnr") for v in mapping.values() if v.get("orgnr")}
-        for dataset in ("grunnskolepoeng", "nasjonale_proever_skole", "laerer_kompetanse", "karakterer"):
-            for p in sorted((BRONZE / dataset).glob("*.json")):
+        for dataset in ("grunnskolepoeng", "nasjonale_proever_skole", "laerer_kompetanse",
+                        "karakterer", "gsi_ressurs", "gsi_arsverk"):
+            dpath = BRONZE / dataset
+            if not dpath.exists():
+                continue
+            for p in sorted(dpath.glob("*.json")):
                 rows = load_json(p)
                 if not rows:
                     continue
+                empty_org = [r for r in rows if not r.get("organisasjonsnummer")]
+                if empty_org:
+                    warn(f"{p.relative_to(REPO_ROOT)}: {len(empty_org)} rows with "
+                         f"empty organisasjonsnummer (resolved via skole_id fallback in silver)")
                 unresolved = sorted({r.get("organisasjonsnummer")
                                      for r in rows if r.get("organisasjonsnummer")
                                      and r["organisasjonsnummer"] not in known_orgs})

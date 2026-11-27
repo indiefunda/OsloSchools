@@ -105,12 +105,13 @@ def main():
     has_ungdom = set(trinn.loc[trinn["trinn"].between(8, 10), "school_key"])
     has_ungdom |= set(g("fact_grades")["school_key"])
     komp = g("fact_kompetanse")
-    for col in ("kompetanse_tg1_4", "kompetanse_tg5_7"):
+    for col in ("laerertetthet_tg1_4", "laerertetthet_tg5_7",
+                "kompetanse_tg1_4", "kompetanse_tg5_7"):
         if col in komp:
             has_barn |= set(komp.loc[komp[col].fillna(0) > 0, "school_key"])
-    if "kompetanse_tg8_10" in komp:
-        has_ungdom |= set(komp.loc[komp["kompetanse_tg8_10"].fillna(0) > 0,
-                          "school_key"])
+    for col in ("laerertetthet_tg8_10", "kompetanse_tg8_10"):
+        if col in komp:
+            has_ungdom |= set(komp.loc[komp[col].fillna(0) > 0, "school_key"])
 
     def level(row):
         # Any unit flagged as upper-secondary is out of scope, even when it
@@ -119,10 +120,6 @@ def main():
             return "Videregående"
         if row["er_spesialskole"]:
             return "Spesialskole"
-        if row["er_videregaaende"] and row["er_grunnskole"]:
-            return "Grunnskole + VGS"
-        if row["er_videregaaende"]:
-            return "Videregående"
         key = row["school_key"]
         barn = key in has_barn
         ungdom = key in has_ungdom
@@ -156,9 +153,16 @@ def main():
     print("  excluded:", excluded["skolekategori"].value_counts().to_dict())
     kept = set(school["school_key"])
 
-    # 51 units (mostly upper-secondary) have no coordinates in NSR. Without a
-    # fallback they are invisible on the map, so place them at the
-    # municipality centroid and flag the source.
+    # Recompute navn_unik inside the grunnskole scope so only true in-scope
+    # duplicates get a "(Kommune)" suffix.
+    school["navn"] = clean_str(school["navn"])
+    dup_name = school.duplicated("navn", keep=False)
+    school["navn_unik"] = school["navn"]
+    school.loc[dup_name, "navn_unik"] = (
+        school.loc[dup_name, "navn"] + " (" + school.loc[dup_name, "kommunenavn"] + ")"
+    )
+
+    # Units without coordinates in NSR fall back to municipality centroid.
     school["koordinat_kilde"] = "skole"
     area = g("dim_area")
     cent = (area.sort_values("kommunekode")
@@ -175,14 +179,16 @@ def main():
 
     skoler = pd.DataFrame({
         "school_key": school["school_key"],
-        "navn": clean_str(school["navn"]),
+        "navn": school["navn"],
+        "navn_unik": school["navn_unik"],
         "skoletype": school["skoletype"],
         "skolekategori": school["skolekategori"],
         "fylkesnavn": school["fylkesnavn"],
         "kommunekode": school["area_key"],
         "kommunenavn": school["kommunenavn"],
         "adresse": clean_str(school["adresse"]),
-        "postnummer": school["postnummer"],
+        "postnummer": school["postnummer"].fillna("").astype(str).str.strip().apply(
+            lambda s: s.zfill(4) if s.isdigit() and len(s) <= 4 else s),
         "poststed": clean_str(school["poststed"]),
         "latitude": school["latitude"].round(6),
         "longitude": school["longitude"].round(6),
@@ -196,11 +202,9 @@ def main():
     komm = area[area["fylkeskode"].isin(["03", "32"])][
         ["kommunekode", "kommunenavn", "fylkeskode", "fylkesnavn",
          "latitude", "longitude"]].copy()
-    komm["kommunenavn"] = clean_str(komm["kommunenavn"])
-    komm["fylkesnavn"] = clean_str(komm["fylkesnavn"])
-    # normalise the parallel-name variants (SSB lists "Oslo - Oslove" etc.)
-    komm["kommunenavn"] = komm["kommunenavn"].str.split(" - ").str[0]
-    komm["fylkesnavn"] = komm["fylkesnavn"].str.split(" - ").str[0]
+    komm["kommunenavn"] = clean_str(komm["kommunenavn"]).str.split(" - ").str[0]
+    komm["fylkesnavn"] = clean_str(komm["fylkesnavn"]).str.split(" - ").str[0]
+    komm = komm.drop_duplicates(subset="kommunekode", keep="first")
     write(komm, "Kommuner")
 
     date = g("dim_date")
@@ -210,20 +214,19 @@ def main():
     write(dato, "Dato")
 
     subj = g("dim_subject")
-    # ONE subject dimension: grade subjects + national-test subjects
-    # (Regning/Lesing/Engelsk at trinn 5/8/9). "subject_kategori" tells them
-    # apart. Subjects with no data left in the grunnskole scope are dropped so
-    # the slicer never offers an empty selection.
-    fag = subj[["subject_key", "subject_navn", "subject_kategori", "trinn"]].copy()
+    fag = subj[["subject_key", "subject_navn", "subject_kategori",
+                "fag_gruppe", "trinn"]].copy()
     fag["subject_navn"] = clean_str(fag["subject_navn"])
-    # explicit test-family column for the national tests - lets DAX do a plain
-    # equality filter instead of matching on the display name
-    def test_family(name):
+    # Populate test_fag ONLY for national tests (not grade subjects!)
+    def test_family(row):
+        if row["subject_kategori"] != "Nasjonal prøve":
+            return ""
+        name = str(row["subject_navn"]).lower()
         for fam in ("Regning", "Lesing", "Engelsk"):
-            if fam.lower() in str(name).lower():
+            if fam.lower() in name:
                 return fam
         return ""
-    fag["test_fag"] = fag["subject_navn"].map(test_family)
+    fag["test_fag"] = fag.apply(test_family, axis=1)
     used_subjects = (set(keep(g("fact_grades"), kept)["subject_key"])
                      | set(keep(g("fact_nasjonaleprover"), kept)["subject_key"]))
     unused = fag[~fag["subject_key"].isin(used_subjects)]
@@ -232,7 +235,7 @@ def main():
               unused["subject_navn"].tolist())
     fag = fag[fag["subject_key"].isin(used_subjects)]
     fag = fag[["subject_key", "subject_navn", "subject_kategori",
-                "trinn", "test_fag"]]
+                "fag_gruppe", "trinn", "test_fag"]]
     write(fag, "Fag")
 
     q = g("dim_question")
@@ -256,18 +259,20 @@ def main():
     write(keep(poeng, kept), "Grunnskolepoeng")
 
     np_ = g("fact_nasjonaleprover")
-    # "mastery" is NOT published: the API returns it positionally without
-    # headers, the values run 1.0-8.4 for a 1-5 level scale (58 rows out of
-    # range), and no visual uses it. Only the validated "score" column goes out.
-    np_ = np_[["school_key", "year_key", "subject_key", "trinn", "score"]].copy()
-    np_["score"] = np_["score"].round(1)
+    # Official Udir metadata columns: score (Skalapoeng), usikkerhet (95% CI),
+    # and 5th-grade mastery distributions (Mestringsnivaa 1-3 %) + participation.
+    np_cols = ["school_key", "year_key", "subject_key", "trinn",
+               "score", "usikkerhet", "elever_deltatt",
+               "mestringsnivaa_1_pct", "mestringsnivaa_2_pct",
+               "mestringsnivaa_3_pct", "fritatt_pct"]
+    np_ = np_[np_cols].copy()
+    for c in ("score", "usikkerhet", "mestringsnivaa_1_pct",
+              "mestringsnivaa_2_pct", "mestringsnivaa_3_pct", "fritatt_pct"):
+        np_[c] = np_[c].round(1)
     write(keep(np_, kept), "NasjonaleProver")
 
     elever = g("fact_elever")
     elever = elever[["school_key", "year_key", "elevtall"]].copy()
-    # special education and "forsterket norsk" come from the same GSI report,
-    # so they join 1:1 on school x year. Having them in the same table lets
-    # Power BI compute shares (spesial / elevtall) without a bridge.
     ress = g("fact_gsi_ressurs")[
         ["school_key", "year_key", "spesial_alle", "forsterket_alle"]]
     ress = ress.rename(columns={"spesial_alle": "spesial",
@@ -277,9 +282,6 @@ def main():
 
     # staffing per school per year (GSI): teachers, teacher FTE, assistant FTE
     ans = g("fact_ansatte")
-    # NOTE: Udir's own "elever_per_laererarsverk" is NOT exported - it is
-    # coarse (235 of 445 schools = 16.0) and inconsistent with elevtall/FTE.
-    # The ratio is computed in DAX from elever and teaching FTE instead.
     ans_cols = ["laerere", "laererarsverk", "laererarsverk_undervisning",
                 "assistentarsverk"]
     ans = ans[["school_key", "year_key"] + ans_cols].copy()
@@ -287,14 +289,28 @@ def main():
         ans[c] = ans[c].round(1)
     write(keep(ans, kept), "Ansatte")
 
+    # teacher competence (%) & official teacher density (laerernorm) from GSI
+    komp_cols = ["kompetanse_alle", "laerertetthet_alle",
+                 "laerertetthet_tg1_4", "laerertetthet_tg5_7",
+                 "laerertetthet_tg8_10"]
+    komp_out = komp[["school_key", "year_key"] + [c for c in komp_cols if c in komp.columns]].copy()
+    for c in komp_cols:
+        if c in komp_out.columns:
+            # Cap extreme tiny-special-school division outliers (>100 students/teacher)
+            # in laerertetthet as NULL so municipal/county averages are not distorted.
+            if c.startswith("laerertetthet_"):
+                komp_out.loc[(komp_out[c] <= 0) | (komp_out[c] > 60), c] = pd.NA
+            komp_out[c] = komp_out[c].round(2)
+    write(keep(komp_out, kept), "Kompetanse")
+
     mob = g("fact_bullying")
     mob = mob[mob["question_key"].isin(MOBBING_QUESTIONS)]
     mob = mob[["school_key", "year_key", "trinn", "question_key",
-               "andel_mobbet", "antall_besvart"]].copy()
+               "andel_mobbet", "antall_mobbet"]].copy()
     comp = g("fact_bullying_indeks")
     comp = comp.assign(question_key="EUIndeks_1398")[
         ["school_key", "year_key", "trinn", "question_key", "andel_mobbet",
-         "antall_besvart"]].copy()
+         "antall_mobbet"]].copy()
     mob = pd.concat([mob, comp], ignore_index=True)
     mob["andel_mobbet"] = mob["andel_mobbet"].round(2)
     write(keep(mob, kept), "Mobbetall")
@@ -303,7 +319,7 @@ def main():
     triv = triv[triv["question_key"].isin(TRIVSEL_QUESTIONS)][
         ["school_key", "year_key", "trinn", "question_key", "score",
          "andel_svar1", "andel_svar2", "andel_svar3", "andel_svar4",
-         "andel_svar5"]].copy()
+         "andel_svar5", "antall_besvart"]].copy()
     for c in ["score", "andel_svar1", "andel_svar2", "andel_svar3",
               "andel_svar4", "andel_svar5"]:
         triv[c] = triv[c].round(2)
@@ -317,17 +333,19 @@ def main():
         "the semantic model at `../Report.SemanticModel` imports these files.\n\n"
         "| File | Grain |\n"
         "|------|-------|\n"
-        "| Skoler.csv | one row per school (lat/long for the map) |\n"
+        "| Skoler.csv | one row per grunnskole (lat/long + disambiguated navn_unik) |\n"
         "| Kommuner.csv | Oslo + Akershus municipalities with centroids |\n"
-        "| Dato.csv | school years 2020-21 .. 2025-26 |\n"
-        "| Fag.csv | grade subjects + national-test subjects |\n"
+        "| Dato.csv | school years 2020-21 .. 2026-27 |\n"
+        "| Fag.csv | grade subjects + national-test subjects (+ fag_gruppe) |\n"
         "| Sporsmal.csv | curated Elevundersøkelsen questions |\n"
         "| Karakterer.csv | school x year x gradetype x subject (snittkarakter) |\n"
         "| Grunnskolepoeng.csv | school x year (grunnskolepoeng) |\n"
-        "| NasjonaleProver.csv | school x year x subject x trinn (score, mastery) |\n"
-        "| Elevtall.csv | school x year (number of students) |\n"
-        "| Mobbetall.csv | mobbing questions + composite (andel_mobbet) |\n"
-        "| Trivselstall.csv | wellbeing composite + question (score, andel_svar1-5) |\n",
+        "| NasjonaleProver.csv | school x year x subject x trinn (score, usikkerhet, 5.trinn mestringsnivå 1-3) |\n"
+        "| Elevtall.csv | school x year (elevtall, spesialundervisning, forsterket norsk) |\n"
+        "| Ansatte.csv | school x year (lærere, lærerårsverk, assistentårsverk) |\n"
+        "| Kompetanse.csv | school x year (godkjent lærerkompetanse %, lærertetthet per trinngruppe) |\n"
+        "| Mobbetall.csv | mobbing questions + composite (andel_mobbet, antall_mobbet) |\n"
+        "| Trivselstall.csv | wellbeing composite + question (score, andel_svar1-5, antall_besvart) |\n",
         encoding="utf-8")
     print(f"\nDone -> {DATA}")
 

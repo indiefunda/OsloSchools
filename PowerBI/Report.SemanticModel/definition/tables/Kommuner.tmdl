@@ -1,44 +1,48 @@
 table Kommuner
-	lineageTag: 3b6ad139-36e0-437c-86ce-007dafbd551d
+	lineageTag: 90edd9c2-0d1c-5235-b56a-96c892cef03e
 
 	column kommunekode
 		dataType: string
-		lineageTag: b91cd249-fa7a-44e8-98e6-7631b1bda2d6
+		lineageTag: 332410d4-17d8-519c-bf5e-a547fb06ab0b
 		summarizeBy: none
 		sourceColumn: kommunekode
 
 	column kommunenavn
 		dataType: string
-		lineageTag: 7ba8693c-493f-4874-87e3-b16909d35af5
+		dataCategory: City
+		lineageTag: b70d67c8-9bd1-5de6-ad60-2629c097dc00
 		summarizeBy: none
 		sourceColumn: kommunenavn
 
 	column fylkeskode
 		dataType: string
-		lineageTag: 965d8444-ca4d-4ff4-8bac-fed7beb48d4d
+		lineageTag: c244356c-eac5-5b57-b992-364aaeb27442
 		summarizeBy: none
 		sourceColumn: fylkeskode
 
 	column fylkesnavn
 		dataType: string
-		lineageTag: bfa40dd2-7334-4824-8efd-303d330ff3d2
+		dataCategory: County
+		lineageTag: c93b8d0f-9eca-5eb7-a9bd-5ad66446d8b0
 		summarizeBy: none
 		sourceColumn: fylkesnavn
 
 	column latitude
 		dataType: double
-		lineageTag: 38ccc17b-82f8-48b9-ab58-b72a1a647612
+		dataCategory: Latitude
+		lineageTag: e6eabec3-1c96-51d5-8eb0-ba045ced40de
 		summarizeBy: none
 		sourceColumn: latitude
 
 	column longitude
 		dataType: double
-		lineageTag: 300b83e3-ba94-4ec1-bdea-4fbc9beba6b2
+		dataCategory: Longitude
+		lineageTag: 47925590-be06-5838-9d9b-484b0aae607b
 		summarizeBy: none
 		sourceColumn: longitude
 
 	partition Kommuner = m
 		mode: import
 		source =
-				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents("F:\MyRepository\OsloSchools\PowerBI\data\Kommuner.csv"),[Delimiter=",", Columns=6, Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"kommunekode", type text}, {"kommunenavn", type text}, {"fylkeskode", type text}, {"fylkesnavn", type text}, {"latitude", type number}, {"longitude", type number}})
+				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & "\Kommuner.csv"),[Delimiter=",", Columns=6, Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"kommunekode", type text}, {"kommunenavn", type text}, {"fylkeskode", type text}, {"fylkesnavn", type text}, {"latitude", type number}, {"longitude", type number}})
 		annotation PBI_ResultType = Table

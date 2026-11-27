@@ -1,76 +1,84 @@
-relationship b00b5b74-93e4-4c3f-bce6-157194e8d0aa
+relationship de4e6efc-976b-593c-8c34-e93806beb455
 	fromColumn: Karakterer.school_key
 	toColumn: Skoler.school_key
 
-relationship ef4e407c-4104-4287-95a2-495720b3ff9b
+relationship 858fb8d4-a630-5239-9895-07bb5ba05532
 	fromColumn: Karakterer.year_key
 	toColumn: Dato.year_key
 
-relationship 00231e75-128c-42a2-8f3d-2c046d2ab7a7
+relationship 4110c540-e2e9-5a2d-923e-a72314bae678
 	fromColumn: Karakterer.subject_key
 	toColumn: Fag.subject_key
 
-relationship 5e9972b0-819a-46a3-8f19-b8e8f777ec92
+relationship 6770eb15-50d6-5483-8236-770de6f4b858
 	fromColumn: Grunnskolepoeng.school_key
 	toColumn: Skoler.school_key
 
-relationship a3c77219-be82-4e6b-a73b-1a571676e0a0
+relationship c1aad1b8-c528-578e-848d-caad21bdfbae
 	fromColumn: Grunnskolepoeng.year_key
 	toColumn: Dato.year_key
 
-relationship 4dd23041-c6fe-4a96-9fa3-25e879e0c08d
+relationship 17e64b0a-0323-5283-90ab-9ca771782524
 	fromColumn: NasjonaleProver.school_key
 	toColumn: Skoler.school_key
 
-relationship 78bcf84c-c70c-412c-9507-b9b2f0415e03
+relationship 8db4f707-3849-534c-8a03-12bcbd26cc41
 	fromColumn: NasjonaleProver.year_key
 	toColumn: Dato.year_key
 
-relationship f20d3d55-1010-4a68-99fd-a0525a84b157
+relationship 47d902fa-35b3-55fd-ac5c-7c0438bee2e7
 	fromColumn: NasjonaleProver.subject_key
 	toColumn: Fag.subject_key
 
-relationship a9e94931-1ffd-406f-b224-90263d246e32
+relationship 82653090-62c7-513e-abd0-1f890dd0dc3c
 	fromColumn: Elevtall.school_key
 	toColumn: Skoler.school_key
 
-relationship 4f0717ba-4dba-463b-b082-6ab0edcf279b
+relationship 4c6e92b3-2871-5a8b-84c6-b5a5ca6ebfa3
 	fromColumn: Elevtall.year_key
 	toColumn: Dato.year_key
 
-relationship a2b06238-0949-4c3e-ac56-4c2ccca08bc4
+relationship c427d3f1-52ec-5e65-811d-6dff3807811f
 	fromColumn: Ansatte.school_key
 	toColumn: Skoler.school_key
 
-relationship 7cb59634-4cb9-4792-9742-14dd991dd6dc
+relationship 1c06cc0b-2707-5bd1-8de7-6647de8ffcb6
 	fromColumn: Ansatte.year_key
 	toColumn: Dato.year_key
 
-relationship cf885742-2f28-4a8e-98ec-fc9affa297cf
+relationship 4895f3d8-5214-5f07-9748-a7ad2df5707b
+	fromColumn: Kompetanse.school_key
+	toColumn: Skoler.school_key
+
+relationship 597d974e-9e5b-52cb-b3a2-c3d51d27d462
+	fromColumn: Kompetanse.year_key
+	toColumn: Dato.year_key
+
+relationship 9ca086f9-c2ba-5f6b-99a4-d55d877a4760
 	fromColumn: Mobbetall.school_key
 	toColumn: Skoler.school_key
 
-relationship 6fdb92c9-ef10-433a-af11-e4bd52d6217b
+relationship 6513dd44-722d-584a-9215-8327fff7a02f
 	fromColumn: Mobbetall.year_key
 	toColumn: Dato.year_key
 
-relationship bb5db859-bde3-46e2-9566-62f00281ac1c
+relationship e3bb01b6-2fa5-5f7b-8f22-9f3b7e4924ac
 	fromColumn: Mobbetall.question_key
 	toColumn: Sporsmal.question_key
 
-relationship 6ce71155-596d-4141-a9fa-adf8c57ce722
+relationship becb534d-e066-5de0-83ae-6833779aedda
 	fromColumn: Trivselstall.school_key
 	toColumn: Skoler.school_key
 
-relationship 1c2ec3e6-da75-426b-94a9-b2acb0055048
+relationship 5ea86cf2-6838-5a30-9832-d2128b20df60
 	fromColumn: Trivselstall.year_key
 	toColumn: Dato.year_key
 
-relationship 61bc0d50-1e48-45fe-a52f-b67907a94300
+relationship e8214a51-6e31-5795-ab75-eb58aa7843ad
 	fromColumn: Trivselstall.question_key
 	toColumn: Sporsmal.question_key
 
-relationship 08392856-80e7-4730-99df-f811e0bc60b4
+relationship fe5420a4-3135-5c81-9c55-53bf1ab483b9
 	fromColumn: Skoler.kommunekode
 	toColumn: Kommuner.kommunekode
 

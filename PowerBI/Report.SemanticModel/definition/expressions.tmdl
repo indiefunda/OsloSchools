@@ -1,0 +1,5 @@
+expression DataFolder = "F:\MyRepository\OsloSchools\PowerBI\data" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: df868d4f-90e9-509f-b2ad-2aa20cc6e165
+
+	annotation PBI_NavigationStepName = Navigation
+	annotation PBI_ResultType = Text

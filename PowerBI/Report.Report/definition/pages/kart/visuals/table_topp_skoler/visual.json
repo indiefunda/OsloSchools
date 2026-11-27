@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
   "name": "table_topp_skoler",
   "position": {
-    "x": 1439.678872485616,
-    "y": 155.68261897328398,
-    "z": 7000,
-    "height": 884.7705276303465,
-    "width": 467.0478569198519,
-    "tabOrder": 7000
+    "x": 1380,
+    "y": 212,
+    "z": 1000,
+    "width": 524,
+    "height": 852,
+    "tabOrder": 0
   },
   "visual": {
     "visualType": "tableEx",
@@ -23,12 +23,12 @@
                       "Entity": "Skoler"
                     }
                   },
-                  "Property": "navn"
+                  "Property": "navn_unik"
                 }
               },
-              "queryRef": "Skoler.navn",
-              "nativeQueryRef": "navn",
-              "displayName": "navn"
+              "queryRef": "Skoler.navn_unik",
+              "nativeQueryRef": "Skole",
+              "displayName": "Skole"
             },
             {
               "field": {
@@ -42,8 +42,24 @@
                 }
               },
               "queryRef": "Skoler.kommunenavn",
-              "nativeQueryRef": "kommunenavn",
-              "displayName": "kommunenavn"
+              "nativeQueryRef": "Kommune",
+              "displayName": "Kommune"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MeasuresArchive"
+                    }
+                  },
+                  "Property": "Akademisk indeks"
+                }
+              },
+              "queryRef": "MeasuresArchive.Akademisk indeks",
+              "nativeQueryRef": "Indeks*",
+              "displayName": "Indeks*",
+              "format": "0.0"
             },
             {
               "field": {
@@ -57,8 +73,8 @@
                 }
               },
               "queryRef": "MeasuresArchive.Antall elever",
-              "nativeQueryRef": "Antall elever",
-              "displayName": "Antall elever",
+              "nativeQueryRef": "Elever",
+              "displayName": "Elever",
               "format": "#,##0"
             },
             {
@@ -69,29 +85,13 @@
                       "Entity": "MeasuresArchive"
                     }
                   },
-                  "Property": "Antall ansatte"
+                  "Property": "Andel mobbet (sammensatt)"
                 }
               },
-              "queryRef": "MeasuresArchive.Antall ansatte",
-              "nativeQueryRef": "Antall ansatte",
-              "displayName": "Antall ansatte",
-              "format": "#,##0"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "MeasuresArchive"
-                    }
-                  },
-                  "Property": "Elever per ansatt"
-                }
-              },
-              "queryRef": "MeasuresArchive.Elever per ansatt",
-              "nativeQueryRef": "Elever per ansatt",
-              "displayName": "Elever per ansatt",
-              "format": "0.0"
+              "queryRef": "MeasuresArchive.Andel mobbet (sammensatt)",
+              "nativeQueryRef": "Mobbing",
+              "displayName": "Mobbing",
+              "format": "0.0%"
             }
           ]
         }
@@ -106,7 +106,7 @@
                     "Entity": "MeasuresArchive"
                   }
                 },
-                "Property": "Antall elever"
+                "Property": "Akademisk indeks"
               }
             },
             "direction": "Descending"
@@ -114,72 +114,115 @@
         ]
       }
     },
-    "objects": {
-      "columnWidth": [
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
         {
           "properties": {
-            "value": {
+            "show": {
               "expr": {
                 "Literal": {
-                  "Value": "87.44401369906825D"
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
                 }
               }
             }
-          },
-          "selector": {
-            "metadata": "Skoler.navn"
-          }
-        },
-        {
-          "properties": {
-            "value": {
-              "expr": {
-                "Literal": {
-                  "Value": "92.5858732672172D"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "Skoler.kommunenavn"
-          }
-        },
-        {
-          "properties": {
-            "value": {
-              "expr": {
-                "Literal": {
-                  "Value": "54.880334996913696D"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "Elevtall.Antall elever"
-          }
-        },
-        {
-          "properties": {
-            "value": {
-              "expr": {
-                "Literal": {
-                  "Value": "75.87881310510771D"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "Skoler.Antall ansatte"
           }
         }
       ],
-      "columnHeaders": [
+      "border": [
         {
-          "properties": {}
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#E2E8F0'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            }
+          }
         }
-      ]
-    },
-    "visualContainerObjects": {
+      ],
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#0F172A'"
+                    }
+                  }
+                }
+              }
+            },
+            "position": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Outer'"
+                }
+              }
+            },
+            "preset": {
+              "expr": {
+                "Literal": {
+                  "Value": "'BottomRight'"
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "90L"
+                }
+              }
+            }
+          }
+        }
+      ],
       "title": [
         {
           "properties": {
@@ -193,21 +236,83 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Skoler – elever og ansatte'"
+                  "Value": "'Skoleliste (rangert etter Akademisk indeks*)'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#0F172A'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Segoe UI Semibold'"
                 }
               }
             },
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "12D"
+                  "Value": "11D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Filtreres dynamisk av kart og venstre filterpanel'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#475569'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Segoe UI'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
                 }
               }
             }
           }
         }
       ]
-    },
-    "drillFilterOtherVisuals": true
+    }
   }
 }

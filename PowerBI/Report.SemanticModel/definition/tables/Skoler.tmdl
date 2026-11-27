@@ -1,98 +1,111 @@
 table Skoler
-	lineageTag: 33143803-c6f4-4287-9627-bafb7b5ad1c1
+	lineageTag: 14db626c-74c2-58aa-8fca-102cadc54c65
 
 	column school_key
 		dataType: string
-		lineageTag: ea335bbb-0daf-4198-a765-1caeb5da79ac
+		isHidden
+		lineageTag: d959f8b5-baf2-5590-a86b-ac14f660f5d7
 		summarizeBy: none
 		sourceColumn: school_key
 
 	column navn
 		dataType: string
-		lineageTag: 3faac9a4-a9da-4bae-8af6-6c13e10bec90
+		lineageTag: 2b97961e-8054-55af-a77c-9a6bea0d08d7
 		summarizeBy: none
 		sourceColumn: navn
 
+	column navn_unik
+		dataType: string
+		lineageTag: 3f6cbb6d-123b-5457-83dc-9d4c3d54adc6
+		summarizeBy: none
+		sourceColumn: navn_unik
+
 	column skoletype
 		dataType: string
-		lineageTag: d14153c6-b468-40a8-9940-d0a8a641cc3e
+		lineageTag: be691073-6426-5ea0-9019-dabcd6e111ae
 		summarizeBy: none
 		sourceColumn: skoletype
 
 	column skolekategori
 		dataType: string
-		lineageTag: 2341db71-4334-4fe4-b54d-8286b72761d5
+		lineageTag: fdf2c8a7-6734-5e01-a6b2-8348dab74c8b
 		summarizeBy: none
 		sourceColumn: skolekategori
 
 	column fylkesnavn
 		dataType: string
-		lineageTag: 3563f96a-6830-4b71-ad0c-f8a4b145ba7b
+		dataCategory: County
+		lineageTag: 26750973-1e16-5aaf-b332-ce83c66acbc5
 		summarizeBy: none
 		sourceColumn: fylkesnavn
 
 	column kommunekode
 		dataType: string
-		lineageTag: 65e069de-67a7-4737-8695-d704f60a3443
+		isHidden
+		lineageTag: 147358b1-73b8-510b-ab98-e5e6457d7d75
 		summarizeBy: none
 		sourceColumn: kommunekode
 
 	column kommunenavn
 		dataType: string
-		lineageTag: 998fcde8-49ba-414d-bb7a-5ba999bbbb54
+		dataCategory: City
+		lineageTag: e50e1521-3418-5402-ac7f-d4c3ffe62080
 		summarizeBy: none
 		sourceColumn: kommunenavn
 
 	column adresse
 		dataType: string
-		lineageTag: 0ad4564c-4d45-48ea-9673-8034391cc82c
+		lineageTag: 2266b792-0bca-5349-9cbd-88f5d000e315
 		summarizeBy: none
 		sourceColumn: adresse
 
 	column postnummer
 		dataType: string
-		lineageTag: dec408ee-6196-454e-a9f3-2adaaf6cb1d2
+		dataCategory: PostalCode
+		lineageTag: db06d0fa-a598-5342-af75-950de0dbf44d
 		summarizeBy: none
 		sourceColumn: postnummer
 
 	column poststed
 		dataType: string
-		lineageTag: 4391af8b-2aa8-47fd-b827-661f8b599625
+		lineageTag: 5351e2d1-e8b1-5263-b7b4-57020faaaee5
 		summarizeBy: none
 		sourceColumn: poststed
 
 	column latitude
 		dataType: double
-		lineageTag: 8add95e1-1ffb-4da5-a879-cc9f3be0a6e2
+		dataCategory: Latitude
+		lineageTag: 32ba1a54-47c4-5ba7-abf7-522d8b2a0df1
 		summarizeBy: none
 		sourceColumn: latitude
 
 	column longitude
 		dataType: double
-		lineageTag: 3b29b082-154e-4b8f-94c0-54a64ccff782
+		dataCategory: Longitude
+		lineageTag: e1480cfb-530e-5502-b788-ca1d07d9e708
 		summarizeBy: none
 		sourceColumn: longitude
 
 	column elevtall
 		dataType: int64
-		lineageTag: 1a2117b8-773d-4136-9ab2-d49cbd630574
+		lineageTag: 1cc89a66-7d09-5271-9899-5c7ea60305ca
 		summarizeBy: none
 		sourceColumn: elevtall
 
 	column antall_ansatte
 		dataType: int64
-		lineageTag: 0df8934d-0184-4c4a-9562-bc22f2598ec9
+		lineageTag: f0de1704-ec15-527b-b6a5-1e743ca1bb89
 		summarizeBy: none
 		sourceColumn: antall_ansatte
 
 	column koordinat_kilde
 		dataType: string
-		lineageTag: 6cb95e50-b536-412b-b841-7fa06595fe57
+		lineageTag: 6c768c5c-79cc-55ab-8ca2-5903d3caa1e5
 		summarizeBy: none
 		sourceColumn: koordinat_kilde
 
 	partition Skoler = m
 		mode: import
 		source =
-				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents("F:\MyRepository\OsloSchools\PowerBI\data\Skoler.csv"),[Delimiter=",", Columns=15, Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"school_key", type text}, {"navn", type text}, {"skoletype", type text}, {"skolekategori", type text}, {"fylkesnavn", type text}, {"kommunekode", type text}, {"kommunenavn", type text}, {"adresse", type text}, {"postnummer", type text}, {"poststed", type text}, {"latitude", type number}, {"longitude", type number}, {"elevtall", Int64.Type}, {"antall_ansatte", Int64.Type}, {"koordinat_kilde", type text}})
+				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & "\Skoler.csv"),[Delimiter=",", Columns=16, Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"school_key", type text}, {"navn", type text}, {"navn_unik", type text}, {"skoletype", type text}, {"skolekategori", type text}, {"fylkesnavn", type text}, {"kommunekode", type text}, {"kommunenavn", type text}, {"adresse", type text}, {"postnummer", type text}, {"poststed", type text}, {"latitude", type number}, {"longitude", type number}, {"elevtall", Int64.Type}, {"antall_ansatte", Int64.Type}, {"koordinat_kilde", type text}})
 		annotation PBI_ResultType = Table

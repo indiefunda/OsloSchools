@@ -3,7 +3,50 @@
   "name": "indeks_hjelp",
   "displayName": "Indeks – forklaring",
   "displayOption": "FitToPage",
-  "height": 260,
-  "width": 360,
+  "height": 280,
+  "width": 400,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#FFFFFF'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspace": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#E2E8F0'"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
   "type": "Tooltip"
 }

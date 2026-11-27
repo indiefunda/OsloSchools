@@ -1,38 +1,41 @@
 table Karakterer
-	lineageTag: 67cac6cd-64b0-4d40-bfee-968bfdad3d41
+	lineageTag: 4c6a5b1b-fa9d-5b7f-a8da-c95cc2f22d6c
 
 	column school_key
 		dataType: string
-		lineageTag: 45f135de-1312-446b-940d-c2140e39a893
+		isHidden
+		lineageTag: 4749ec16-1f41-5d18-86ec-1f30d4cfd8f6
 		summarizeBy: none
 		sourceColumn: school_key
 
 	column year_key
 		dataType: int64
-		lineageTag: 0ac4129f-ba4a-45cc-bfe8-35393b22e8e5
+		isHidden
+		lineageTag: 39c78dca-f986-5ee5-9f12-e97b7e3e4428
 		summarizeBy: none
 		sourceColumn: year_key
 
 	column gradetype
 		dataType: string
-		lineageTag: 38b17454-7b04-4681-8fa7-d1219812a07b
+		lineageTag: 842fab0d-addb-5850-ac33-bc4dfc07e577
 		summarizeBy: none
 		sourceColumn: gradetype
 
 	column subject_key
 		dataType: string
-		lineageTag: 876d7c4f-0d0f-4292-ab45-8554d4c3a96f
+		isHidden
+		lineageTag: 11f1a27f-3f26-5a67-9332-d9f15311e7f6
 		summarizeBy: none
 		sourceColumn: subject_key
 
 	column snittkarakter
 		dataType: double
-		lineageTag: dda48aae-f281-42a6-a6a8-e0ca65f3d91e
+		lineageTag: 2265c1a6-194d-5e37-b594-5cf0c93987bd
 		summarizeBy: none
 		sourceColumn: snittkarakter
 
 	partition Karakterer = m
 		mode: import
 		source =
-				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents("F:\MyRepository\OsloSchools\PowerBI\data\Karakterer.csv"),[Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"school_key", type text}, {"year_key", Int64.Type}, {"gradetype", type text}, {"subject_key", type text}, {"snittkarakter", type number}})
+				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & "\Karakterer.csv"),[Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"school_key", type text}, {"year_key", Int64.Type}, {"gradetype", type text}, {"subject_key", type text}, {"snittkarakter", type number}})
 		annotation PBI_ResultType = Table

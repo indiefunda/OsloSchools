@@ -1,46 +1,52 @@
 table Fag
-	lineageTag: 976ff52e-8ce8-472d-abd1-e99a2764404a
+	lineageTag: 98ca221e-b4a1-590e-9cf0-7040a9fe7296
 
 	measure 'Fag treff karakter' = COUNTROWS(Karakterer)
 		formatString: #,##0
-		lineageTag: ea0b6f11-22ba-4fe1-8f42-b008cf113885
+		lineageTag: 99748468-cd79-5f7e-9e96-a8534d8012ab
 
 	measure 'Fag treff prøve' = COUNTROWS(NasjonaleProver)
 		formatString: #,##0
-		lineageTag: 36d9d0eb-e433-43e7-b959-51a2a81f86dc
+		lineageTag: 476bc1aa-dfd3-5e96-96fa-8edd75fc0e90
 
 	column subject_key
 		dataType: string
-		lineageTag: 9118b963-f387-49fa-bdbd-cc6f72787853
+		lineageTag: 6726c1a2-a4f9-5ed7-a51d-35433beeaabf
 		summarizeBy: none
 		sourceColumn: subject_key
 
 	column subject_navn
 		dataType: string
-		lineageTag: b7b778f0-ddbf-47b1-8b13-7dfa9d99a094
+		lineageTag: f12ce383-cac8-5cca-b62a-3adc8840ab85
 		summarizeBy: none
 		sourceColumn: subject_navn
 
 	column subject_kategori
 		dataType: string
-		lineageTag: 2b5ee2a1-0a86-408b-94ab-19aabcadfb9f
+		lineageTag: 1c1327b5-bdfa-5d3f-a8ea-571264b85915
 		summarizeBy: none
 		sourceColumn: subject_kategori
 
+	column fag_gruppe
+		dataType: string
+		lineageTag: 6089ae6a-0582-5572-9c91-4b213479f2a9
+		summarizeBy: none
+		sourceColumn: fag_gruppe
+
 	column trinn
 		dataType: int64
-		lineageTag: 3e1f9766-00a8-41e2-b5b1-ed4e25cc5b26
+		lineageTag: 23beaf5f-523b-5639-8f31-124f72678b8d
 		summarizeBy: none
 		sourceColumn: trinn
 
 	column test_fag
 		dataType: string
-		lineageTag: 8571f553-55c1-46e4-afa6-476a3b529ffb
+		lineageTag: e85cd09a-ddaa-5e05-8fb6-ae6896c11a2d
 		summarizeBy: none
 		sourceColumn: test_fag
 
 	partition Fag = m
 		mode: import
 		source =
-				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents("F:\MyRepository\OsloSchools\PowerBI\data\Fag.csv"),[Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"subject_key", type text}, {"subject_navn", type text}, {"subject_kategori", type text}, {"trinn", Int64.Type}, {"test_fag", type text}})
+				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & "\Fag.csv"),[Delimiter=",", Columns=6, Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"subject_key", type text}, {"subject_navn", type text}, {"subject_kategori", type text}, {"fag_gruppe", type text}, {"trinn", Int64.Type}, {"test_fag", type text}})
 		annotation PBI_ResultType = Table

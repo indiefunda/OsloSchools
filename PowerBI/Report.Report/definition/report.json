@@ -11,13 +11,13 @@
       "type": "SharedResources"
     },
     "customTheme": {
-      "name": "Divergent",
+      "name": "OsloSchoolsNordic",
       "reportVersionAtImport": {
         "visual": "2.12.0",
         "report": "3.4.0",
         "page": "2.3.1"
       },
-      "type": "SharedResources"
+      "type": "RegisteredResources"
     }
   },
   "objects": {
@@ -41,14 +41,20 @@
       "type": "SharedResources",
       "items": [
         {
-          "name": "Divergent",
-          "path": "BuiltInThemes/Divergent.json",
-          "type": "CustomTheme"
-        },
-        {
           "name": "Fluent2-CY26SU08",
           "path": "BaseThemes/Fluent2-CY26SU08.json",
           "type": "BaseTheme"
+        }
+      ]
+    },
+    {
+      "name": "RegisteredResources",
+      "type": "RegisteredResources",
+      "items": [
+        {
+          "name": "OsloSchoolsNordic",
+          "path": "OsloSchoolsNordic.json",
+          "type": "CustomTheme"
         }
       ]
     }

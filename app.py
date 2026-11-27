@@ -29,7 +29,7 @@ import pipeline  # noqa: E402
 HOST = "127.0.0.1"
 
 STATE = {"running": False, "done": False, "success": False,
-         "started_at": None, "steps": [], "log_len": 0}
+         "started_at": None, "finished_at": None, "steps": [], "log_len": 0}
 LOCK = threading.Lock()
 LOG = []
 
@@ -59,18 +59,23 @@ def worker():
         STATE["running"] = False
         STATE["done"] = True
         STATE["success"] = ok
+        STATE["finished_at"] = time.time()
+        elapsed = STATE["finished_at"] - (STATE["started_at"] or STATE["finished_at"])
     append_log(f"\n[app] Pipeline {'finished OK' if ok else 'FAILED'} - "
-               f"{time.time() - STATE['started_at']:.0f}s")
+               f"{elapsed:.0f}s")
 
 
 def start_pipeline():
     with LOCK:
         if STATE["running"]:
             return False
+        LOG.clear()
         STATE["running"] = True
         STATE["done"] = False
         STATE["success"] = False
         STATE["started_at"] = time.time()
+        STATE["finished_at"] = None
+        STATE["log_len"] = 0
         STATE["steps"] = [{"name": n, "status": "pending"}
                           for n, _ in pipeline.STEPS]
     threading.Thread(target=worker, daemon=True).start()
@@ -135,8 +140,9 @@ PAGE = """<!doctype html>
   <ol id="steps"></ol>
   <div id="term"></div>
   <p class="note">Steg 1–8 henter og validerer rådata (bronze), steg 9–10 bygger
-  Power BI-modellen (silver → gold). Alt du mangler installeres automatisk.
-  Når det er ferdig: åpne <b>gold/</b>-mappen i Power BI (Hent data → Parquet).</p>
+  silver/gold (parquet), og steg 11–12 eksporterer CSV og oppdaterer
+  <b>PowerBI/Report.pbip</b>. Når det er ferdig: åpne <b>PowerBI/Report.pbip</b>
+  i Power BI Desktop og klikk <b>Oppdater</b>.</p>
 </div>
 <script>
 let since = 0, running = false, pollTimer = null;
@@ -148,12 +154,17 @@ function renderSteps(steps){
     `<li class="${s.status}"><span class="ico">${icons[s.status]||'·'}</span><span>${esc(s.name)}</span></li>`
   ).join('');
 }
-function renderTerm(lines){
+function appendTerm(lines){
   const el = $('term');
-  el.innerHTML = lines.map(l =>
-    (l.startsWith('✗')||l.startsWith('ERROR')||l.includes('FAILED')?'<span class="err">':'')+
-    esc(l)+(l.startsWith('✗')||l.startsWith('ERROR')||l.includes('FAILED')?'</span>':'')
-  ).join('\n');
+  const html = lines.map(l => {
+    const isErr = l.startsWith('✗') || l.startsWith('ERROR') || l.includes('FAILED');
+    const isOk = l.startsWith('✓') || l.startsWith('✅');
+    if (isErr) return '<span class="err">' + esc(l) + '</span>';
+    if (isOk) return '<span class="ok">' + esc(l) + '</span>';
+    return esc(l);
+  }).join('\n');
+  if (el.innerHTML) el.innerHTML += '\n';
+  el.innerHTML += html;
   el.scrollTop = el.scrollHeight;
 }
 async function poll(){
@@ -161,24 +172,30 @@ async function poll(){
     const st = await (await fetch('/api/state')).json();
     renderSteps(st.steps);
     const term = await (await fetch('/api/log?since='+since)).json();
-    if (term.lines.length){ since = term.since; renderTerm(term.lines); }
+    if (term.lines.length){ since = term.since; appendTerm(term.lines); }
     if (st.running){
+      running = true;
       $('statusText').textContent = 'Kjører…';
       $('statusDot').style.background = 'var(--amber)';
       $('run').disabled = true;
+      if (!pollTimer) pollTimer = setInterval(poll, 1200);
     } else if (st.done){
       running = false; $('run').disabled = false;
       $('statusText').textContent = st.success ? '✅ Ferdig – data er oppdatert' : '❌ Noe gikk galt';
       $('statusDot').style.background = st.success ? 'var(--green)' : 'var(--red)';
-      clearInterval(pollTimer);
+      clearInterval(pollTimer); pollTimer = null;
     }
-    if (st.started_at){ $('elapsed').textContent = Math.round(Date.now()/1000 - st.started_at)+' s'; }
+    if (st.started_at){
+      const endTs = st.finished_at || (Date.now()/1000);
+      $('elapsed').textContent = Math.max(0, Math.round(endTs - st.started_at))+' s';
+    }
   } catch(e){ /* server briefly busy */ }
 }
 async function startRun(){
   if (running) return;
   running = true; since = 0; $('term').innerHTML = '';
   await fetch('/api/run', {method:'POST'});
+  if (pollTimer) clearInterval(pollTimer);
   pollTimer = setInterval(poll, 1200);
   poll();
 }
@@ -208,7 +225,7 @@ class Handler(BaseHTTPRequestHandler):
             with LOCK:
                 body = json.dumps({k: STATE[k] for k in
                                    ("running", "done", "success",
-                                    "started_at", "steps", "log_len")})
+                                    "started_at", "finished_at", "steps", "log_len")})
             return self._send(200, body.encode("utf-8"))
         if self.path.startswith("/api/log"):
             try:

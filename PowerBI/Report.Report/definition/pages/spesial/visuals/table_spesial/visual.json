@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
   "name": "table_spesial",
   "position": {
-    "x": 280,
-    "y": 568,
-    "z": 10000,
-    "height": 400,
-    "width": 1624,
-    "tabOrder": 10000
+    "x": 284,
+    "y": 624,
+    "z": 1000,
+    "width": 1620,
+    "height": 440,
+    "tabOrder": 0
   },
   "visual": {
     "visualType": "tableEx",
@@ -23,12 +23,12 @@
                       "Entity": "Skoler"
                     }
                   },
-                  "Property": "navn"
+                  "Property": "navn_unik"
                 }
               },
-              "queryRef": "Skoler.navn",
-              "nativeQueryRef": "navn",
-              "displayName": "navn"
+              "queryRef": "Skoler.navn_unik",
+              "nativeQueryRef": "Skole",
+              "displayName": "Skole"
             },
             {
               "field": {
@@ -42,8 +42,8 @@
                 }
               },
               "queryRef": "Skoler.kommunenavn",
-              "nativeQueryRef": "kommunenavn",
-              "displayName": "kommunenavn"
+              "nativeQueryRef": "Kommune",
+              "displayName": "Kommune"
             },
             {
               "field": {
@@ -57,8 +57,8 @@
                 }
               },
               "queryRef": "Skoler.skolekategori",
-              "nativeQueryRef": "skolekategori",
-              "displayName": "skolekategori"
+              "nativeQueryRef": "Skolenivå",
+              "displayName": "Skolenivå"
             },
             {
               "field": {
@@ -72,8 +72,8 @@
                 }
               },
               "queryRef": "MeasuresArchive.Antall elever",
-              "nativeQueryRef": "Antall elever",
-              "displayName": "Antall elever",
+              "nativeQueryRef": "Elever",
+              "displayName": "Elever",
               "format": "#,##0"
             },
             {
@@ -88,8 +88,8 @@
                 }
               },
               "queryRef": "MeasuresArchive.Elever med spesialundervisning",
-              "nativeQueryRef": "Elever med spesialundervisning",
-              "displayName": "Elever med spesialundervisning",
+              "nativeQueryRef": "Spesialunderv. (ant.)",
+              "displayName": "Spesialunderv. (ant.)",
               "format": "#,##0"
             },
             {
@@ -104,8 +104,40 @@
                 }
               },
               "queryRef": "MeasuresArchive.Andel spesialundervisning",
-              "nativeQueryRef": "Andel spesialundervisning",
-              "displayName": "Andel spesialundervisning",
+              "nativeQueryRef": "Andel spesial.",
+              "displayName": "Andel spesial.",
+              "format": "0.0%"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MeasuresArchive"
+                    }
+                  },
+                  "Property": "Andel forsterket norsk"
+                }
+              },
+              "queryRef": "MeasuresArchive.Andel forsterket norsk",
+              "nativeQueryRef": "Forsterket norsk",
+              "displayName": "Forsterket norsk",
+              "format": "0.0%"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MeasuresArchive"
+                    }
+                  },
+                  "Property": "Assistenter per 100 elever"
+                }
+              },
+              "queryRef": "MeasuresArchive.Assistenter per 100 elever",
+              "nativeQueryRef": "Assistenter / 100",
+              "displayName": "Assistenter / 100",
               "format": "0.0"
             }
           ]
@@ -121,7 +153,7 @@
                     "Entity": "MeasuresArchive"
                   }
                 },
-                "Property": "Elever med spesialundervisning"
+                "Property": "Andel spesialundervisning"
               }
             },
             "direction": "Descending"
@@ -129,7 +161,115 @@
         ]
       }
     },
+    "drillFilterOtherVisuals": true,
     "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#E2E8F0'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#0F172A'"
+                    }
+                  }
+                }
+              }
+            },
+            "position": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Outer'"
+                }
+              }
+            },
+            "preset": {
+              "expr": {
+                "Literal": {
+                  "Value": "'BottomRight'"
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "90L"
+                }
+              }
+            }
+          }
+        }
+      ],
       "title": [
         {
           "properties": {
@@ -147,17 +287,79 @@
                 }
               }
             },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#0F172A'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Segoe UI Semibold'"
+                }
+              }
+            },
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "12D"
+                  "Value": "11D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Viser spesialundervisning i sammenheng med forsterket norsk og assistentressurser'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#475569'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Segoe UI'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
                 }
               }
             }
           }
         }
       ]
-    },
-    "drillFilterOtherVisuals": true
+    }
   }
 }

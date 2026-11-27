@@ -1,160 +1,264 @@
 table MeasuresArchive
-	lineageTag: d2e958d9-a8be-4ee0-abac-2c8587481b06
+	lineageTag: d2afba66-a1be-5d8f-94c6-b9fe3caafaa3
 
 	measure 'Antall skoler' = COUNTROWS(Skoler)
 		formatString: #,##0
 		displayFolder: Skoler
-		lineageTag: ce3062a0-501d-4180-8cee-e82e9185df91
+		lineageTag: 575143cb-fa95-5c42-b383-388877da783f
 
-	measure 'Boblestørrelse' = COALESCE(SUM(Skoler[antall_ansatte]), 1)
+	measure 'Boblestørrelse' = COALESCE([Antall elever], SUM(Skoler[antall_ansatte]), 1)
 		formatString: #,##0
 		displayFolder: Skoler
-		lineageTag: f93fe85b-a164-47e9-b412-9c7286c069f3
+		lineageTag: 994d0199-6117-57c6-806f-eedf5ca4f4a2
 
 	measure 'Antall ansatte' = SUM(Skoler[antall_ansatte])
 		formatString: #,##0
 		displayFolder: Bemanning
-		lineageTag: 610b6e5d-667a-49f3-9487-6da5f7bf662b
+		lineageTag: a6ba213f-d234-56f1-bd14-f37be2a9412f
 
 	measure 'Elever per ansatt' = DIVIDE([Antall elever], [Antall ansatte])
 		formatString: 0.0
 		displayFolder: Bemanning
-		lineageTag: 5b21f556-b56d-4510-8c7c-98498940c756
+		lineageTag: 742aefeb-fd2a-5aee-aa6b-c4fce7b5cb08
 
-	measure 'Snitt karakter' = CALCULATE(AVERAGE(Karakterer[snittkarakter]), Karakterer[gradetype] = "Standpunkt")
+	measure 'Snitt karakter' = VAR y = MAX(Karakterer[year_key]) RETURN CALCULATE(AVERAGE(Karakterer[snittkarakter]), Karakterer[gradetype] = "Standpunkt", Karakterer[year_key] = y)
+		formatString: 0.00
+		displayFolder: Karakterer
+		lineageTag: 8cbe7530-7fb2-59f4-ae4e-33ab4d7cfe95
+
+	measure 'Snitt eksamen' = VAR y = MAX(Karakterer[year_key]) RETURN CALCULATE(AVERAGE(Karakterer[snittkarakter]), Karakterer[gradetype] <> "Standpunkt", Karakterer[year_key] = y)
+		formatString: 0.00
+		displayFolder: Karakterer
+		lineageTag: eb1a24c9-a94c-5730-b32c-8f0a9443d2ca
+
+	measure 'Karaktergap (Standpunkt - Eksamen)' = VAR s = [Snitt karakter] VAR e = [Snitt eksamen] RETURN IF(NOT ISBLANK(s) && NOT ISBLANK(e), s - e)
+		formatString: +0.00;-0.00;0.00
+		displayFolder: Karakterer
+		lineageTag: acc32b1f-5cfd-5e77-92fe-bda8b1aae55d
+
+	measure 'Endring karakter (ÅoÅ)' = VAR y = MAX(Karakterer[year_key]) VAR cur = CALCULATE(AVERAGE(Karakterer[snittkarakter]), Karakterer[gradetype] = "Standpunkt", Karakterer[year_key] = y) VAR prev = CALCULATE(AVERAGE(Karakterer[snittkarakter]), REMOVEFILTERS(Dato), Karakterer[gradetype] = "Standpunkt", Karakterer[year_key] = y - 1) RETURN IF(NOT ISBLANK(cur) && NOT ISBLANK(prev), cur - prev)
+		formatString: +0.00;-0.00;0.00
+		displayFolder: Karakterer
+		lineageTag: 263a32b8-b061-5a34-be53-2ca89d757167
+
+	measure 'Snitt grunnskolepoeng' = VAR y = MAX(Grunnskolepoeng[year_key]) RETURN CALCULATE(AVERAGE(Grunnskolepoeng[grunnskolepoeng]), Grunnskolepoeng[year_key] = y)
 		formatString: 0.0
 		displayFolder: Karakterer
-		lineageTag: 81d3eae7-1de5-4c0e-bd75-0846a0c4ca42
+		lineageTag: 1bc9de07-0d6b-5d6b-a70c-c6f5016c061a
 
-	measure 'Snitt eksamen' = CALCULATE(AVERAGE(Karakterer[snittkarakter]), Karakterer[gradetype] <> "Standpunkt")
-		formatString: 0.0
-		displayFolder: Karakterer
-		lineageTag: fa9488c9-9c2a-4a4d-8e9e-8f71340df98b
-
-	measure 'Snitt grunnskolepoeng' = AVERAGE(Grunnskolepoeng[grunnskolepoeng])
-		formatString: 0.0
-		displayFolder: Karakterer
-		lineageTag: 77404325-7165-4c84-b98b-f42d61f83a41
-
-	measure 'Snitt nasjonal prøve' = AVERAGE(NasjonaleProver[score])
+	measure 'Snitt nasjonal prøve' = VAR y = MAX(NasjonaleProver[year_key]) RETURN CALCULATE(AVERAGE(NasjonaleProver[score]), NasjonaleProver[year_key] = y)
 		formatString: 0.0
 		displayFolder: Nasjonale prøver
-		lineageTag: 9203364e-b407-47a9-9d73-8e2ef6e6e29d
+		lineageTag: a2532cbc-728a-54cf-af4a-f6157b39e46b
+
+	measure 'Usikkerhet (± poeng)' = VAR y = MAX(NasjonaleProver[year_key]) RETURN CALCULATE(AVERAGE(NasjonaleProver[usikkerhet]), NasjonaleProver[year_key] = y)
+		formatString: "±"0.0
+		displayFolder: Nasjonale prøver
+		lineageTag: 72019cc8-1bdf-5968-baa9-a5ab933b7aaf
+
+	measure 'Mestringsnivå 1 % (lavest)' = VAR y = MAX(NasjonaleProver[year_key]) RETURN CALCULATE(AVERAGE(NasjonaleProver[mestringsnivaa_1_pct]), NasjonaleProver[year_key] = y, NasjonaleProver[trinn] = 5) / 100
+		formatString: 0.0%
+		displayFolder: Nasjonale prøver
+		lineageTag: 3878b529-c225-51f2-b91f-99e29f94048c
+
+	measure 'Mestringsnivå 2 % (middels)' = VAR y = MAX(NasjonaleProver[year_key]) RETURN CALCULATE(AVERAGE(NasjonaleProver[mestringsnivaa_2_pct]), NasjonaleProver[year_key] = y, NasjonaleProver[trinn] = 5) / 100
+		formatString: 0.0%
+		displayFolder: Nasjonale prøver
+		lineageTag: 10e587f9-6a2e-523b-a1ce-5e7f396ab067
+
+	measure 'Mestringsnivå 3 % (høyest)' = VAR y = MAX(NasjonaleProver[year_key]) RETURN CALCULATE(AVERAGE(NasjonaleProver[mestringsnivaa_3_pct]), NasjonaleProver[year_key] = y, NasjonaleProver[trinn] = 5) / 100
+		formatString: 0.0%
+		displayFolder: Nasjonale prøver
+		lineageTag: c99a736b-8783-5799-a951-594c0880d7b7
 
 	measure 'Indeks barnetrinn' = VAR wR = 0.6 VAR wL = 0.3 VAR wE = 0.1 VAR y = MAX(NasjonaleProver[year_key]) VAR bR = CALCULATE(AVERAGE(NasjonaleProver[score]), REMOVEFILTERS(Fag), Fag[test_fag] = "Regning", NasjonaleProver[trinn] = 5, NasjonaleProver[year_key] = y) VAR bL = CALCULATE(AVERAGE(NasjonaleProver[score]), REMOVEFILTERS(Fag), Fag[test_fag] = "Lesing", NasjonaleProver[trinn] = 5, NasjonaleProver[year_key] = y) VAR bE = CALCULATE(AVERAGE(NasjonaleProver[score]), REMOVEFILTERS(Fag), Fag[test_fag] = "Engelsk", NasjonaleProver[trinn] = 5, NasjonaleProver[year_key] = y) VAR den = IF(NOT ISBLANK(bR), wR, 0) + IF(NOT ISBLANK(bL), wL, 0) + IF(NOT ISBLANK(bE), wE, 0) RETURN DIVIDE(IF(NOT ISBLANK(bR), wR, 0) * COALESCE(bR, 0) + IF(NOT ISBLANK(bL), wL, 0) * COALESCE(bL, 0) + IF(NOT ISBLANK(bE), wE, 0) * COALESCE(bE, 0), den)
 		formatString: 0.0
 		displayFolder: Akademisk indeks
-		lineageTag: 3c62694f-e6d5-4694-93bf-d87b96d2fabb
+		lineageTag: 02c13128-e9ff-574c-b5d8-10758d86b6d3
 
 	measure 'Indeks ungdomstrinn' = VAR wR = 0.6 VAR wL = 0.3 VAR wE = 0.1 VAR y = MAX(NasjonaleProver[year_key]) VAR uR = CALCULATE(AVERAGE(NasjonaleProver[score]), REMOVEFILTERS(Fag), Fag[test_fag] = "Regning", NasjonaleProver[trinn] IN {8, 9}, NasjonaleProver[year_key] = y) VAR uL = CALCULATE(AVERAGE(NasjonaleProver[score]), REMOVEFILTERS(Fag), Fag[test_fag] = "Lesing", NasjonaleProver[trinn] IN {8, 9}, NasjonaleProver[year_key] = y) VAR uE = CALCULATE(AVERAGE(NasjonaleProver[score]), REMOVEFILTERS(Fag), Fag[test_fag] = "Engelsk", NasjonaleProver[trinn] IN {8, 9}, NasjonaleProver[year_key] = y) VAR den = IF(NOT ISBLANK(uR), wR, 0) + IF(NOT ISBLANK(uL), wL, 0) + IF(NOT ISBLANK(uE), wE, 0) RETURN DIVIDE(IF(NOT ISBLANK(uR), wR, 0) * COALESCE(uR, 0) + IF(NOT ISBLANK(uL), wL, 0) * COALESCE(uL, 0) + IF(NOT ISBLANK(uE), wE, 0) * COALESCE(uE, 0), den)
 		formatString: 0.0
 		displayFolder: Akademisk indeks
-		lineageTag: cb6ded1e-7170-4fa1-a6e3-e22e3a5bd9d7
+		lineageTag: faab4d3d-19bc-5484-b5b4-53ba9468f3a4
 
 	measure 'Akademisk indeks' = VAR b = [Indeks barnetrinn] VAR u = [Indeks ungdomstrinn] RETURN DIVIDE(IF(NOT ISBLANK(b), b, 0) + IF(NOT ISBLANK(u), u, 0), IF(NOT ISBLANK(b), 1, 0) + IF(NOT ISBLANK(u), 1, 0))
 		formatString: 0.0
 		displayFolder: Akademisk indeks
-		lineageTag: 2d05beff-f5cd-4f96-9b95-0a3cb06a32c3
+		lineageTag: 7bd0802e-76cd-5716-9dbb-56debcfba12a
+
+	measure 'Endring Akademisk indeks (ÅoÅ)' = VAR y = MAX(NasjonaleProver[year_key]) VAR cur = [Akademisk indeks] VAR prev = CALCULATE([Akademisk indeks], REMOVEFILTERS(Dato), Dato[year_key] = y - 1) RETURN IF(NOT ISBLANK(cur) && NOT ISBLANK(prev), cur - prev)
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Akademisk indeks
+		lineageTag: bd920260-bab5-534b-beb4-58e6acb37628
+
+	measure 'Avvik fra snitt (indeks)' = VAR cur = [Akademisk indeks] VAR snitt = CALCULATE([Akademisk indeks], ALL(Skoler)) RETURN IF(NOT ISBLANK(cur) && NOT ISBLANK(snitt), cur - snitt)
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Akademisk indeks
+		lineageTag: fce7e417-2b54-5fcf-a028-b5938fc081d0
 
 	measure 'Siste prøveår' = MAX(NasjonaleProver[year_key])
 		formatString: 0
 		displayFolder: Akademisk indeks
-		lineageTag: 0fa4cac7-ba91-43b4-8a8f-7a1094f24a73
+		lineageTag: 719a560c-fa3a-5f40-9c02-6e58ee3219d1
 
-	measure 'Forklaring akademisk indeks' = "* Akademisk indeks – vektet snitt av nasjonale prøver " & "(regning 60 %, lesing 30 %, engelsk 10 %). " & "Hold musa over for full forklaring."
+	measure 'Forklaring akademisk indeks' = "* Akademisk indeks – vektet snitt av nasjonale prøver (regning 60 %, lesing 30 %, engelsk 10 %). Hold musa over for full forklaring."
 		displayFolder: Hjelp og forklaring
-		lineageTag: 1bfc9ee7-514f-4070-ba76-7a1cf0ffe07c
+		lineageTag: de23c412-8fdd-546c-915c-0eb32a615afb
 
-	measure 'Forklaring akademisk indeks detaljert' = "* Akademisk indeks – slik regnes den ut:" & UNICHAR(10) & "Vektet snitt av nasjonale prøver: regning 60 %, " & "lesing 30 %, engelsk 10 %." & UNICHAR(10) & "Vektene normaliseres til prøvene skolen faktisk har, " & "så en skole uten engelsk ikke straffes." & UNICHAR(10) & "Barneskole 1-7: trinn 5-prøvene." & UNICHAR(10) & "Ungdomsskole 8-10: trinn 8/9-prøvene." & UNICHAR(10) & "Kombinert 1-10: gjennomsnittet av de to nivåindeksene, " & "slik at skolen blir sammenlignbar med begge."
+	measure 'Forklaring akademisk indeks detaljert' = "* Akademisk indeks – slik regnes den ut:" & UNICHAR(10) & "Vektet snitt av nasjonale prøver: regning 60 %, lesing 30 %, engelsk 10 %." & UNICHAR(10) & "Vektene normaliseres til prøvene skolen faktisk har, så en skole uten engelsk ikke straffes." & UNICHAR(10) & "Barneskole 1-7: trinn 5-prøvene." & UNICHAR(10) & "Ungdomsskole 8-10: trinn 8/9-prøvene." & UNICHAR(10) & "Kombinert 1-10: gjennomsnittet av de to nivåindeksene, slik at skolen blir sammenlignbar med begge."
 		displayFolder: Hjelp og forklaring
-		lineageTag: 05bf1ffe-292a-4355-9c75-392634cd5d25
+		lineageTag: e1451762-223d-5280-9bc8-006642b421e2
 
-	measure 'Andel spesialundervisning' = DIVIDE(CALCULATE(SUM(Elevtall[spesial]), Elevtall[year_key] = MAX(Elevtall[year_key])), CALCULATE(SUM(Elevtall[elevtall]), Elevtall[year_key] = MAX(Elevtall[year_key]))) * 100
-		formatString: 0.0
+	measure 'Datakvalitet-notat' = "Datakvalitet: Prikking (*) håndteres som NULL (aldri 0). Andeler for spesialundervisning og forsterket norsk beregnes kun over skoler med uprikkede tall. Alle KPI-er viser siste tilgjengelige år i utvalget."
+		displayFolder: Hjelp og forklaring
+		lineageTag: 2e4e153d-1f16-5ec1-92a1-c2c14c44868c
+
+	measure 'Andel spesialundervisning' = VAR y = MAX(Elevtall[year_key]) VAR num = CALCULATE(SUM(Elevtall[spesial]), Elevtall[year_key] = y) VAR den = CALCULATE(SUM(Elevtall[elevtall]), Elevtall[year_key] = y, NOT ISBLANK(Elevtall[spesial])) RETURN DIVIDE(num, den)
+		formatString: 0.0%
 		displayFolder: Elever
-		lineageTag: debbd7ad-c064-40cd-9aac-81d8bdf726ac
+		lineageTag: 1c893bd6-21e5-5161-95b4-8358cf16d180
 
-	measure 'Elever med spesialundervisning' = CALCULATE(SUM(Elevtall[spesial]), Elevtall[year_key] = MAX(Elevtall[year_key]))
+	measure 'Elever med spesialundervisning' = VAR y = MAX(Elevtall[year_key]) RETURN CALCULATE(SUM(Elevtall[spesial]), Elevtall[year_key] = y)
 		formatString: #,##0
 		displayFolder: Elever
-		lineageTag: 39f219e8-1326-42f9-8844-3782d7752cc1
+		lineageTag: d23c7507-aad7-5ceb-ad6f-f4b1752243c0
 
-	measure 'Andel forsterket norsk' = DIVIDE(CALCULATE(SUM(Elevtall[forsterket]), Elevtall[year_key] = MAX(Elevtall[year_key])), CALCULATE(SUM(Elevtall[elevtall]), Elevtall[year_key] = MAX(Elevtall[year_key]))) * 100
-		formatString: 0.0
+	measure 'Andel forsterket norsk' = VAR y = MAX(Elevtall[year_key]) VAR num = CALCULATE(SUM(Elevtall[forsterket]), Elevtall[year_key] = y) VAR den = CALCULATE(SUM(Elevtall[elevtall]), Elevtall[year_key] = y, NOT ISBLANK(Elevtall[forsterket])) RETURN DIVIDE(num, den)
+		formatString: 0.0%
 		displayFolder: Elever
-		lineageTag: 6739395e-a4d0-4136-a5e9-ceb500ec7bec
+		lineageTag: a1be7cf3-684b-585f-b870-50422bea9dec
 
-	measure 'Antall elever' = VAR f = CALCULATE(SUM(Elevtall[elevtall]), Elevtall[year_key] = MAX(Elevtall[year_key])) VAR d = SUM(Skoler[elevtall]) RETURN IF(NOT ISBLANK(f), f, d)
+	measure 'Antall elever' = VAR y = MAX(Elevtall[year_key]) VAR f = CALCULATE(SUM(Elevtall[elevtall]), Elevtall[year_key] = y) VAR d = SUM(Skoler[elevtall]) RETURN IF(NOT ISBLANK(f), f, d)
 		formatString: #,##0
 		displayFolder: Elever
-		lineageTag: 03ae418e-cfd7-4e64-ba35-3ee1227d0382
+		lineageTag: 2a3d08b7-b672-5a4d-aeb9-71258253c6c1
 
-	measure 'Lærerårsverk' = CALCULATE(SUM(Ansatte[laererarsverk]), Ansatte[year_key] = MAX(Ansatte[year_key]))
+	measure 'Lærerårsverk' = VAR y = MAX(Ansatte[year_key]) RETURN CALCULATE(SUM(Ansatte[laererarsverk]), Ansatte[year_key] = y)
 		formatString: #,##0.0
 		displayFolder: Bemanning
-		lineageTag: a46b102d-0a1b-43a3-957f-d1cf167e2bac
+		lineageTag: bbda63c6-b96c-5f09-a828-5b2113c28cff
 
-	measure 'Assistentårsverk' = CALCULATE(SUM(Ansatte[assistentarsverk]), Ansatte[year_key] = MAX(Ansatte[year_key]))
+	measure 'Assistentårsverk' = VAR y = MAX(Ansatte[year_key]) RETURN CALCULATE(SUM(Ansatte[assistentarsverk]), Ansatte[year_key] = y)
 		formatString: #,##0.0
 		displayFolder: Bemanning
-		lineageTag: 3b8c4acc-0452-4fd9-9455-2e915b7de7ab
+		lineageTag: 9afd6801-bb8e-55ec-a4a6-455d7c236fe0
 
 	measure 'Årsverk i alt' = [Lærerårsverk] + [Assistentårsverk]
 		formatString: #,##0.0
 		displayFolder: Bemanning
-		lineageTag: 381be5ec-432e-4aef-a559-0cec604d64eb
+		lineageTag: b8ede5b7-93fb-5cae-9a98-b469c8463166
 
-	measure 'Lærerårsverk undervisning' = CALCULATE(SUM(Ansatte[laererarsverk_undervisning]), Ansatte[year_key] = MAX(Ansatte[year_key]))
+	measure 'Lærerårsverk undervisning' = VAR y = MAX(Ansatte[year_key]) RETURN CALCULATE(SUM(Ansatte[laererarsverk_undervisning]), Ansatte[year_key] = y)
 		formatString: #,##0.0
 		displayFolder: Bemanning
-		lineageTag: ce26408d-3625-47e1-9e5d-438a75c6ab3f
+		lineageTag: 9f4a7e92-5014-5dd3-a45a-2f0972efd048
 
 	measure 'Elever per lærerårsverk' = DIVIDE([Antall elever], [Lærerårsverk undervisning])
 		formatString: 0.0
 		displayFolder: Bemanning
-		lineageTag: 49ce90aa-7df4-4da3-a836-e006c34028ab
+		lineageTag: c408ddc3-e507-55ab-85fa-51e64a5e979e
 
-	measure 'Lærere (antall)' = CALCULATE(SUM(Ansatte[laerere]), Ansatte[year_key] = MAX(Ansatte[year_key]))
+	measure 'Lærere (antall)' = VAR y = MAX(Ansatte[year_key]) RETURN CALCULATE(SUM(Ansatte[laerere]), Ansatte[year_key] = y)
 		formatString: #,##0
 		displayFolder: Bemanning
-		lineageTag: 9eec8be2-4963-4575-8b63-7db5b62fbbe8
+		lineageTag: 8e0ae6b6-a6e7-538e-889e-2cc2358d95ad
 
 	measure 'Lærere per 100 elever' = DIVIDE([Lærerårsverk] * 100, [Antall elever])
 		formatString: 0.0
 		displayFolder: Bemanning
-		lineageTag: 1ee5350d-8728-4d3d-8a54-f29e118bc04f
+		lineageTag: 7a98c23d-38c5-51fe-b8ad-a00b6126388f
 
 	measure 'Assistenter per 100 elever' = DIVIDE([Assistentårsverk] * 100, [Antall elever])
 		formatString: 0.0
 		displayFolder: Bemanning
-		lineageTag: 7921533d-f8dc-47e6-b61e-82e5cf528c86
+		lineageTag: 580d62c1-d3dd-56fd-9b28-717c95aafecd
 
 	measure 'Assistentårsverk per 100 lærerårsverk' = DIVIDE([Assistentårsverk] * 100, [Lærerårsverk])
 		formatString: 0.0
 		displayFolder: Bemanning
-		lineageTag: c9079408-5982-4e47-9d1e-3933948cfc37
+		lineageTag: 22501178-f251-5bce-bc55-ce077c89fd5b
 
-	measure 'Andel mobbet (sammensatt)' = CALCULATE(AVERAGE(Mobbetall[andel_mobbet]), Mobbetall[question_key] = "EUIndeks_1398")
-		formatString: 0.0
-		displayFolder: Trivsel og mobbing
-		lineageTag: 59fb1443-f09c-4d99-8845-f22d23a336f6
+	measure 'Godkjent lærerkompetanse %' = VAR y = MAX(Kompetanse[year_key]) RETURN CALCULATE(AVERAGE(Kompetanse[kompetanse_alle]), Kompetanse[year_key] = y) / 100
+		formatString: 0.0%
+		displayFolder: Kompetanse og lærernorm
+		lineageTag: b7523202-1534-5228-a5d2-ec7d1c1088f2
 
-	measure 'Andel mobbet (alle spørsmål)' = AVERAGE(Mobbetall[andel_mobbet])
-		formatString: 0.0
-		displayFolder: Trivsel og mobbing
-		lineageTag: 8bc53d72-f306-489d-912b-8e81ab3e1381
+	measure 'Uten godkjent kompetanse %' = VAR k = [Godkjent lærerkompetanse %] RETURN IF(NOT ISBLANK(k), 1 - k)
+		formatString: 0.0%
+		displayFolder: Kompetanse og lærernorm
+		lineageTag: f6952f42-bd7e-53ee-be8f-c01cac251490
 
-	measure 'Trivsel (snitt)' = CALCULATE(AVERAGE(Trivselstall[score]), Trivselstall[question_key] = "EUIndeks_1379")
+	measure 'Lærertetthet (alle trinn)' = VAR y = MAX(Kompetanse[year_key]) RETURN CALCULATE(AVERAGE(Kompetanse[laerertetthet_alle]), Kompetanse[year_key] = y)
 		formatString: 0.0
+		displayFolder: Kompetanse og lærernorm
+		lineageTag: adba9d70-a93f-5562-b072-36bd0028fc0a
+
+	measure 'Lærertetthet 1.-4. trinn' = VAR y = MAX(Kompetanse[year_key]) RETURN CALCULATE(AVERAGE(Kompetanse[laerertetthet_tg1_4]), Kompetanse[year_key] = y)
+		formatString: 0.0
+		displayFolder: Kompetanse og lærernorm
+		lineageTag: 681ad262-2a3c-53d5-b0f7-a99aa54b16c9
+
+	measure 'Lærertetthet 5.-7. trinn' = VAR y = MAX(Kompetanse[year_key]) RETURN CALCULATE(AVERAGE(Kompetanse[laerertetthet_tg5_7]), Kompetanse[year_key] = y)
+		formatString: 0.0
+		displayFolder: Kompetanse og lærernorm
+		lineageTag: 6fa42c5e-13a1-5766-bd7b-4eff7fe3127c
+
+	measure 'Lærertetthet 8.-10. trinn' = VAR y = MAX(Kompetanse[year_key]) RETURN CALCULATE(AVERAGE(Kompetanse[laerertetthet_tg8_10]), Kompetanse[year_key] = y)
+		formatString: 0.0
+		displayFolder: Kompetanse og lærernorm
+		lineageTag: e2ac92f1-7304-5ad0-8de1-4aadd3406c8f
+
+	measure 'Skoler over lærernorm 1-4' = VAR y = MAX(Kompetanse[year_key]) RETURN COALESCE(CALCULATE(DISTINCTCOUNT(Kompetanse[school_key]), Kompetanse[year_key] = y, Kompetanse[laerertetthet_tg1_4] > 15), 0)
+		formatString: #,##0
+		displayFolder: Kompetanse og lærernorm
+		lineageTag: ef8fbca9-701b-560b-aaa6-2e961b438fe0
+
+	measure 'Andel oppfyller lærernorm 1-4' = VAR y = MAX(Kompetanse[year_key]) VAR tot = CALCULATE(DISTINCTCOUNT(Kompetanse[school_key]), Kompetanse[year_key] = y, NOT ISBLANK(Kompetanse[laerertetthet_tg1_4])) VAR ok = CALCULATE(DISTINCTCOUNT(Kompetanse[school_key]), Kompetanse[year_key] = y, Kompetanse[laerertetthet_tg1_4] <= 15) RETURN DIVIDE(ok, tot)
+		formatString: 0.0%
+		displayFolder: Kompetanse og lærernorm
+		lineageTag: 32043e68-a11a-5b46-b3ed-31ab01138a8e
+
+	measure 'Skoler under 90 % kompetanse' = VAR y = MAX(Kompetanse[year_key]) RETURN COALESCE(CALCULATE(DISTINCTCOUNT(Kompetanse[school_key]), Kompetanse[year_key] = y, Kompetanse[kompetanse_alle] < 90), 0)
+		formatString: #,##0
+		displayFolder: Kompetanse og lærernorm
+		lineageTag: b75ac7a3-32f2-5aa1-aa81-6ef500ea91b4
+
+	measure 'Andel mobbet (sammensatt)' = VAR y = MAX(Mobbetall[year_key]) RETURN CALCULATE(AVERAGE(Mobbetall[andel_mobbet]), Mobbetall[question_key] = "EUIndeks_1398", Mobbetall[year_key] = y) / 100
+		formatString: 0.0%
 		displayFolder: Trivsel og mobbing
-		lineageTag: c0841c39-3cf1-4722-8037-d99499d7f756
+		lineageTag: 993b8c0b-6a0f-5422-b9e5-75bbfd8a6b97
+
+	measure 'Andel mobbet (alle spørsmål)' = VAR y = MAX(Mobbetall[year_key]) RETURN CALCULATE(AVERAGE(Mobbetall[andel_mobbet]), Mobbetall[question_key] <> "EUIndeks_1398", Mobbetall[year_key] = y) / 100
+		formatString: 0.0%
+		displayFolder: Trivsel og mobbing
+		lineageTag: 370884b8-981e-594e-a978-8e1a7b092a51
+
+	measure 'Endring mobbing (ÅoÅ)' = VAR y = MAX(Mobbetall[year_key]) VAR cur = CALCULATE(AVERAGE(Mobbetall[andel_mobbet]), Mobbetall[question_key] = "EUIndeks_1398", Mobbetall[year_key] = y) VAR prev = CALCULATE(AVERAGE(Mobbetall[andel_mobbet]), REMOVEFILTERS(Dato), Mobbetall[question_key] = "EUIndeks_1398", Mobbetall[year_key] = y - 1) RETURN IF(NOT ISBLANK(cur) && NOT ISBLANK(prev), cur - prev)
+		formatString: +0.0" pp";-0.0" pp";0.0" pp"
+		displayFolder: Trivsel og mobbing
+		lineageTag: fd255ed4-a47c-5558-82c5-4188b1806287
+
+	measure 'Datadekning mobbing %' = VAR y = MAX(Mobbetall[year_key]) VAR tot = CALCULATE(COUNTROWS(Mobbetall), Mobbetall[question_key] = "EUIndeks_1398", Mobbetall[year_key] = y) VAR pub = CALCULATE(COUNTROWS(Mobbetall), Mobbetall[question_key] = "EUIndeks_1398", Mobbetall[year_key] = y, NOT ISBLANK(Mobbetall[andel_mobbet])) RETURN DIVIDE(pub, tot)
+		formatString: 0.0%
+		displayFolder: Trivsel og mobbing
+		lineageTag: 6cf46b13-4298-5109-b692-646c8ef8c34b
+
+	measure 'Skoler med høy mobbing (>15 %)' = VAR y = MAX(Mobbetall[year_key]) RETURN COALESCE(COUNTROWS(FILTER(VALUES(Skoler[school_key]), CALCULATE(AVERAGE(Mobbetall[andel_mobbet]), Mobbetall[question_key] = "EUIndeks_1398", Mobbetall[year_key] = y) > 15)), 0)
+		formatString: #,##0
+		displayFolder: Trivsel og mobbing
+		lineageTag: c92745fc-0417-52d2-9bc9-f4cb76cc52fd
+
+	measure 'Trivsel (snitt)' = VAR y = MAX(Trivselstall[year_key]) RETURN CALCULATE(AVERAGE(Trivselstall[score]), Trivselstall[question_key] = "EUIndeks_1379", Trivselstall[year_key] = y)
+		formatString: 0.00
+		displayFolder: Trivsel og mobbing
+		lineageTag: 9001d651-7b84-593c-8ab6-0b7dbd54c07d
 
 	column Dummy
 		dataType: string
-		lineageTag: a755ea43-3c21-4128-b87b-1b9db543f91a
+		isHidden
+		lineageTag: 3c17d6e4-82cd-51c1-8bf2-1a9f131c84cb
 		summarizeBy: none
 		sourceColumn: Dummy
-		isHidden
 
 	partition MeasuresArchive = m
 		mode: import

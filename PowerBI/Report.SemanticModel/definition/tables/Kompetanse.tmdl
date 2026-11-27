@@ -1,0 +1,52 @@
+table Kompetanse
+	lineageTag: 1a65d5a2-a7f9-5950-859e-6ba8c52025a0
+
+	column school_key
+		dataType: string
+		isHidden
+		lineageTag: f0eb5af4-1586-5a68-97bd-b4dfc33f6fbb
+		summarizeBy: none
+		sourceColumn: school_key
+
+	column year_key
+		dataType: int64
+		isHidden
+		lineageTag: 083558bb-9e7d-5455-adcc-06b4ad8e6976
+		summarizeBy: none
+		sourceColumn: year_key
+
+	column kompetanse_alle
+		dataType: double
+		lineageTag: 5be2d704-70b2-50bd-a92d-5830abf687a5
+		summarizeBy: none
+		sourceColumn: kompetanse_alle
+
+	column laerertetthet_alle
+		dataType: double
+		lineageTag: c5df42ef-b96c-521e-bf70-7b0a946d6533
+		summarizeBy: none
+		sourceColumn: laerertetthet_alle
+
+	column laerertetthet_tg1_4
+		dataType: double
+		lineageTag: d948e9f0-a971-5c0c-8aee-d77925d34934
+		summarizeBy: none
+		sourceColumn: laerertetthet_tg1_4
+
+	column laerertetthet_tg5_7
+		dataType: double
+		lineageTag: 27166666-35c2-5fb3-b652-3187a84946ef
+		summarizeBy: none
+		sourceColumn: laerertetthet_tg5_7
+
+	column laerertetthet_tg8_10
+		dataType: double
+		lineageTag: c83fcde6-87c0-586a-85b2-08f87fc265a4
+		summarizeBy: none
+		sourceColumn: laerertetthet_tg8_10
+
+	partition Kompetanse = m
+		mode: import
+		source =
+				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & "\Kompetanse.csv"),[Delimiter=",", Columns=7, Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"school_key", type text}, {"year_key", Int64.Type}, {"kompetanse_alle", type number}, {"laerertetthet_alle", type number}, {"laerertetthet_tg1_4", type number}, {"laerertetthet_tg5_7", type number}, {"laerertetthet_tg8_10", type number}})
+		annotation PBI_ResultType = Table

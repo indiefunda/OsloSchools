@@ -1,32 +1,33 @@
 table Dato
-	lineageTag: 174f012c-2aaf-4680-9f91-facf84037dd7
+	lineageTag: a756fce8-6b36-50c0-aa7c-87cb0b487766
 
 	column year_key
 		dataType: int64
-		lineageTag: 5d338a8f-771c-4b03-a3e1-f7701ada2984
+		lineageTag: eb3a98bc-c445-5395-9d0e-832a42556644
 		summarizeBy: none
 		sourceColumn: year_key
 
 	column skoleaar
 		dataType: string
-		lineageTag: 1849bd1f-5bf8-4255-bc21-84418b2e4dac
+		sortByColumn: year_key
+		lineageTag: aa9d71bb-8f0b-5fb0-ab36-4ac70961400f
 		summarizeBy: none
 		sourceColumn: skoleaar
 
 	column start_date
 		dataType: dateTime
-		lineageTag: 9f1fde7d-9d7c-456a-bb2d-3ba987b1a30e
+		lineageTag: 0b405714-3af4-596b-8889-6f6652f8c238
 		summarizeBy: none
 		sourceColumn: start_date
 
 	column end_date
 		dataType: dateTime
-		lineageTag: ce3c9f3d-6998-4f4a-a646-84ac91850fa6
+		lineageTag: 25dd84b2-aff9-5bd8-98cd-8ba25ff4b58e
 		summarizeBy: none
 		sourceColumn: end_date
 
 	partition Dato = m
 		mode: import
 		source =
-				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents("F:\MyRepository\OsloSchools\PowerBI\data\Dato.csv"),[Delimiter=",", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"year_key", Int64.Type}, {"skoleaar", type text}, {"start_date", type date}, {"end_date", type date}})
+				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & "\Dato.csv"),[Delimiter=",", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"year_key", Int64.Type}, {"skoleaar", type text}, {"start_date", type date}, {"end_date", type date}})
 		annotation PBI_ResultType = Table

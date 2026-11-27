@@ -1,44 +1,47 @@
 table Mobbetall
-	lineageTag: 8039c4e9-b12b-4f4c-9fef-1d6f815e37f4
+	lineageTag: 19c0716a-8196-522e-ac69-613b0afe6faa
 
 	column school_key
 		dataType: string
-		lineageTag: 6b39cc58-29f8-40d4-9161-0d380ad3b9a9
+		isHidden
+		lineageTag: f7e01792-c295-5ab9-a4fc-c48205c8ab00
 		summarizeBy: none
 		sourceColumn: school_key
 
 	column year_key
 		dataType: int64
-		lineageTag: 3801b758-ee95-4aba-bf16-c93876aa6f2f
+		isHidden
+		lineageTag: 9ceaf6b2-7670-51bc-a0ea-bac485e72534
 		summarizeBy: none
 		sourceColumn: year_key
 
 	column trinn
 		dataType: int64
-		lineageTag: c119ad8e-67b8-4437-9020-d9312031006a
+		lineageTag: ede6a6ac-0603-566d-9639-92832f174768
 		summarizeBy: none
 		sourceColumn: trinn
 
 	column question_key
 		dataType: string
-		lineageTag: 794b7185-15fb-4b01-870a-4f93010c97ac
+		isHidden
+		lineageTag: 8bf89156-e5a5-5130-95d4-5aa2f761f7e0
 		summarizeBy: none
 		sourceColumn: question_key
 
 	column andel_mobbet
 		dataType: double
-		lineageTag: cf5406db-0b7f-4eea-89ef-fb7e3013602b
+		lineageTag: 1bf25ee3-247a-5817-baf8-7eb4bb44b934
 		summarizeBy: none
 		sourceColumn: andel_mobbet
 
-	column antall_besvart
+	column antall_mobbet
 		dataType: int64
-		lineageTag: a7be3d71-67e8-4da1-b94e-90fee0eb571b
+		lineageTag: 1de46eae-f4e0-56ae-8c09-b807b0573adc
 		summarizeBy: none
-		sourceColumn: antall_besvart
+		sourceColumn: antall_mobbet
 
 	partition Mobbetall = m
 		mode: import
 		source =
-				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents("F:\MyRepository\OsloSchools\PowerBI\data\Mobbetall.csv"),[Delimiter=",", Columns=6, Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"school_key", type text}, {"year_key", Int64.Type}, {"trinn", Int64.Type}, {"question_key", type text}, {"andel_mobbet", type number}, {"antall_besvart", Int64.Type}})
+				Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & "\Mobbetall.csv"),[Delimiter=",", Columns=6, Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"school_key", type text}, {"year_key", Int64.Type}, {"trinn", Int64.Type}, {"question_key", type text}, {"andel_mobbet", type number}, {"antall_mobbet", Int64.Type}})
 		annotation PBI_ResultType = Table

@@ -64,56 +64,38 @@ def fetch_json(url: str, timeout: int = 120):
 def get_nsr_all_units(fylker: list[str]) -> dict:
     """Get ALL ErSkole units (classified or not) from the NSR county lists.
 
-    Keeps the list-level county/municipality codes and school flags for every
-    ErSkole unit, so spesialskoler/ressurssentre (which NSR lists with
-    ErGrunnskole=False/ErVideregaaendeSkole=False) can be included when they
-    appear in the actual data.
+    Paginates through all pages (1000/page) so large counties are never
+    silently truncated. Keeps list-level county/municipality codes and school
+    flags for every ErSkole unit, so spesialskoler/ressurssentre can be
+    included when they appear in the actual data.
     """
     result = {}
+    page_size = 1000
     for fk in fylker:
-        data = fetch_json(f"{NSR_BASE}/v4/enheter/fylke/{fk}")
-        for e in data.get("EnhetListe", []):
-            if e.get("ErSkole") and e.get("Organisasjonsnummer") not in result:
-                kategorier = {c.get("Navn") for c in (e.get("Skolekategorier") or [])}
-                result[e["Organisasjonsnummer"]] = {
-                    "navn": e.get("Navn", ""),
-                    "fylkekode_nsr": e.get("Fylkesnummer", ""),
-                    "kommunekode_nsr": e.get("Kommunenummer", ""),
-                    "er_grunnskole": e.get("ErGrunnskole", False),
-                    "er_videregaaende": e.get("ErVideregaaendeSkole", False),
-                    "er_offentlig": e.get("ErOffentligSkole", False),
-                    "er_privat": e.get("ErPrivatskole", False),
-                    "er_aktiv": e.get("ErAktiv", True),
-                    "er_spesialskole": "Spesialskole" in kategorier,
-                }
-    return result
-
-
-def get_nsr_schools(fylker: list[str]) -> dict:
-    """Get current NSR school county/municipality info.
-
-    Only REAL schools are kept: ErSkole AND (ErGrunnskole OR ErVideregaaendeSkole).
-    This excludes junk units (gyms, padel courts, consulting firms) that have
-    ErSkole=true but are not actual schools.
-    """
-    result = {}
-    for fk in fylker:
-        data = fetch_json(f"{NSR_BASE}/v4/enheter/fylke/{fk}")
-        for e in data.get("EnhetListe", []):
-            is_real_school = (
-                e.get("ErSkole")
-                and (e.get("ErGrunnskole") or e.get("ErVideregaaendeSkole"))
+        page = 1
+        while True:
+            data = fetch_json(
+                f"{NSR_BASE}/v4/enheter/fylke/{fk}?antallperside={page_size}&sidenummer={page}"
             )
-            if is_real_school:
-                result[e["Organisasjonsnummer"]] = {
-                    "navn": e.get("Navn", ""),
-                    "fylkekode_nsr": e.get("Fylkesnummer", ""),
-                    "kommunekode_nsr": e.get("Kommunenummer", ""),
-                    "er_grunnskole": e.get("ErGrunnskole", False),
-                    "er_videregaaende": e.get("ErVideregaaendeSkole", False),
-                    "er_offentlig": e.get("ErOffentligSkole", False),
-                    "er_privat": e.get("ErPrivatskole", False),
-                }
+            enheter = data.get("EnhetListe", [])
+            for e in enheter:
+                if e.get("ErSkole") and e.get("Organisasjonsnummer") not in result:
+                    kategorier = {c.get("Navn") for c in (e.get("Skolekategorier") or [])}
+                    result[e["Organisasjonsnummer"]] = {
+                        "navn": e.get("Navn", ""),
+                        "fylkekode_nsr": e.get("Fylkesnummer", ""),
+                        "kommunekode_nsr": e.get("Kommunenummer", ""),
+                        "er_grunnskole": e.get("ErGrunnskole", False),
+                        "er_videregaaende": e.get("ErVideregaaendeSkole", False),
+                        "er_offentlig": e.get("ErOffentligSkole", False),
+                        "er_privat": e.get("ErPrivatskole", False),
+                        "er_aktiv": e.get("ErAktiv", True),
+                        "er_spesialskole": "Spesialskole" in kategorier,
+                    }
+            if len(enheter) < page_size:
+                break
+            page += 1
+            time.sleep(0.2)
     return result
 
 

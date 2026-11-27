@@ -1,7 +1,8 @@
+import sys
 import pandas as pd
 
 D = 'PowerBI/data/'
-skoler = pd.read_csv(D + 'Skoler.csv', dtype={'school_key': str, 'kommunekode': str})
+skoler = pd.read_csv(D + 'Skoler.csv', dtype={'school_key': str, 'kommunekode': str, 'postnummer': str})
 kommuner = pd.read_csv(D + 'Kommuner.csv', dtype={'kommunekode': str, 'fylkeskode': str})
 dato = pd.read_csv(D + 'Dato.csv')
 fag = pd.read_csv(D + 'Fag.csv')
@@ -19,6 +20,7 @@ checks = [
     ('NasjonaleProver', ['school_key', 'year_key', 'subject_key'], sj),
     ('Elevtall', ['school_key', 'year_key'], None),
     ('Ansatte', ['school_key', 'year_key'], None),
+    ('Kompetanse', ['school_key', 'year_key'], None),
     ('Mobbetall', ['school_key', 'year_key', 'question_key'], None),
     ('Trivselstall', ['school_key', 'year_key', 'question_key'], None),
 ]
@@ -42,6 +44,19 @@ for name, cols, subject_universe in checks:
     status = 'OK  ' if good else 'FAIL'
     print(name.ljust(16), status, ' '.join(f'{k}:{n}' for k, n in bad))
 
+# dimension PK uniqueness checks
+for dname, ddf, pk in (
+    ('Skoler(key)', skoler, 'school_key'),
+    ('Skoler(unik)', skoler, 'navn_unik'),
+    ('Kommuner', kommuner, 'kommunekode'),
+    ('Dato', dato, 'year_key'),
+    ('Fag', fag, 'subject_key'),
+    ('Sporsmal', spors, 'question_key'),
+):
+    dups = int(ddf.duplicated(pk).sum())
+    ok = ok and dups == 0
+    print(f'PK {dname:13s}', 'OK  ' if dups == 0 else 'FAIL', f'dups:{dups}')
+
 # dimension sanity: every subject is used by at least one fact
 used = (set(pd.read_csv(D + 'Karakterer.csv', dtype={'subject_key': str})['subject_key'])
         | set(pd.read_csv(D + 'NasjonaleProver.csv', dtype={'subject_key': str})['subject_key']))
@@ -58,3 +73,4 @@ print('Skoler rows:', len(skoler),
       '| fylker:', skoler['fylkesnavn'].value_counts().to_dict())
 print('Dato years:', sorted(int(y) for y in dato['year_key'].tolist()))
 print('INTEGRITY OK' if ok else 'INTEGRITY PROBLEMS FOUND')
+sys.exit(0 if ok else 1)

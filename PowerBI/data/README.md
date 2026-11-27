@@ -5,14 +5,16 @@ the semantic model at `../Report.SemanticModel` imports these files.
 
 | File | Grain |
 |------|-------|
-| Skoler.csv | one row per school (lat/long for the map) |
+| Skoler.csv | one row per grunnskole (lat/long + disambiguated navn_unik) |
 | Kommuner.csv | Oslo + Akershus municipalities with centroids |
-| Dato.csv | school years 2020-21 .. 2025-26 |
-| Fag.csv | grade subjects + national-test subjects |
+| Dato.csv | school years 2020-21 .. 2026-27 |
+| Fag.csv | grade subjects + national-test subjects (+ fag_gruppe) |
 | Sporsmal.csv | curated Elevundersøkelsen questions |
 | Karakterer.csv | school x year x gradetype x subject (snittkarakter) |
 | Grunnskolepoeng.csv | school x year (grunnskolepoeng) |
-| NasjonaleProver.csv | school x year x subject x trinn (score, mastery) |
-| Elevtall.csv | school x year (number of students) |
-| Mobbetall.csv | mobbing questions + composite (andel_mobbet) |
-| Trivselstall.csv | wellbeing composite + question (score, andel_svar1-5) |
+| NasjonaleProver.csv | school x year x subject x trinn (score, usikkerhet, 5.trinn mestringsnivå 1-3) |
+| Elevtall.csv | school x year (elevtall, spesialundervisning, forsterket norsk) |
+| Ansatte.csv | school x year (lærere, lærerårsverk, assistentårsverk) |
+| Kompetanse.csv | school x year (godkjent lærerkompetanse %, lærertetthet per trinngruppe) |
+| Mobbetall.csv | mobbing questions + composite (andel_mobbet, antall_mobbet) |
+| Trivselstall.csv | wellbeing composite + question (score, andel_svar1-5, antall_besvart) |

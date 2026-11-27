@@ -12,3 +12,4 @@
 
 pandas>=2.0
 pyarrow>=14.0
+jsonschema>=4.0

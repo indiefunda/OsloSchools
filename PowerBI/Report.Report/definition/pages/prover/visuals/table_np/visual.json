@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
   "name": "table_np",
   "position": {
-    "x": 280,
-    "y": 568,
-    "z": 9000,
-    "height": 400,
-    "width": 1624,
-    "tabOrder": 9000
+    "x": 284,
+    "y": 624,
+    "z": 1000,
+    "width": 1620,
+    "height": 440,
+    "tabOrder": 0
   },
   "visual": {
     "visualType": "tableEx",
@@ -23,12 +23,12 @@
                       "Entity": "Skoler"
                     }
                   },
-                  "Property": "navn"
+                  "Property": "navn_unik"
                 }
               },
-              "queryRef": "Skoler.navn",
-              "nativeQueryRef": "navn",
-              "displayName": "navn"
+              "queryRef": "Skoler.navn_unik",
+              "nativeQueryRef": "Skole",
+              "displayName": "Skole"
             },
             {
               "field": {
@@ -42,8 +42,8 @@
                 }
               },
               "queryRef": "Skoler.kommunenavn",
-              "nativeQueryRef": "kommunenavn",
-              "displayName": "kommunenavn"
+              "nativeQueryRef": "Kommune",
+              "displayName": "Kommune"
             },
             {
               "field": {
@@ -57,8 +57,8 @@
                 }
               },
               "queryRef": "NasjonaleProver.trinn",
-              "nativeQueryRef": "trinn",
-              "displayName": "trinn"
+              "nativeQueryRef": "Trinn",
+              "displayName": "Trinn"
             },
             {
               "field": {
@@ -72,9 +72,73 @@
                 }
               },
               "queryRef": "MeasuresArchive.Snitt nasjonal prøve",
-              "nativeQueryRef": "Snitt nasjonal prøve",
-              "displayName": "Snitt nasjonal prøve",
+              "nativeQueryRef": "Skalapoeng",
+              "displayName": "Skalapoeng",
               "format": "0.0"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MeasuresArchive"
+                    }
+                  },
+                  "Property": "Usikkerhet (± poeng)"
+                }
+              },
+              "queryRef": "MeasuresArchive.Usikkerhet (± poeng)",
+              "nativeQueryRef": "Usikkerhet",
+              "displayName": "Usikkerhet",
+              "format": "\"±\"0.0"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MeasuresArchive"
+                    }
+                  },
+                  "Property": "Mestringsnivå 1 % (lavest)"
+                }
+              },
+              "queryRef": "MeasuresArchive.Mestringsnivå 1 % (lavest)",
+              "nativeQueryRef": "Nivå 1 (5. tr.)",
+              "displayName": "Nivå 1 (5. tr.)",
+              "format": "0.0%"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MeasuresArchive"
+                    }
+                  },
+                  "Property": "Mestringsnivå 2 % (middels)"
+                }
+              },
+              "queryRef": "MeasuresArchive.Mestringsnivå 2 % (middels)",
+              "nativeQueryRef": "Nivå 2 (5. tr.)",
+              "displayName": "Nivå 2 (5. tr.)",
+              "format": "0.0%"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MeasuresArchive"
+                    }
+                  },
+                  "Property": "Mestringsnivå 3 % (høyest)"
+                }
+              },
+              "queryRef": "MeasuresArchive.Mestringsnivå 3 % (høyest)",
+              "nativeQueryRef": "Nivå 3 (5. tr.)",
+              "displayName": "Nivå 3 (5. tr.)",
+              "format": "0.0%"
             }
           ]
         }
@@ -97,7 +161,115 @@
         ]
       }
     },
+    "drillFilterOtherVisuals": true,
     "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#E2E8F0'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#0F172A'"
+                    }
+                  }
+                }
+              }
+            },
+            "position": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Outer'"
+                }
+              }
+            },
+            "preset": {
+              "expr": {
+                "Literal": {
+                  "Value": "'BottomRight'"
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "90L"
+                }
+              }
+            }
+          }
+        }
+      ],
       "title": [
         {
           "properties": {
@@ -111,21 +283,83 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Skoler – valgt prøve'"
+                  "Value": "'Resultater per skole og trinn (inkl. usikkerhetsintervall)'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#0F172A'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Segoe UI Semibold'"
                 }
               }
             },
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "12D"
+                  "Value": "11D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Små skoler har større usikkerhet (± poeng) – bør alltid vurderes sammen med skalapoeng'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#475569'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Segoe UI'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
                 }
               }
             }
           }
         }
       ]
-    },
-    "drillFilterOtherVisuals": true
+    }
   }
 }

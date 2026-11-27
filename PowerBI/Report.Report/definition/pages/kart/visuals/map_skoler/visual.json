@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
   "name": "map_skoler",
   "position": {
-    "x": 280.5369965657196,
-    "y": 177.26238793987778,
-    "z": 2000,
-    "height": 863.1907586637527,
-    "width": 1159.1418759198964,
-    "tabOrder": 2000
+    "x": 284,
+    "y": 212,
+    "z": 1000,
+    "width": 1080,
+    "height": 852,
+    "tabOrder": 0
   },
   "visual": {
     "visualType": "map",
@@ -23,13 +23,79 @@
                       "Entity": "Skoler"
                     }
                   },
-                  "Property": "navn"
+                  "Property": "navn_unik"
                 }
               },
-              "queryRef": "Skoler.navn",
-              "nativeQueryRef": "navn",
-              "active": true,
-              "displayName": "navn"
+              "queryRef": "Skoler.navn_unik",
+              "nativeQueryRef": "Skole",
+              "displayName": "Skole",
+              "active": true
+            }
+          ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Skoler"
+                    }
+                  },
+                  "Property": "skolekategori"
+                }
+              },
+              "queryRef": "Skoler.skolekategori",
+              "nativeQueryRef": "Skolenivå",
+              "displayName": "Skolenivå",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Skoler"
+                        }
+                      },
+                      "Property": "latitude"
+                    }
+                  },
+                  "Function": 1
+                }
+              },
+              "queryRef": "Avg(Skoler.latitude)",
+              "nativeQueryRef": "latitude"
+            }
+          ]
+        },
+        "X": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Skoler"
+                        }
+                      },
+                      "Property": "longitude"
+                    }
+                  },
+                  "Function": 1
+                }
+              },
+              "queryRef": "Avg(Skoler.longitude)",
+              "nativeQueryRef": "longitude"
             }
           ]
         },
@@ -63,13 +129,77 @@
                       "Entity": "MeasuresArchive"
                     }
                   },
+                  "Property": "Akademisk indeks"
+                }
+              },
+              "queryRef": "MeasuresArchive.Akademisk indeks",
+              "nativeQueryRef": "Akademisk indeks*",
+              "displayName": "Akademisk indeks*",
+              "format": "0.0"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MeasuresArchive"
+                    }
+                  },
                   "Property": "Snitt karakter"
                 }
               },
               "queryRef": "MeasuresArchive.Snitt karakter",
-              "nativeQueryRef": "Snitt karakter",
-              "displayName": "Snitt karakter",
-              "format": "0.0"
+              "nativeQueryRef": "Standpunkt",
+              "displayName": "Standpunkt",
+              "format": "0.00"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MeasuresArchive"
+                    }
+                  },
+                  "Property": "Trivsel (snitt)"
+                }
+              },
+              "queryRef": "MeasuresArchive.Trivsel (snitt)",
+              "nativeQueryRef": "Trivsel",
+              "displayName": "Trivsel",
+              "format": "0.00"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MeasuresArchive"
+                    }
+                  },
+                  "Property": "Andel mobbet (sammensatt)"
+                }
+              },
+              "queryRef": "MeasuresArchive.Andel mobbet (sammensatt)",
+              "nativeQueryRef": "Mobbing",
+              "displayName": "Mobbing",
+              "format": "0.0%"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MeasuresArchive"
+                    }
+                  },
+                  "Property": "Godkjent lærerkompetanse %"
+                }
+              },
+              "queryRef": "MeasuresArchive.Godkjent lærerkompetanse %",
+              "nativeQueryRef": "Kompetanse",
+              "displayName": "Kompetanse",
+              "format": "0.0%"
             },
             {
               "field": {
@@ -83,99 +213,123 @@
                 }
               },
               "queryRef": "MeasuresArchive.Antall elever",
-              "nativeQueryRef": "Antall elever",
-              "displayName": "Antall elever",
+              "nativeQueryRef": "Elever",
+              "displayName": "Elever",
               "format": "#,##0"
-            }
-          ]
-        },
-        "X": {
-          "projections": [
-            {
-              "field": {
-                "Aggregation": {
-                  "Expression": {
-                    "Column": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "Skoler"
-                        }
-                      },
-                      "Property": "longitude"
-                    }
-                  },
-                  "Function": 1
-                }
-              },
-              "queryRef": "Avg(Skoler.longitude)",
-              "nativeQueryRef": "Gjennomsnitt på longitude"
-            }
-          ]
-        },
-        "Y": {
-          "projections": [
-            {
-              "field": {
-                "Aggregation": {
-                  "Expression": {
-                    "Column": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "Skoler"
-                        }
-                      },
-                      "Property": "latitude"
-                    }
-                  },
-                  "Function": 1
-                }
-              },
-              "queryRef": "Avg(Skoler.latitude)",
-              "nativeQueryRef": "Gjennomsnitt på latitude"
-            }
-          ]
-        },
-        "lat": {
-          "projections": [
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Skoler"
-                    }
-                  },
-                  "Property": "latitude"
-                }
-              },
-              "queryRef": "Skoler.latitude",
-              "nativeQueryRef": "latitude",
-              "displayName": "latitude"
-            }
-          ]
-        },
-        "lon": {
-          "projections": [
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Skoler"
-                    }
-                  },
-                  "Property": "longitude"
-                }
-              },
-              "queryRef": "Skoler.longitude",
-              "nativeQueryRef": "longitude",
-              "displayName": "longitude"
             }
           ]
         }
       }
     },
+    "drillFilterOtherVisuals": true,
     "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#E2E8F0'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#0F172A'"
+                    }
+                  }
+                }
+              }
+            },
+            "position": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Outer'"
+                }
+              }
+            },
+            "preset": {
+              "expr": {
+                "Literal": {
+                  "Value": "'BottomRight'"
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "90L"
+                }
+              }
+            }
+          }
+        }
+      ],
       "title": [
         {
           "properties": {
@@ -189,40 +343,32 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Skolekart - Oslo og Akershus'"
+                  "Value": "'Skolekart — Oslo og Akershus'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#0F172A'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Segoe UI Semibold'"
                 }
               }
             },
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "12D"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "visualTooltip": [
-        {
-          "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "visualHeader": [
-        {
-          "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
+                  "Value": "11D"
                 }
               }
             }
@@ -235,7 +381,39 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Klikk på en boble for å kryssfiltrere skolen · Hover viser alle nøkkeltall'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#475569'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Segoe UI'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
                 }
               }
             }
@@ -243,132 +421,27 @@
         }
       ]
     },
-    "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "0717c9db0a7aecafb855",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Skoler"
+    "objects": {
+      "legend": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
               }
             },
-            "Property": "navn"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "9574e1b96086cdd13200",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Skoler"
+            "position": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Top'"
+                }
               }
-            },
-            "Property": "Boblestørrelse"
+            }
           }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "8edfeb8f45c8c5e6d817",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Karakterer"
-              }
-            },
-            "Property": "Snitt karakter"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "794bb1737afb6c7ad7fe",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Elevtall"
-              }
-            },
-            "Property": "Antall elever"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "2e2940f28fcb3644a0a0",
-        "field": {
-          "Aggregation": {
-            "Expression": {
-              "Column": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "Skoler"
-                  }
-                },
-                "Property": "longitude"
-              }
-            },
-            "Function": 1
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "987d718e28d06cca5e25",
-        "field": {
-          "Aggregation": {
-            "Expression": {
-              "Column": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "Skoler"
-                  }
-                },
-                "Property": "latitude"
-              }
-            },
-            "Function": 1
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "07b185ae6d8108d55ab0",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Skoler"
-              }
-            },
-            "Property": "latitude"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "0f31bcd0f8c76b9237c0",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Skoler"
-              }
-            },
-            "Property": "longitude"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
+        }
+      ]
+    }
   }
 }

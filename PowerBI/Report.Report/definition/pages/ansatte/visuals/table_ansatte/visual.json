@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
   "name": "table_ansatte",
   "position": {
-    "x": 280,
-    "y": 568,
-    "z": 10000,
-    "height": 400,
-    "width": 1624,
-    "tabOrder": 10000
+    "x": 284,
+    "y": 624,
+    "z": 1000,
+    "width": 1620,
+    "height": 440,
+    "tabOrder": 0
   },
   "visual": {
     "visualType": "tableEx",
@@ -23,12 +23,12 @@
                       "Entity": "Skoler"
                     }
                   },
-                  "Property": "navn"
+                  "Property": "navn_unik"
                 }
               },
-              "queryRef": "Skoler.navn",
-              "nativeQueryRef": "navn",
-              "displayName": "navn"
+              "queryRef": "Skoler.navn_unik",
+              "nativeQueryRef": "Skole",
+              "displayName": "Skole"
             },
             {
               "field": {
@@ -42,8 +42,8 @@
                 }
               },
               "queryRef": "Skoler.kommunenavn",
-              "nativeQueryRef": "kommunenavn",
-              "displayName": "kommunenavn"
+              "nativeQueryRef": "Kommune",
+              "displayName": "Kommune"
             },
             {
               "field": {
@@ -57,8 +57,8 @@
                 }
               },
               "queryRef": "Skoler.skolekategori",
-              "nativeQueryRef": "skolekategori",
-              "displayName": "skolekategori"
+              "nativeQueryRef": "Skolenivå",
+              "displayName": "Skolenivå"
             },
             {
               "field": {
@@ -72,8 +72,8 @@
                 }
               },
               "queryRef": "MeasuresArchive.Antall elever",
-              "nativeQueryRef": "Antall elever",
-              "displayName": "Antall elever",
+              "nativeQueryRef": "Elever",
+              "displayName": "Elever",
               "format": "#,##0"
             },
             {
@@ -88,8 +88,8 @@
                 }
               },
               "queryRef": "MeasuresArchive.Lærere per 100 elever",
-              "nativeQueryRef": "Lærere per 100 elever",
-              "displayName": "Lærere per 100 elever",
+              "nativeQueryRef": "Lærere / 100",
+              "displayName": "Lærere / 100",
               "format": "0.0"
             },
             {
@@ -104,8 +104,8 @@
                 }
               },
               "queryRef": "MeasuresArchive.Assistenter per 100 elever",
-              "nativeQueryRef": "Assistenter per 100 elever",
-              "displayName": "Assistenter per 100 elever",
+              "nativeQueryRef": "Assistenter / 100",
+              "displayName": "Assistenter / 100",
               "format": "0.0"
             },
             {
@@ -120,8 +120,24 @@
                 }
               },
               "queryRef": "MeasuresArchive.Assistentårsverk per 100 lærerårsverk",
-              "nativeQueryRef": "Assistentårsverk per 100 lærerårsverk",
-              "displayName": "Assistentårsverk per 100 lærerårsverk",
+              "nativeQueryRef": "Ass. per 100 lær.",
+              "displayName": "Ass. per 100 lær.",
+              "format": "0.0"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MeasuresArchive"
+                    }
+                  },
+                  "Property": "Elever per lærerårsverk"
+                }
+              },
+              "queryRef": "MeasuresArchive.Elever per lærerårsverk",
+              "nativeQueryRef": "Elever / underv.årsv.",
+              "displayName": "Elever / underv.årsv.",
               "format": "0.0"
             }
           ]
@@ -145,7 +161,115 @@
         ]
       }
     },
+    "drillFilterOtherVisuals": true,
     "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#E2E8F0'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#0F172A'"
+                    }
+                  }
+                }
+              }
+            },
+            "position": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Outer'"
+                }
+              }
+            },
+            "preset": {
+              "expr": {
+                "Literal": {
+                  "Value": "'BottomRight'"
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "90L"
+                }
+              }
+            }
+          }
+        }
+      ],
       "title": [
         {
           "properties": {
@@ -159,21 +283,83 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Skoler – bemanning per 100 elever'"
+                  "Value": "'Bemanning per skole (sortert etter assistenttetthet)'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#0F172A'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Segoe UI Semibold'"
                 }
               }
             },
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "12D"
+                  "Value": "11D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Høy assistenttetthet sammenfaller ofte med spesialskoler eller høyt tilretteleggingsbehov'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#475569'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Segoe UI'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
                 }
               }
             }
           }
         }
       ]
-    },
-    "drillFilterOtherVisuals": true
+    }
   }
 }

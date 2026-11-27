@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
   "name": "table_oversikt",
   "position": {
-    "x": 280,
-    "y": 152,
-    "z": 9000,
-    "height": 700,
-    "width": 1624,
-    "tabOrder": 9000
+    "x": 284,
+    "y": 624,
+    "z": 1000,
+    "width": 1620,
+    "height": 376,
+    "tabOrder": 0
   },
   "visual": {
     "visualType": "tableEx",
@@ -23,12 +23,12 @@
                       "Entity": "Skoler"
                     }
                   },
-                  "Property": "navn"
+                  "Property": "navn_unik"
                 }
               },
-              "queryRef": "Skoler.navn",
-              "nativeQueryRef": "navn",
-              "displayName": "navn"
+              "queryRef": "Skoler.navn_unik",
+              "nativeQueryRef": "Skole",
+              "displayName": "Skole"
             },
             {
               "field": {
@@ -42,8 +42,8 @@
                 }
               },
               "queryRef": "Skoler.kommunenavn",
-              "nativeQueryRef": "kommunenavn",
-              "displayName": "kommunenavn"
+              "nativeQueryRef": "Kommune",
+              "displayName": "Kommune"
             },
             {
               "field": {
@@ -57,8 +57,8 @@
                 }
               },
               "queryRef": "Skoler.skolekategori",
-              "nativeQueryRef": "skolekategori",
-              "displayName": "skolekategori"
+              "nativeQueryRef": "Skolenivå",
+              "displayName": "Skolenivå"
             },
             {
               "field": {
@@ -84,13 +84,13 @@
                       "Entity": "MeasuresArchive"
                     }
                   },
-                  "Property": "Indeks barnetrinn"
+                  "Property": "Avvik fra snitt (indeks)"
                 }
               },
-              "queryRef": "MeasuresArchive.Indeks barnetrinn",
-              "nativeQueryRef": "Indeks barnetrinn",
-              "displayName": "Indeks barnetrinn",
-              "format": "0.0"
+              "queryRef": "MeasuresArchive.Avvik fra snitt (indeks)",
+              "nativeQueryRef": "Avvik snitt",
+              "displayName": "Avvik snitt",
+              "format": "+0.0;-0.0;0.0"
             },
             {
               "field": {
@@ -100,13 +100,61 @@
                       "Entity": "MeasuresArchive"
                     }
                   },
-                  "Property": "Indeks ungdomstrinn"
+                  "Property": "Snitt karakter"
                 }
               },
-              "queryRef": "MeasuresArchive.Indeks ungdomstrinn",
-              "nativeQueryRef": "Indeks ungdomstrinn",
-              "displayName": "Indeks ungdomstrinn",
-              "format": "0.0"
+              "queryRef": "MeasuresArchive.Snitt karakter",
+              "nativeQueryRef": "Standpunkt",
+              "displayName": "Standpunkt",
+              "format": "0.00"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MeasuresArchive"
+                    }
+                  },
+                  "Property": "Trivsel (snitt)"
+                }
+              },
+              "queryRef": "MeasuresArchive.Trivsel (snitt)",
+              "nativeQueryRef": "Trivsel",
+              "displayName": "Trivsel",
+              "format": "0.00"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MeasuresArchive"
+                    }
+                  },
+                  "Property": "Andel mobbet (sammensatt)"
+                }
+              },
+              "queryRef": "MeasuresArchive.Andel mobbet (sammensatt)",
+              "nativeQueryRef": "Mobbing",
+              "displayName": "Mobbing",
+              "format": "0.0%"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MeasuresArchive"
+                    }
+                  },
+                  "Property": "Godkjent lærerkompetanse %"
+                }
+              },
+              "queryRef": "MeasuresArchive.Godkjent lærerkompetanse %",
+              "nativeQueryRef": "Kompetanse",
+              "displayName": "Kompetanse",
+              "format": "0.0%"
             },
             {
               "field": {
@@ -120,41 +168,9 @@
                 }
               },
               "queryRef": "MeasuresArchive.Antall elever",
-              "nativeQueryRef": "Antall elever",
-              "displayName": "Antall elever",
+              "nativeQueryRef": "Elever",
+              "displayName": "Elever",
               "format": "#,##0"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "MeasuresArchive"
-                    }
-                  },
-                  "Property": "Lærerårsverk"
-                }
-              },
-              "queryRef": "MeasuresArchive.Lærerårsverk",
-              "nativeQueryRef": "Lærerårsverk",
-              "displayName": "Lærerårsverk",
-              "format": "#,##0.0"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "MeasuresArchive"
-                    }
-                  },
-                  "Property": "Elever per lærerårsverk"
-                }
-              },
-              "queryRef": "MeasuresArchive.Elever per lærerårsverk",
-              "nativeQueryRef": "Elever per lærerårsverk",
-              "displayName": "Elever per lærerårsverk",
-              "format": "0.0"
             }
           ]
         }
@@ -177,14 +193,214 @@
         ]
       }
     },
+    "drillFilterOtherVisuals": true,
     "visualContainerObjects": {
-      "visualTooltip": [
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#E2E8F0'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#0F172A'"
+                    }
+                  }
+                }
+              }
+            },
+            "position": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Outer'"
+                }
+              }
+            },
+            "preset": {
+              "expr": {
+                "Literal": {
+                  "Value": "'BottomRight'"
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "90L"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Skoleoversikt – nøkkeltall på tvers av dimensjoner'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#0F172A'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Segoe UI Semibold'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Hold musepekeren over tabellen for forklaring av Akademisk indeks*'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#475569'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Segoe UI'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "objects": {
+      "tooltip": [
         {
           "properties": {
             "type": {
               "expr": {
                 "Literal": {
-                  "Value": "'ReportPage'"
+                  "Value": "'Page'"
                 }
               }
             },
@@ -198,7 +414,6 @@
           }
         }
       ]
-    },
-    "drillFilterOtherVisuals": true
+    }
   }
 }
