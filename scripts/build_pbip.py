@@ -1167,11 +1167,13 @@ def visual(name, vtype, x, y, w, h, query_state, sort_desc=None, sort_asc=None,
     if objects:
         vis["objects"] = objects
     if tooltip_page:
-        # Report-page tooltips are a *container* setting, and card/tableEx visuals
-        # default visualTooltip.show to FALSE in Power BI Desktop unless turned on.
+        # Report-page tooltips are a *container* setting. In Power BI Desktop's schema
+        # (reportThemeSchema), type='Canvas' is the internal enum for "Report page"
+        # (NOT 'ReportPage' — Desktop rejects 'ReportPage' and falls back to 'Default').
+        # Card and tableEx visuals also default visualTooltip.show to FALSE unless turned on.
         vis["visualContainerObjects"]["visualTooltip"] = [{"properties": {
             "show": lit("true"),
-            "type": lit("'ReportPage'"),
+            "type": lit("'Canvas'"),
             "section": lit(f"'{tooltip_page}'"),
         }}]
     return {
@@ -2424,6 +2426,9 @@ def disk_semantic_and_layout_checks(strict_layout_pages=None, warnings=None):
                     show_val = props.get("show", {}).get("expr", {}).get("Literal", {}).get("Value")
                     if show_val != "true":
                         errors.append(f"{loc}: visualTooltip missing show=true (Desktop defaults card/table tooltips to OFF)")
+                    type_val = props.get("type", {}).get("expr", {}).get("Literal", {}).get("Value")
+                    if type_val != "'Canvas'":
+                        errors.append(f"{loc}: visualTooltip.type must be 'Canvas' for Report page tooltips (got {type_val!r}; Desktop ignores 'ReportPage' and falls back to Default)")
             pos = vj.get("position", {})
             boxes.append((vd.name, pos["x"], pos["y"],
                           pos["x"] + pos["width"], pos["y"] + pos["height"]))
