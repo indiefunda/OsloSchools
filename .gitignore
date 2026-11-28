@@ -18,6 +18,9 @@ bronze/nasjonale_prover/*.csv
 **/.pbi/unappliedChanges.json
 PowerBI/.backup/
 
+# Local presentation / interview notes (keep out of public repo)
+docs/statped_demo.md
+
 # OS
 .DS_Store
 Thumbs.db

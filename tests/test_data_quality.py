@@ -271,8 +271,11 @@ class TestPipelineAndApp(unittest.TestCase):
                 self.assertIn("progress_pct", st)
             with urllib.request.urlopen(f"http://127.0.0.1:{port}/api/summary", timeout=5) as r:
                 sm = json.loads(r.read().decode("utf-8"))
-                self.assertEqual(sm["schools"], 455)
-                self.assertEqual(sm["municipalities"], 22)
+                expected_schools = len(pd.read_csv(CSV_DIR / "Skoler.csv"))
+                expected_munis = len(pd.read_csv(CSV_DIR / "Kommuner.csv"))
+                self.assertEqual(sm["schools"], expected_schools)
+                self.assertGreaterEqual(sm["schools"], 450)
+                self.assertEqual(sm["municipalities"], expected_munis)
                 self.assertEqual(sm["report_pages"], 10)
         finally:
             srv.shutdown()
@@ -317,6 +320,30 @@ class TestPipelineAndApp(unittest.TestCase):
                 self.assertEqual(res.returncode, 0, f"JS syntax error in app.PAGE:\n{res.stderr}")
             finally:
                 Path(tf_path).unlink(missing_ok=True)
+
+    def test_nsr_non_paginated_terminates_cleanly(self):
+        """Regression guard: NSR returns >1000 items on page 1 and ignores sidenummer; must NOT infinite-loop."""
+        from unittest.mock import patch
+        import build_skole_fylke_mapping as m
+
+        fake_units = [
+            {"ErSkole": True, "Organisasjonsnummer": str(900000000 + i),
+             "Navn": f"Skole {i}", "Fylkesnummer": "03", "Kommunenummer": "0301",
+             "ErGrunnskole": True}
+            for i in range(1500)
+        ]
+        calls = []
+
+        def fake_fetch(url, timeout=60):
+            calls.append(url)
+            if len(calls) > 2:
+                raise AssertionError("Infinite pagination loop detected!")
+            return {"EnhetListe": fake_units}
+
+        with patch.object(m, "fetch_json", side_effect=fake_fetch):
+            out = m.get_nsr_all_units(["03"])
+        self.assertEqual(len(calls), 1)
+        self.assertEqual(len(out), 1500)
 
 
 if __name__ == "__main__":

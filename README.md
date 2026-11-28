@@ -26,7 +26,7 @@ Double-click **`start.bat`** (Windows) or run `python app.py` (cross-platform).
    - If you move the repository folder, update `DataFolder` under *Transformer data → Rediger parametere* (or run `python scripts/build_pbip.py --data-dir "<path>"`).
 3. Save as **`PowerBI/Report.pbix`** when you want a single shareable file. Local-only Desktop caches (`.pbi/cache.abf`, `.pbi/localSettings.json`) are gitignored automatically.
 
-For a Norwegian walkthrough and presentation guide, see [`docs/statped_demo.md`](docs/statped_demo.md). For full table, column, and DAX measure definitions, see [`docs/data_dictionary.md`](docs/data_dictionary.md).
+For full table, column, and DAX measure definitions, see [`docs/data_dictionary.md`](docs/data_dictionary.md).
 
 ---
 
@@ -104,8 +104,8 @@ All sources are open Norwegian public datasets requiring no API keys.
 ### 4. SSB Klass — Official Geography Reference
 - **Base URL:** `https://data.ssb.no/api/klass/v1`
 - **Endpoints used:**
-  - `GET /classifications/104/codesAt?date={YYYY-MM-DD}` — official Norwegian county codes (*fylker*)
-  - `GET /classifications/131/codesAt?date={YYYY-MM-DD}` — official Norwegian municipality codes (*kommuner*)
+  - `GET /classifications/104/codes?from=2024-01-01` — official Norwegian county codes (*fylker*)
+  - `GET /classifications/131/codes?from=2024-01-01` — official Norwegian municipality codes (*kommuner*)
 - **What we extract:** Standardized county and municipality reference tables used to normalize historical Viken codes (`30xx`) to current Akershus (`32xx`) and Oslo (`0301`).
 
 ---
@@ -158,8 +158,7 @@ OsloSchools/
 ├── app.py                     # Local updater web UI + live console streamer (port 8785)
 ├── requirements.txt           # pandas, pyarrow, jsonschema
 ├── docs/
-│   ├── data_dictionary.md     # Table, column, relationship, and DAX documentation
-│   └── statped_demo.md        # Norwegian presentation & demo guide
+│   └── data_dictionary.md     # Table, column, relationship, and DAX documentation
 ├── PowerBI/
 │   ├── Report.pbip            # Power BI Project entry point (TMDL + PBIR)
 │   ├── Report.pbix            # Saved single-file Power BI bundle

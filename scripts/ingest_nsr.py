@@ -52,11 +52,13 @@ def fetch_all_schools(fylker: list[str]) -> list[dict]:
         while True:
             data = fetch_json(f"/v4/enheter/fylke/{fylke}", {"antallperside": PAGE_SIZE, "sidenummer": sidenummer})
             enheter = data.get("EnhetListe", [])
+            added = 0
             for enhet in enheter:
                 if enhet.get("ErSkole") and enhet.get("Organisasjonsnummer") not in seen:
                     seen.add(enhet.get("Organisasjonsnummer"))
                     schools.append(enhet)
-            if len(enheter) < PAGE_SIZE:
+                    added += 1
+            if not enheter or len(enheter) != PAGE_SIZE or added == 0:
                 break
             sidenummer += 1
             time.sleep(0.3)  # be polite to the API

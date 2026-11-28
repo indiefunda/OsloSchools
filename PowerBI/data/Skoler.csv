@@ -23,7 +23,7 @@ school_key,navn,navn_unik,skoletype,skolekategori,fylkesnavn,kommunekode,kommune
 996639924,Den Norske skolen i Kenya,Den Norske skolen i Kenya,Grunnskole,Barneskole 1-7,Oslo,0301,Oslo,Sinsenveien 25,0572,OSLO,59.93109,10.78537,,13,skole
 879128072,Disen skole,Disen skole,Grunnskole,Barneskole 1-7,Oslo,0301,Oslo,Kjelsåsveien 49,0488,OSLO,59.94842,10.79451,498,65,skole
 974589745,Ekeberg skole,Ekeberg skole,Grunnskole,Barneskole 1-7,Oslo,0301,Oslo,Stamhusveien 79,1181,OSLO,59.8954,10.785,825,104,skole
-974590530,Ellingsrud skole,Ellingsrud skole,Grunnskole,Ungdomsskole 8-10,Oslo,0301,Oslo,Karolinerveien 7,1061,OSLO,59.921816,10.782747,280,43,kommune-sentroid
+974590530,Ellingsrud skole,Ellingsrud skole,Grunnskole,Ungdomsskole 8-10,Oslo,0301,Oslo,Karolinerveien 7,1061,OSLO,59.921861,10.782853,280,43,kommune-sentroid
 974589753,Ellingsrudåsen skole,Ellingsrudåsen skole,Grunnskole,Barneskole 1-7,Oslo,0301,Oslo,Bredtvetveien 2,0950,OSLO,59.94606,10.86177,394,97,skole
 979127642,Engebråten skole,Engebråten skole,Grunnskole,Ungdomsskole 8-10,Oslo,0301,Oslo,Kapellveien 120,0493,OSLO,59.95975,10.77551,619,96,skole
 913511204,Fagerborg skole,Fagerborg skole,Grunnskole,Ungdomsskole 8-10,Oslo,0301,Oslo,Pilestredet 109,0358,OSLO,59.93352,10.73094,416,60,skole
@@ -39,7 +39,7 @@ school_key,navn,navn_unik,skoletype,skolekategori,fylkesnavn,kommunekode,kommune
 979125917,Groruddalen skole,Groruddalen skole,Grunnskole,Ungdomsskole 8-10,Oslo,0301,Oslo,Vestbyveien 13,0976,OSLO,59.95512,10.88881,295,68,skole
 874589802,Grünerløkka skole,Grünerløkka skole,Grunnskole,Barneskole 1-7,Oslo,0301,Oslo,Toftes gate 44,0556,OSLO,59.92639,10.76166,538,74,skole
 974590417,Hallagerbakken skole,Hallagerbakken skole,Grunnskole,Barneskole 1-7,Oslo,0301,Oslo,Hallagerbakken 104,1256,OSLO,59.84106,10.79135,321,67,skole
-931451219,Hans Nielsen Hauge grunnskole Oslo,Hans Nielsen Hauge grunnskole Oslo,Grunnskole,Barneskole 1-7,Oslo,0301,Oslo,Vettaliveien 5H,0781,OSLO,59.921816,10.782747,19,10,kommune-sentroid
+931451219,Hans Nielsen Hauge grunnskole Oslo,Hans Nielsen Hauge grunnskole Oslo,Grunnskole,Barneskole 1-7,Oslo,0301,Oslo,Vettaliveien 5H,0781,OSLO,59.921861,10.782853,19,10,kommune-sentroid
 974589818,Hasle skole,Hasle skole,Grunnskole,Barneskole 1-7,Oslo,0301,Oslo,Hovinveien 48A,0576,OSLO,59.922,10.78967,757,137,skole
 874590452,Haugen skole,Haugen skole,Grunnskole,Barneskole 1-7,Oslo,0301,Oslo,Høybråtenveien 4,1055,OSLO,59.94729,10.90543,573,156,skole
 974590549,Haugenstua skole,Haugenstua skole,Grunnskole,Kombinert 1-10,Oslo,0301,Oslo,Smiuvegen 257,0981,OSLO,59.95438,10.91867,669,124,skole
@@ -77,18 +77,18 @@ school_key,navn,navn_unik,skoletype,skolekategori,fylkesnavn,kommunekode,kommune
 974590522,Lysejordet skole,Lysejordet skole,Grunnskole,Barneskole 1-7,Oslo,0301,Oslo,Vækerøveien 140,0383,OSLO,59.93711,10.63805,497,79,skole
 912033333,Løren skole,Løren skole,Grunnskole,Barneskole 1-7,Oslo,0301,Oslo,Økern torgvei 4,0580,OSLO,59.93161,10.80249,740,107,skole
 974589990,Majorstuen skole,Majorstuen skole,Grunnskole,Kombinert 1-10,Oslo,0301,Oslo,Bogstadveien 74,0366,OSLO,59.92933,10.71365,658,123,skole
-874590002,Manglerud skole,Manglerud skole,Grunnskole,Kombinert 1-10,Oslo,0301,Oslo,Plogveien 22,0681,OSLO,59.921816,10.782747,1060,183,kommune-sentroid
+874590002,Manglerud skole,Manglerud skole,Grunnskole,Kombinert 1-10,Oslo,0301,Oslo,Plogveien 22,0681,OSLO,59.921861,10.782853,1060,183,kommune-sentroid
 974590018,Maridalen skole,Maridalen skole,Grunnskole,Barneskole 1-7,Oslo,0301,Oslo,Gamle Maridalsvei 45,0890,OSLO,60.00444,10.76352,59,14,skole
 974590026,Marienlyst skole,Marienlyst skole,Grunnskole,Kombinert 1-10,Oslo,0301,Oslo,Blindernveien 12,0361,OSLO,59.93529,10.72264,971,187,skole
 974590808,Midtstuen skole,Midtstuen skole,Grunnskole,Ungdomsskole 8-10,Oslo,0301,Oslo,Einar Skjæraasens vei 21,0782,OSLO,59.96053,10.68744,531,86,skole
 998469635,Morellbakken skole,Morellbakken skole,Grunnskole,Ungdomsskole 8-10,Oslo,0301,Oslo,Morells vei 20,0487,OSLO,59.94854,10.78139,392,78,skole
 974590492,Mortensrud skole,Mortensrud skole,Grunnskole,Barneskole 1-7,Oslo,0301,Oslo,Lofsrudhøgda 195,1281,OSLO,59.8469,10.82599,366,103,skole
-974590034,Munkerud skole,Munkerud skole,Grunnskole,Barneskole 1-7,Oslo,0301,Oslo,Oberst Rodes vei 94,1165,OSLO,59.921816,10.782747,681,71,kommune-sentroid
+974590034,Munkerud skole,Munkerud skole,Grunnskole,Barneskole 1-7,Oslo,0301,Oslo,Oberst Rodes vei 94,1165,OSLO,59.921861,10.782853,681,71,kommune-sentroid
 974590042,Møllergata skole,Møllergata skole,Grunnskole,Barneskole 1-7,Oslo,0301,Oslo,Møllergata 49,0179,OSLO,59.91819,10.75041,194,5,skole
 974590476,Nedre Bekkelaget skole,Nedre Bekkelaget skole,Grunnskole,Barneskole 1-7,Oslo,0301,Oslo,Ormsundveien 2,0198,OSLO,59.88104,10.77146,176,55,skole
 979120087,Nordberg skole,Nordberg skole,Grunnskole,Ungdomsskole 8-10,Oslo,0301,Oslo,Sognsveien 210B,0860,OSLO,59.9628,10.73137,463,65,skole
 997621506,Nordpolen skole,Nordpolen skole,Grunnskole,Kombinert 1-10,Oslo,0301,Oslo,Hans Nielsen Hauges gate 1,0481,OSLO,59.93993,10.77273,614,106,skole
-974590611,Nordseter skole,Nordseter skole,Grunnskole,Kombinert 1-10,Oslo,0301,Oslo,Ekebergveien 200,1162,OSLO,59.921816,10.782747,1027,139,kommune-sentroid
+974590611,Nordseter skole,Nordseter skole,Grunnskole,Kombinert 1-10,Oslo,0301,Oslo,Ekebergveien 200,1162,OSLO,59.921861,10.782853,1027,139,kommune-sentroid
 974590069,Nordstrand skole,Nordstrand skole,Grunnskole,Barneskole 1-7,Oslo,0301,Oslo,Nordstrandveien 27,1163,OSLO,59.86078,10.79401,359,68,skole
 926000705,Nordstrand ungdomsskole,Nordstrand ungdomsskole,Grunnskole,Ungdomsskole 8-10,Oslo,0301,Oslo,Nordstrandveien 29,1163,OSLO,59.86008,10.79517,306,75,skole
 974590077,Nordtvet skole,Nordtvet skole,Grunnskole,Barneskole 1-7,Oslo,0301,Oslo,Kalbakkveien 9,0953,OSLO,59.95168,10.87261,419,131,skole
@@ -101,7 +101,7 @@ school_key,navn,navn_unik,skoletype,skolekategori,fylkesnavn,kommunekode,kommune
 974589982,Refstad skole,Refstad skole,Grunnskole,Barneskole 1-7,Oslo,0301,Oslo,Økern torgvei 40,0580,OSLO,59.93758,10.80646,606,96,skole
 974590824,Ris skole,Ris skole,Grunnskole,Ungdomsskole 8-10,Oslo,0301,Oslo,Ris skolevei 24A,0373,OSLO,59.94617,10.70866,644,76,skole
 974590115,Rommen skole,Rommen skole,Grunnskole,Kombinert 1-10,Oslo,0301,Oslo,Karen Platous vei 31,0988,OSLO,59.96737,10.91442,428,97,skole
-974590050,Rosenholm skole,Rosenholm skole,Grunnskole,Barneskole 1-7,Oslo,0301,Oslo,Nordåsveien 160-162,1251,OSLO,59.921816,10.782747,284,65,kommune-sentroid
+974590050,Rosenholm skole,Rosenholm skole,Grunnskole,Barneskole 1-7,Oslo,0301,Oslo,Nordåsveien 160-162,1251,OSLO,59.921861,10.782853,284,65,kommune-sentroid
 974590131,Ruseløkka skole,Ruseløkka skole,Grunnskole,Kombinert 1-10,Oslo,0301,Oslo,Løkkeveien 15,0253,OSLO,59.91345,10.72564,593,82,skole
 874590142,Rustad skole,Rustad skole (Oslo),Grunnskole,Barneskole 1-7,Oslo,0301,Oslo,Paal Bergs vei 30,0692,OSLO,59.87201,10.83855,454,72,skole
 975079465,Ryenberget skole,Ryenberget skole,Grunnskole,Kombinert 1-10,Oslo,0301,Oslo,Enebakkveien 152,0680,OSLO,59.89883,10.80234,178,61,skole
@@ -137,18 +137,18 @@ school_key,navn,navn_unik,skoletype,skolekategori,fylkesnavn,kommunekode,kommune
 974590271,Tøyen skole,Tøyen skole,Grunnskole,Barneskole 1-7,Oslo,0301,Oslo,Hagegata 19,0577,OSLO,59.91492,10.7732,342,93,skole
 974590298,Tåsen skole,Tåsen skole,Grunnskole,Barneskole 1-7,Oslo,0301,Oslo,Nordbergveien 15,0875,OSLO,59.95317,10.75146,644,87,skole
 974590301,Ullevål skole,Ullevål skole,Grunnskole,Barneskole 1-7,Oslo,0301,Oslo,John Colletts allé 20,0852,OSLO,59.94216,10.73334,335,83,skole
-973626418,Ullevål Sykehus Avdeling skole,Ullevål Sykehus Avdeling skole,Grunnskole,Spesialskole,Oslo,0301,Oslo,Kirkev 166,0450,OSLO,59.921816,10.782747,,,kommune-sentroid
+973626418,Ullevål Sykehus Avdeling skole,Ullevål Sykehus Avdeling skole,Grunnskole,Spesialskole,Oslo,0301,Oslo,Kirkev 166,0450,OSLO,59.921861,10.782853,,,kommune-sentroid
 974590328,Uranienborg skole,Uranienborg skole,Grunnskole,Kombinert 1-10,Oslo,0301,Oslo,Briskebyveien 7,0259,OSLO,59.9201,10.7182,789,106,skole
 879126312,Vahl skole,Vahl skole,Grunnskole,Barneskole 1-7,Oslo,0301,Oslo,Herslebs gate 26,0561,OSLO,59.91679,10.76681,203,55,skole
 974590336,Veitvet skole,Veitvet skole,Grunnskole,Kombinert 1-10,Oslo,0301,Oslo,Veitvetveien 21,0596,OSLO,59.94205,10.85387,609,137,skole
-974590344,Vestli skole,Vestli skole,Grunnskole,Barneskole 1-7,Oslo,0301,Oslo,Vestlisvingen 184,0969,OSLO,59.921816,10.782747,628,100,kommune-sentroid
+974590344,Vestli skole,Vestli skole,Grunnskole,Barneskole 1-7,Oslo,0301,Oslo,Vestlisvingen 184,0969,OSLO,59.921861,10.782853,628,100,kommune-sentroid
 974590352,Vinderen skole,Vinderen skole,Grunnskole,Barneskole 1-7,Oslo,0301,Oslo,Haakon den godes vei 17,0373,OSLO,59.94155,10.70624,418,65,skole
 974590360,Voksen skole,Voksen skole,Grunnskole,Barneskole 1-7,Oslo,0301,Oslo,Arnebråtveien 120,0771,OSLO,59.95448,10.65284,505,90,skole
 929177525,Voldsløkka skole,Voldsløkka skole,Grunnskole,Ungdomsskole 8-10,Oslo,0301,Oslo,Uelands gate 85,0462,OSLO,59.94301,10.74978,570,72,skole
 918399267,Vollebekk skole,Vollebekk skole,Grunnskole,Kombinert 1-10,Oslo,0301,Oslo,Brobekkveien 50,0598,OSLO,59.93723,10.82626,699,134,skole
 974590379,Vålerenga skole,Vålerenga skole,Grunnskole,Barneskole 1-7,Oslo,0301,Oslo,Islands gate 5,0658,OSLO,59.90701,10.78982,449,54,skole
 913946065,Wang Ung Oslo AS,Wang Ung Oslo AS,Grunnskole,Ungdomsskole 8-10,Oslo,0301,Oslo,Haslevangen 16,0579,OSLO,59.92682,10.79318,380,70,skole
-974590638,Øraker skole,Øraker skole,Grunnskole,Ungdomsskole 8-10,Oslo,0301,Oslo,Lilleakerveien 60,0284,OSLO,59.921816,10.782747,380,63,kommune-sentroid
+974590638,Øraker skole,Øraker skole,Grunnskole,Ungdomsskole 8-10,Oslo,0301,Oslo,Lilleakerveien 60,0284,OSLO,59.921861,10.782853,380,63,kommune-sentroid
 974590387,Østensjø skole,Østensjø skole,Grunnskole,Barneskole 1-7,Oslo,0301,Oslo,Østensjøveien 112,0682,OSLO,59.89976,10.83071,539,96,skole
 976207130,Østmarka skole,Østmarka skole,Grunnskole,Kombinert 1-10,Oslo,0301,Oslo,John G. Mattesons vei 13,0687,OSLO,59.89037,10.85275,84,31,skole
 974590395,Årvoll skole,Årvoll skole,Grunnskole,Kombinert 1-10,Oslo,0301,Oslo,Bård Skolemesters vei 1,0590,OSLO,59.94466,10.81419,818,130,skole

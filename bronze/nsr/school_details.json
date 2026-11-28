@@ -10266,5 +10266,22 @@
     "poststed": "DRØBAK",
     "fylke": "Akershus",
     "kommune": "Frogn"
+  },
+  {
+    "organisasjonsnummer": "938890382",
+    "navn": "Eykrin ungdomsskole",
+    "koordinat": {
+      "Lengdegrad": 10.80559,
+      "Breddegrad": 59.93128,
+      "Zoom": 12,
+      "GeoKilde": "GeoNorge"
+    },
+    "elevtall": null,
+    "antall_ansatte": null,
+    "adresse": "Økern torgvei 6",
+    "postnummer": "0580",
+    "poststed": "OSLO",
+    "fylke": "Oslo",
+    "kommune": "Oslo"
   }
 ]

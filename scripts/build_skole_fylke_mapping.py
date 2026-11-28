@@ -64,24 +64,33 @@ def fetch_json(url: str, timeout: int = 120):
 def get_nsr_all_units(fylker: list[str]) -> dict:
     """Get ALL ErSkole units (classified or not) from the NSR county lists.
 
-    Paginates through all pages (1000/page) so large counties are never
-    silently truncated. Keeps list-level county/municipality codes and school
-    flags for every ErSkole unit, so spesialskoler/ressurssentre can be
-    included when they appear in the actual data.
+    Note: NSR's `/v4/enheter/fylke/{fk}` endpoint ignores pagination parameters
+    and returns the full county list (>1,000 units) in a single response. We
+    still support paginated responses safely by stopping whenever:
+      - a page returns empty, OR
+      - a page returns a count != page_size (including > page_size), OR
+      - a page adds 0 new organisation numbers (API ignored sidenummer).
     """
     result = {}
     page_size = 1000
+    fylke_labels = {"03": "Oslo", "32": "Akershus"}
     for fk in fylker:
+        label = fylke_labels.get(fk, fk)
         page = 1
+        t0 = time.monotonic()
         while True:
+            print(f"  -> Henter NSR fylke {fk} ({label}), side {page}...", flush=True)
             data = fetch_json(
-                f"{NSR_BASE}/v4/enheter/fylke/{fk}?antallperside={page_size}&sidenummer={page}"
+                f"{NSR_BASE}/v4/enheter/fylke/{fk}?antallperside={page_size}&sidenummer={page}",
+                timeout=60,
             )
             enheter = data.get("EnhetListe", [])
+            added = 0
             for e in enheter:
-                if e.get("ErSkole") and e.get("Organisasjonsnummer") not in result:
+                org = e.get("Organisasjonsnummer")
+                if e.get("ErSkole") and org and org not in result:
                     kategorier = {c.get("Navn") for c in (e.get("Skolekategorier") or [])}
-                    result[e["Organisasjonsnummer"]] = {
+                    result[org] = {
                         "navn": e.get("Navn", ""),
                         "fylkekode_nsr": e.get("Fylkesnummer", ""),
                         "kommunekode_nsr": e.get("Kommunenummer", ""),
@@ -92,7 +101,9 @@ def get_nsr_all_units(fylker: list[str]) -> dict:
                         "er_aktiv": e.get("ErAktiv", True),
                         "er_spesialskole": "Spesialskole" in kategorier,
                     }
-            if len(enheter) < page_size:
+                    added += 1
+            print(f"     {len(enheter)} enheter mottatt (+{added} skoler) på {time.monotonic() - t0:.1f}s", flush=True)
+            if not enheter or len(enheter) != page_size or added == 0:
                 break
             page += 1
             time.sleep(0.2)
@@ -130,23 +141,36 @@ def orgs_in_bronze_data() -> set:
 
 
 def get_gamle_kommuner(eksport_id: int = 150) -> dict:
-    """Get school -> old municipality code from the Viken (30) statistikkbanken data.
+    """Get school -> old municipality code from Viken (30) 2021-23 data.
 
-    Queries every Viken-era school year in GAMLE_KOMMUNE_QUERY_YEARS and
-    merges the results, so a school only present in one of those years still
-    gets its old municipality code.
+    Viken was abolished on 1 Jan 2024, so these historical 2021-22 / 2022-23
+    codes never change. When already cached in bronze/elevundersokelsen/, read
+    them locally in milliseconds instead of waiting ~25s on the live API.
     """
     merged = {}
+    eu_dir = BRONZE_NSR.parent / "elevundersokelsen"
     for tid in GAMLE_KOMMUNE_QUERY_YEARS:
-        # Query Viken(30) school-level data for this year
+        cached = eu_dir / f"gs_mobbing_{tid}.json"
+        if cached.exists() and cached.stat().st_size > 0:
+            data = json.loads(cached.read_text(encoding="utf-8"))
+            for r in data:
+                orgnr = r.get("Organisasjonsnummer")
+                kk = r.get("Kommunekode")
+                if orgnr and kk in AKERSHUS_GAMLE_KOMMUNER and orgnr not in merged:
+                    merged[orgnr] = kk
+            print(f"  -> Viken(30) kommunekoder {tid}: lest lokalt fra {cached.name} ({len(merged)} skoler)", flush=True)
+            continue
+        t0 = time.monotonic()
+        print(f"  -> Henter Viken(30) kommunekoder for TidID {tid} fra API...", flush=True)
         url = (f"{API_BASE}/{eksport_id}/data"
                f"?filter=EnhetID(-12)_EnhetNivaa(4)_Fylkekode(30)_KjoennID(-10)_TidID({tid})"
                f"&format=0&sideNummer=1")
-        data = fetch_json(url)
+        data = fetch_json(url, timeout=60)
         for r in data:
             orgnr = r.get("Organisasjonsnummer")
             if orgnr and orgnr not in merged:
                 merged[orgnr] = r.get("Kommunekode")
+        print(f"     {len(data)} rader ({len(merged)} unike skoler) på {time.monotonic() - t0:.1f}s", flush=True)
     return merged
 
 
