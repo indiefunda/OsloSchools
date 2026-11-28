@@ -224,7 +224,7 @@ def start_pipeline(skip_ingest: bool = False) -> bool:
     return True
 
 
-PAGE = """<!doctype html>
+PAGE = r"""<!doctype html>
 <html lang="no">
 <head>
 <meta charset="utf-8">
@@ -461,11 +461,25 @@ async function poll(){
 }
 async function startRun(mode){
   if (running) return;
-  running = true; since = 0; $('term').innerHTML = ''; $('nextCard').style.display = 'none';
-  await fetch('/api/run?mode=' + encodeURIComponent(mode), {method:'POST'});
-  if (pollTimer) clearInterval(pollTimer);
-  pollTimer = setInterval(poll, 500);
-  poll();
+  running = true; since = 0;
+  $('term').innerHTML = '';
+  $('nextCard').style.display = 'none';
+  $('runFull').disabled = true; $('runLocal').disabled = true;
+  $('statusDot').style.background = 'var(--amber)';
+  $('statusText').textContent = mode === 'local' ? 'Starter lokal rebuild…' : 'Starter full oppdatering…';
+  $('progLabel').textContent = 'Starter…';
+  try {
+    const res = await fetch('/api/run?mode=' + encodeURIComponent(mode), {method:'POST'});
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    if (pollTimer) clearInterval(pollTimer);
+    pollTimer = setInterval(poll, 500);
+    poll();
+  } catch(e) {
+    running = false;
+    $('runFull').disabled = false; $('runLocal').disabled = false;
+    $('statusDot').style.background = 'var(--red)';
+    $('statusText').textContent = '❌ Kunne ikke starte oppdatering (' + e.message + ')';
+  }
 }
 function copyLog(){
   navigator.clipboard.writeText($('term').innerText).then(() => {
@@ -488,6 +502,7 @@ class Handler(BaseHTTPRequestHandler):
         self.send_response(code)
         self.send_header("Content-Type", ctype + "; charset=utf-8")
         self.send_header("Content-Length", str(len(body)))
+        self.send_header("Cache-Control", "no-store")
         self.end_headers()
         self.wfile.write(body)
 

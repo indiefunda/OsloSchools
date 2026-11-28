@@ -289,6 +289,29 @@ class TestPipelineAndApp(unittest.TestCase):
         finally:
             blocker.close()
 
+    def test_app_embedded_js_syntax(self):
+        """Regression guard: embedded <script> in app.PAGE must parse cleanly with no raw-string escape bugs."""
+        import re
+        import shutil
+        import subprocess
+        import tempfile
+        import app
+        m = re.search(r"<script>(.*)</script>", app.PAGE, re.S)
+        self.assertIsNotNone(m, "Missing <script> block in app.PAGE")
+        js = m.group(1)
+        self.assertIn(r".join('\n')", js, "app.PAGE must preserve escaped '\\n' (use raw string r\"\"\"...\"\"\")")
+        self.assertIn("async function startRun(", js)
+        node = shutil.which("node")
+        if node:
+            with tempfile.NamedTemporaryFile("w", suffix=".js", encoding="utf-8", delete=False) as tf:
+                tf.write(js)
+                tf_path = tf.name
+            try:
+                res = subprocess.run([node, "--check", tf_path], capture_output=True, text=True)
+                self.assertEqual(res.returncode, 0, f"JS syntax error in app.PAGE:\n{res.stderr}")
+            finally:
+                Path(tf_path).unlink(missing_ok=True)
+
 
 if __name__ == "__main__":
     unittest.main()
