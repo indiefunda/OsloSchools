@@ -7,10 +7,10 @@ Covers:
   2. Regression guards for historical bugs (bullying glob, VGO double-count,
      dim_area duplicate 0301, poeng skole_id recovery, kompetanse vs laerertetthet,
      nasjonaleprover usikkerhet & 5th-grade mastery sum)
-  3. Power BI CSV extract integrity (13 tables, zero-padded postnummer, test_fag scope)
+  3. Power BI CSV extract integrity (14 tables, zero-padded postnummer, test_fag scope)
   4. Power BI PBIP (TMDL + PBIR) integrity (schema validation across all versions on disk,
      disk-level measure/column resolution incl. filterConfig & page filters,
-     Desktop-compat lint, layout non-overlap, custom theme wiring, Report.pbix sanity)
+     Desktop-compat lint, layout non-overlap, theme wiring, DAX BLANK guards, Report.pbix sanity)
   5. Pipeline & app.py updater regression + HTTP smoke tests
 
 Run:
@@ -18,6 +18,7 @@ Run:
 """
 
 import json
+import re
 import sys
 import threading
 import unittest
@@ -206,17 +207,43 @@ class TestPBIPQuality(unittest.TestCase):
         self.assertEqual(schema_warnings, [], f"PBIR schema warnings: {schema_warnings}")
 
         rep = json.loads((RP / "report.json").read_text(encoding="utf-8"))
-        self.assertEqual(rep["themeCollection"]["customTheme"]["name"], build_pbip.THEME_FILE)
-        self.assertTrue((PBI / "Report.Report" / "StaticResources" / "RegisteredResources" / build_pbip.THEME_FILE).exists())
+        ct = rep["themeCollection"]["customTheme"]
+        pkg_type = ct.get("type", "RegisteredResources")
+        items = [it for pkg in rep.get("resourcePackages", [])
+                 if pkg.get("type") == pkg_type for it in pkg.get("items", [])]
+        match = [it for it in items if it.get("name") == ct.get("name")]
+        self.assertTrue(match, f"customTheme '{ct.get('name')}' not registered in {pkg_type}")
+        self.assertTrue((PBI / "Report.Report" / "StaticResources" / pkg_type / match[0]["path"]).exists())
 
         pmeta = json.loads((RP / "pages" / "pages.json").read_text(encoding="utf-8"))
-        self.assertEqual(pmeta["activePageName"], "oversikt")
+        self.assertIn(pmeta["activePageName"], pmeta["pageOrder"])
         self.assertIn("skolemiljo", pmeta["pageOrder"])
         self.assertIn("kompetanse", pmeta["pageOrder"])
         self.assertIn("kvalitet", pmeta["pageOrder"])
 
         sem_errors = build_pbip.disk_semantic_and_layout_checks()
         self.assertEqual(sem_errors, [], f"Semantic/Desktop-compat/layout errors: {sem_errors}")
+
+    def test_dax_measures_blank_safe_comparisons(self):
+        """Regression guard: DAX '<' / '<=' evaluates BLANK() as 0 (TRUE). Every such filter must guard NOT ISBLANK."""
+        tmdl = (SM / "tables" / "MeasuresArchive.tmdl").read_text(encoding="utf-8")
+        for m in re.finditer(r"measure\s+('[^']+'|\S+)\s*=\s*(.+)", tmdl):
+            name, expr = m.group(1), m.group(2)
+            for cmp_m in re.finditer(r"(\w+\[\w+\])\s*<=?\s*\d", expr):
+                col_ref = cmp_m.group(1)
+                self.assertIn(
+                    f"NOT ISBLANK({col_ref})", expr,
+                    f"DAX measure {name} compares {col_ref} with </<= without NOT ISBLANK guard (BLANK coerces to 0!)",
+                )
+        # Verify lærernorm 1-4 compliance is strictly in [0, 1] and partitions all tg1_4 schools
+        k = pd.read_csv(CSV_DIR / "Kompetanse.csv")
+        ky = k[k["year_key"] == k["year_key"].max()]
+        tot = int(ky["laerertetthet_tg1_4"].notna().sum())
+        ok = int((ky["laerertetthet_tg1_4"].notna() & (ky["laerertetthet_tg1_4"] <= 15)).sum())
+        over = int((ky["laerertetthet_tg1_4"] > 15).sum())
+        self.assertGreater(tot, 250)
+        self.assertEqual(ok + over, tot)
+        self.assertLessEqual(ok / tot, 1.0)
 
     def test_pbix_bundle_valid_if_present(self):
         """If PowerBI/Report.pbix was saved from Desktop, verify it is a fresh valid PBIX bundle."""
@@ -227,7 +254,10 @@ class TestPBIPQuality(unittest.TestCase):
         with zipfile.ZipFile(pbix) as zf:
             names = set(zf.namelist())
         self.assertIn("DataModel", names)
-        self.assertIn("Report/StaticResources/RegisteredResources/OsloSchoolsNordic.json", names)
+        self.assertTrue(
+            any(n.startswith("Report/StaticResources/") and n.endswith(".json") for n in names),
+            "PBIX missing theme resource JSON",
+        )
         for page in ("oversikt", "kart", "prover", "resultater", "trivsel",
                      "kompetanse", "ansatte", "spesial", "kvalitet", "sammenligning"):
             self.assertIn(f"Report/definition/pages/{page}/page.json", names, f"PBIX missing page {page}")

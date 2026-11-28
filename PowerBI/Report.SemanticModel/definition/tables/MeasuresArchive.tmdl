@@ -213,12 +213,12 @@ table MeasuresArchive
 		displayFolder: Kompetanse og lærernorm
 		lineageTag: ef8fbca9-701b-560b-aaa6-2e961b438fe0
 
-	measure 'Andel oppfyller lærernorm 1-4' = VAR y = MAX(Kompetanse[year_key]) VAR tot = CALCULATE(DISTINCTCOUNT(Kompetanse[school_key]), Kompetanse[year_key] = y, NOT ISBLANK(Kompetanse[laerertetthet_tg1_4])) VAR ok = CALCULATE(DISTINCTCOUNT(Kompetanse[school_key]), Kompetanse[year_key] = y, Kompetanse[laerertetthet_tg1_4] <= 15) RETURN DIVIDE(ok, tot)
+	measure 'Andel oppfyller lærernorm 1-4' = VAR y = MAX(Kompetanse[year_key]) VAR tot = CALCULATE(DISTINCTCOUNT(Kompetanse[school_key]), Kompetanse[year_key] = y, NOT ISBLANK(Kompetanse[laerertetthet_tg1_4])) VAR ok = CALCULATE(DISTINCTCOUNT(Kompetanse[school_key]), Kompetanse[year_key] = y, NOT ISBLANK(Kompetanse[laerertetthet_tg1_4]), Kompetanse[laerertetthet_tg1_4] <= 15) RETURN DIVIDE(ok, tot)
 		formatString: 0.0%
 		displayFolder: Kompetanse og lærernorm
 		lineageTag: 32043e68-a11a-5b46-b3ed-31ab01138a8e
 
-	measure 'Skoler under 90 % kompetanse' = VAR y = MAX(Kompetanse[year_key]) RETURN COALESCE(CALCULATE(DISTINCTCOUNT(Kompetanse[school_key]), Kompetanse[year_key] = y, Kompetanse[kompetanse_alle] < 90), 0)
+	measure 'Skoler under 90 % kompetanse' = VAR y = MAX(Kompetanse[year_key]) RETURN COALESCE(CALCULATE(DISTINCTCOUNT(Kompetanse[school_key]), Kompetanse[year_key] = y, NOT ISBLANK(Kompetanse[kompetanse_alle]), Kompetanse[kompetanse_alle] < 90), 0)
 		formatString: #,##0
 		displayFolder: Kompetanse og lærernorm
 		lineageTag: b75ac7a3-32f2-5aa1-aa81-6ef500ea91b4

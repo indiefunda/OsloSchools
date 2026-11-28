@@ -4,7 +4,7 @@ A reproducible, file-based analytics pipeline and **Power BI** reporting solutio
 
 - **Scope (Power BI model):** **455 primary & lower-secondary schools** across **22 municipalities** (160 Oslo, 295 Akershus; *barneskole 1–7*, *ungdomsskole 8–10*, *kombinert 1–10*, and *spesialskole*), all geocoded. *(The Bronze/Silver/Gold data layers cover all 605 school units, including upper-secondary schools.)*
 - **Time horizon:** School years **2020–21 to 2026–27** (automatically discovers new school years when published by Udir).
-- **Power BI report:** 11 executive pages + 1 report-page tooltip, custom Nordic theme (`OsloSchoolsNordic.json`), 61 DAX measures, and 166 PBIR files validated against Microsoft's official Fabric JSON schemas.
+- **Power BI report:** 11 executive pages + 1 report-page tooltip, **Frontier** theme, 61 DAX measures, and 166 PBIR files validated against Microsoft's official Fabric JSON schemas.
 - **Automated quality assurance:** 97 Gold-layer integrity checks, 100% foreign-key verification across all 14 CSV tables, and an automated unit-test suite executed at the end of every pipeline run.
 
 ---
@@ -164,7 +164,7 @@ OsloSchools/
 │   ├── Report.pbip            # Power BI Project entry point (TMDL + PBIR)
 │   ├── Report.pbix            # Saved single-file Power BI bundle
 │   ├── Report.SemanticModel/  # TMDL model (14 CSV tables + MeasuresArchive)
-│   ├── Report.Report/         # Nordic theme + 11 executive pages + tooltip
+│   ├── Report.Report/         # Frontier theme + 11 executive pages + tooltip
 │   ├── _schemas/              # Official Microsoft Fabric PBIR schemas (offline validation)
 │   └── data/*.csv             # 14 UTF-8 CSV extracts loaded by Power BI
 ├── scripts/

@@ -536,13 +536,15 @@ TABLES = [
                  "VAR tot = CALCULATE(DISTINCTCOUNT(Kompetanse[school_key]), "
                  "Kompetanse[year_key] = y, NOT ISBLANK(Kompetanse[laerertetthet_tg1_4])) "
                  "VAR ok = CALCULATE(DISTINCTCOUNT(Kompetanse[school_key]), "
-                 "Kompetanse[year_key] = y, Kompetanse[laerertetthet_tg1_4] <= 15) "
+                 "Kompetanse[year_key] = y, NOT ISBLANK(Kompetanse[laerertetthet_tg1_4]), "
+                 "Kompetanse[laerertetthet_tg1_4] <= 15) "
                  "RETURN DIVIDE(ok, tot)",
              fmt="0.0%"),
         dict(name="Skoler under 90 % kompetanse",
              dax="VAR y = MAX(Kompetanse[year_key]) RETURN "
                  "COALESCE(CALCULATE(DISTINCTCOUNT(Kompetanse[school_key]), "
-                 "Kompetanse[year_key] = y, Kompetanse[kompetanse_alle] < 90), 0)",
+                 "Kompetanse[year_key] = y, NOT ISBLANK(Kompetanse[kompetanse_alle]), "
+                 "Kompetanse[kompetanse_alle] < 90), 0)",
              fmt="#,##0"),
     ]),
     dict(name="Mobbetall", csv="Mobbetall", cols=[
@@ -2445,19 +2447,22 @@ def disk_semantic_and_layout_checks(strict_layout_pages=None, warnings=None):
                         warnings.append(msg)
 
     # Theme wiring: customTheme -> registered item -> file on disk
+    # Supports both custom RegisteredResources themes and built-in SharedResources themes (e.g. Frontier).
     rep_path = RP / "report.json"
     if rep_path.exists():
         rep = json.loads(rep_path.read_text(encoding="utf-8"))
         ct = rep.get("themeCollection", {}).get("customTheme")
         if ct:
+            pkg_type = ct.get("type", "RegisteredResources")
             items = [it for pkg in rep.get("resourcePackages", [])
-                     if pkg.get("type") == "RegisteredResources" for it in pkg.get("items", [])]
+                     if pkg.get("type") == pkg_type for it in pkg.get("items", [])]
             match = [it for it in items if it.get("name") == ct.get("name")]
+            static_base = STATIC_REG.parent / pkg_type
             if not match:
-                errors.append(f"report.json: customTheme '{ct.get('name')}' not registered")
-            elif not (STATIC_REG / match[0].get("path", "")).is_file():
+                errors.append(f"report.json: customTheme '{ct.get('name')}' not registered in {pkg_type}")
+            elif not (static_base / match[0].get("path", "")).is_file():
                 errors.append(f"report.json: theme file '{match[0].get('path')}' missing "
-                              f"in StaticResources/RegisteredResources")
+                              f"in StaticResources/{pkg_type}")
     return errors
 
 
