@@ -18,3 +18,4 @@ the semantic model at `../Report.SemanticModel` imports these files.
 | Kompetanse.csv | school x year (godkjent lærerkompetanse %, lærertetthet per trinngruppe) |
 | Mobbetall.csv | mobbing questions + composite (andel_mobbet, antall_mobbet) |
 | Trivselstall.csv | wellbeing composite + question (score, andel_svar1-5, antall_besvart) |
+| Skolemiljo.csv | bullying types, perpetrator share, school safety (violence), reporting culture |

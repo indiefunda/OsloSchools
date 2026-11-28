@@ -340,6 +340,57 @@ def main():
         triv[c] = triv[c].round(2)
     write(keep(triv, kept), "Trivselstall")
 
+    # Curated school-environment & safety deep-dive from fact_tema
+    # (bullying types, perpetrator share, school safety/violence, reporting culture).
+    tema = g("fact_tema")
+    tema = tema[
+        (tema["kategori"] != "vgo_mobbing")
+        & (tema["question_key"] != "EUSpoersmaal_Q7099")  # legacy dup of Q11819
+        & (tema["andel_besvart"].notna() | tema["score"].notna())
+    ].copy()
+    kat_labels = {
+        "mobbing_utover": "Mobbing – utøver",
+        "mobbing_typer": "Mobbing – typer",
+        "vold": "Trygt miljø – vold",
+        "mobbing_sierfra": "Meldekultur",
+    }
+    svar_short = {
+        ("EUSpoersmaal_Q11812", "1"): "Verbalt / erting (skole)",
+        ("EUSpoersmaal_Q11812", "2"): "Utestengt / baksnakket (skole)",
+        ("EUSpoersmaal_Q11812", "3"): "Fysisk: slått / dyttet (skole)",
+        ("EUSpoersmaal_Q11817", "1"): "Digitalt: stygge ting / erting",
+        ("EUSpoersmaal_Q11817", "2"): "Digitalt: utestengt / baksnakket",
+        ("EUSpoersmaal_Q11817", "3"): "Digitalt: spredt sårende innhold",
+        ("EUSpoersmaal_Q11825", "1"): "Voksen: sårende ord",
+        ("EUSpoersmaal_Q11825", "2"): "Voksen: lo på sårende måte",
+        ("EUSpoersmaal_Q11825", "3"): "Voksen: fikk andre til å le",
+        ("EUSpoersmaal_Q11825", "4"): "Voksen: følte meg utenfor",
+        ("EUSpoersmaal_Q11825", "5"): "Voksen: fysisk (slått / dyttet)",
+        ("EUSpoersmaal_Q13160", "1"): "Truet med vold",
+        ("EUSpoersmaal_Q13160", "2"): "Fysisk angrepet (slått / dyttet)",
+        ("EUSpoersmaal_Q13160", "3"): "Angrepet med gjenstand / våpen",
+        ("EUSpoersmaal_Q13160", "4"): "Synlige skader av vold",
+        ("EUSpoersmaal_Q13160", "5"): "Mottatt legehjelp etter vold",
+    }
+    tema["kategori"] = tema["kategori"].map(kat_labels).fillna(tema["kategori"])
+    tema["svaralternativ_kode"] = tema["svaralternativ_kode"].astype(str).str.strip()
+    tema["svaralternativ_navn"] = tema["svaralternativ_navn"].fillna("").astype(str).str.strip()
+    tema["svaralternativ_navn"] = [
+        svar_short.get((qk, sk), sn)
+        for qk, sk, sn in zip(tema["question_key"], tema["svaralternativ_kode"], tema["svaralternativ_navn"])
+    ]
+    tema["er_alle_svar"] = tema["er_alle_svar"].map({True: "Ja", False: "Nei"}).fillna("Nei")
+    tema["trinn"] = to_int64(tema["trinn"])
+    tema["antall_besvart"] = to_int64(tema["antall_besvart"])
+    tema["score"] = tema["score"].round(2)
+    tema["andel_besvart"] = tema["andel_besvart"].round(2)
+    skolemiljo = tema[[
+        "school_key", "year_key", "trinn", "kategori", "question_key",
+        "svaralternativ_kode", "svaralternativ_navn", "er_alle_svar",
+        "score", "andel_besvart", "antall_besvart",
+    ]].copy()
+    write(keep(skolemiljo, kept), "Skolemiljo")
+
     # ---- data folder README ----
     readme = DATA / "README.md"
     readme.write_text(
@@ -360,7 +411,8 @@ def main():
         "| Ansatte.csv | school x year (lærere, lærerårsverk, assistentårsverk) |\n"
         "| Kompetanse.csv | school x year (godkjent lærerkompetanse %, lærertetthet per trinngruppe) |\n"
         "| Mobbetall.csv | mobbing questions + composite (andel_mobbet, antall_mobbet) |\n"
-        "| Trivselstall.csv | wellbeing composite + question (score, andel_svar1-5, antall_besvart) |\n",
+        "| Trivselstall.csv | wellbeing composite + question (score, andel_svar1-5, antall_besvart) |\n"
+        "| Skolemiljo.csv | bullying types, perpetrator share, school safety (violence), reporting culture |\n",
         encoding="utf-8")
     print(f"\nDone -> {DATA}")
 

@@ -288,7 +288,7 @@ def _trinn_label(trinn, is_vgo):
 def build_tema():
     print("Tema (vold/typer/utover/sierfra/vgo):")
     categories = {
-        "gs_vold_*": "vold",
+        "gs_vold_[0-9][0-9][0-9][0-9][0-9][0-9]": "vold",
         "gs_mobbing_typer_*": "mobbing_typer",
         "gs_mobbing_utover_*": "mobbing_utover",
         "gs_mobbing_sierfra_*": "mobbing_sierfra",

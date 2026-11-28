@@ -155,6 +155,7 @@ class TestPowerBICSVQuality(unittest.TestCase):
             ("Kompetanse.csv", False, False),
             ("Mobbetall.csv", False, True),
             ("Trivselstall.csv", False, True),
+            ("Skolemiljo.csv", False, True),
         ):
             df = pd.read_csv(CSV_DIR / fname, dtype={"school_key": str, "subject_key": str, "question_key": str})
             self.assertTrue(df["school_key"].isin(sk_set).all(), f"{fname} orphan school_key")
@@ -200,7 +201,7 @@ class TestPBIPQuality(unittest.TestCase):
 
     def test_pbir_schemas_semantics_and_layout(self):
         schema_errors, schema_warnings, n_files = build_pbip.validate_all_on_disk(try_fetch=False)
-        self.assertGreaterEqual(n_files, 140)
+        self.assertGreaterEqual(n_files, 160)
         self.assertEqual(schema_errors, [], f"PBIR schema errors: {schema_errors}")
         self.assertEqual(schema_warnings, [], f"PBIR schema warnings: {schema_warnings}")
 
@@ -210,6 +211,7 @@ class TestPBIPQuality(unittest.TestCase):
 
         pmeta = json.loads((RP / "pages" / "pages.json").read_text(encoding="utf-8"))
         self.assertEqual(pmeta["activePageName"], "oversikt")
+        self.assertIn("skolemiljo", pmeta["pageOrder"])
         self.assertIn("kompetanse", pmeta["pageOrder"])
         self.assertIn("kvalitet", pmeta["pageOrder"])
 
@@ -276,7 +278,7 @@ class TestPipelineAndApp(unittest.TestCase):
                 self.assertEqual(sm["schools"], expected_schools)
                 self.assertGreaterEqual(sm["schools"], 450)
                 self.assertEqual(sm["municipalities"], expected_munis)
-                self.assertEqual(sm["report_pages"], 10)
+                self.assertEqual(sm["report_pages"], 11)
         finally:
             srv.shutdown()
             srv.server_close()

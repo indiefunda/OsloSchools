@@ -78,6 +78,18 @@ relationship e8214a51-6e31-5795-ab75-eb58aa7843ad
 	fromColumn: Trivselstall.question_key
 	toColumn: Sporsmal.question_key
 
+relationship e9c6b542-7e61-590e-b21e-3c061dd307ce
+	fromColumn: Skolemiljo.school_key
+	toColumn: Skoler.school_key
+
+relationship b4ae8b2f-08f9-5c89-846d-309f292b6610
+	fromColumn: Skolemiljo.year_key
+	toColumn: Dato.year_key
+
+relationship cb319c3b-856f-58c2-9dca-5bfc23c7d812
+	fromColumn: Skolemiljo.question_key
+	toColumn: Sporsmal.question_key
+
 relationship fe5420a4-3135-5c81-9c55-53bf1ab483b9
 	fromColumn: Skoler.kommunekode
 	toColumn: Kommuner.kommunekode

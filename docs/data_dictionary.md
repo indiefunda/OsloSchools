@@ -115,9 +115,9 @@ Unique `kommunekode`, normalized `kommunenavn`, `fylkeskode`, `fylkesnavn`, `lat
 The showcase report is a **PBIP** (Power BI Project) imported from the CSV extract in `PowerBI/data/` via a portable Power Query parameter `DataFolder` (`expressions.tmdl`):
 
 - **Dimensions:** `Skoler` (with `navn_unik`, lat/lon `dataCategory`), `Kommuner`, `Dato` (`sortByColumn: year_key`), `Fag` (`fag_gruppe`, `test_fag`), `Sporsmal`.
-- **Facts:** `Karakterer`, `Grunnskolepoeng`, `NasjonaleProver`, `Elevtall`, `Ansatte`, `Kompetanse`, `Mobbetall`, `Trivselstall`.
-- **Measures:** 51 DAX measures organized into 9 display folders in `MeasuresArchive`, including suppression-adjusted shares, YoY deltas, `Karaktergap (Standpunkt - Eksamen)`, `Godkjent lærerkompetanse %`, `Lærertetthet` / lærernorm compliance, 5th-grade `Mestringsnivå 1-3 %`, and `Datadekning mobbing %`.
-- **Theme & Pages:** Custom **OsloSchoolsNordic** theme with 10 executive pages (`Oversikt`, `Skolekart`, `Nasjonale prøver`, `Ungdomsskole resultater`, `Trivsel og mobbing`, `Kompetanse og lærernorm`, `Ansatte og bemanning`, `Spesialundervisning`, `Kvalitetsmatrise og risiko`, `Skolesammenligning`) + 1 tooltip page (`Indeks – forklaring`), validated against Microsoft's official Fabric PBIR JSON schemas with 0 schema errors, 0 broken refs, and 0 layout overlaps.
+- **Facts:** `Karakterer`, `Grunnskolepoeng`, `NasjonaleProver`, `Elevtall`, `Ansatte`, `Kompetanse`, `Mobbetall`, `Trivselstall`, `Skolemiljo` (bullying types, perpetrator share, school safety/violence, reporting culture).
+- **Measures:** 61 DAX measures organized into 10 display folders in `MeasuresArchive`, including suppression-adjusted shares, YoY deltas, `Karaktergap (Standpunkt - Eksamen)`, `Godkjent lærerkompetanse %`, `Lærertetthet` / lærernorm compliance, 5th-grade `Mestringsnivå 1-3 %`, `Datadekning mobbing %`, and school-safety/bullying-type indicators.
+- **Theme & Pages:** Custom **OsloSchoolsNordic** theme with 11 executive pages (`Oversikt`, `Skolekart`, `Nasjonale prøver`, `Ungdomsskole resultater`, `Trivsel og mobbing`, `Skolemiljø og trygghet`, `Kompetanse og lærernorm`, `Ansatte og bemanning`, `Spesialundervisning`, `Kvalitetsmatrise og risiko`, `Skolesammenligning`) + 1 tooltip page (`Indeks – forklaring`), validated against Microsoft's official Fabric PBIR JSON schemas with 0 schema errors, 0 broken refs, and 0 layout overlaps.
 
 ---
 

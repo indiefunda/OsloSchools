@@ -44,6 +44,7 @@ def print_freshness_summary() -> None:
         ("Kompetanse & norm", "Kompetanse.csv"),
         ("Mobbetall", "Mobbetall.csv"),
         ("Trivselstall", "Trivselstall.csv"),
+        ("Skolemiljø/trygg.", "Skolemiljo.csv"),
     ]
     for label, fname in fact_files:
         p = CSV_DIR / fname

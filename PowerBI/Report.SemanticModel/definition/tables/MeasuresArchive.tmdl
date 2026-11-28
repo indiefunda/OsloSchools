@@ -253,6 +253,55 @@ table MeasuresArchive
 		displayFolder: Trivsel og mobbing
 		lineageTag: 9001d651-7b84-593c-8ab6-0b7dbd54c07d
 
+	measure 'Utøver mobbing (skole) %' = VAR y = CALCULATE(MAX(Skolemiljo[year_key]), Skolemiljo[question_key] = "EUSpoersmaal_Q11819", Skolemiljo[svaralternativ_kode] = "5") VAR a = CALCULATE(AVERAGE(Skolemiljo[andel_besvart]), Skolemiljo[question_key] = "EUSpoersmaal_Q11819", Skolemiljo[svaralternativ_kode] = "5", Skolemiljo[year_key] = y) RETURN IF(NOT ISBLANK(a), (100 - a) / 100)
+		formatString: 0.0%
+		displayFolder: Skolemiljø og trygghet
+		lineageTag: accfc217-7d08-5761-8d99-73c9b1ed2cb5
+
+	measure 'Utøver digital mobbing %' = VAR y = CALCULATE(MAX(Skolemiljo[year_key]), Skolemiljo[question_key] = "EUSpoersmaal_Q11821", Skolemiljo[svaralternativ_kode] = "5") VAR a = CALCULATE(AVERAGE(Skolemiljo[andel_besvart]), Skolemiljo[question_key] = "EUSpoersmaal_Q11821", Skolemiljo[svaralternativ_kode] = "5", Skolemiljo[year_key] = y) RETURN IF(NOT ISBLANK(a), (100 - a) / 100)
+		formatString: 0.0%
+		displayFolder: Skolemiljø og trygghet
+		lineageTag: c614dac3-693e-5e1e-882b-fd7e9677f4b6
+
+	measure 'Utsatt for vold %' = VAR y = CALCULATE(MAX(Skolemiljo[year_key]), Skolemiljo[question_key] = "EUSpoersmaal_Q13159", Skolemiljo[svaralternativ_kode] = "5") VAR a = CALCULATE(AVERAGE(Skolemiljo[andel_besvart]), Skolemiljo[question_key] = "EUSpoersmaal_Q13159", Skolemiljo[svaralternativ_kode] = "5", Skolemiljo[year_key] = y) RETURN IF(NOT ISBLANK(a), (100 - a) / 100)
+		formatString: 0.0%
+		displayFolder: Skolemiljø og trygghet
+		lineageTag: ee1132ad-21ad-556e-9820-ca9e3f113877
+
+	measure 'Vitne til vold %' = VAR y = CALCULATE(MAX(Skolemiljo[year_key]), Skolemiljo[question_key] = "EUSpoersmaal_Q13162", Skolemiljo[svaralternativ_kode] = "5") VAR a = CALCULATE(AVERAGE(Skolemiljo[andel_besvart]), Skolemiljo[question_key] = "EUSpoersmaal_Q13162", Skolemiljo[svaralternativ_kode] = "5", Skolemiljo[year_key] = y) RETURN IF(NOT ISBLANK(a), (100 - a) / 100)
+		formatString: 0.0%
+		displayFolder: Skolemiljø og trygghet
+		lineageTag: d811d29d-cb57-59c2-91af-a1b76dd4e858
+
+	measure 'Utøvd vold %' = VAR y = CALCULATE(MAX(Skolemiljo[year_key]), Skolemiljo[question_key] = "EUSpoersmaal_Q13164", Skolemiljo[svaralternativ_kode] = "5") VAR a = CALCULATE(AVERAGE(Skolemiljo[andel_besvart]), Skolemiljo[question_key] = "EUSpoersmaal_Q13164", Skolemiljo[svaralternativ_kode] = "5", Skolemiljo[year_key] = y) RETURN IF(NOT ISBLANK(a), (100 - a) / 100)
+		formatString: 0.0%
+		displayFolder: Skolemiljø og trygghet
+		lineageTag: d7abd390-ab1d-5be8-9efd-1c84242e955c
+
+	measure 'Meldekultur (snitt)' = VAR y = CALCULATE(MAX(Skolemiljo[year_key]), Skolemiljo[question_key] = "EUSpoersmaal_Q7100", Skolemiljo[er_alle_svar] = "Ja") RETURN CALCULATE(AVERAGE(Skolemiljo[score]), Skolemiljo[question_key] = "EUSpoersmaal_Q7100", Skolemiljo[er_alle_svar] = "Ja", Skolemiljo[year_key] = y)
+		formatString: 0.00
+		displayFolder: Skolemiljø og trygghet
+		lineageTag: f993b5e3-d320-5d46-a6bc-a1decc07fe4c
+
+	measure 'Andel per mobbetype %' = VAR y = CALCULATE(MAX(Skolemiljo[year_key]), Skolemiljo[kategori] = "Mobbing – typer", Skolemiljo[er_alle_svar] = "Nei") VAR a = CALCULATE(AVERAGE(Skolemiljo[andel_besvart]), Skolemiljo[kategori] = "Mobbing – typer", Skolemiljo[er_alle_svar] = "Nei", Skolemiljo[year_key] = y) RETURN IF(NOT ISBLANK(a), a / 100)
+		formatString: 0.0%
+		displayFolder: Skolemiljø og trygghet
+		lineageTag: cd7aca60-7eb0-5855-a67e-b1739f9ab617
+
+	measure 'Andel voldsform %' = VAR y = CALCULATE(MAX(Skolemiljo[year_key]), Skolemiljo[question_key] = "EUSpoersmaal_Q13160", Skolemiljo[er_alle_svar] = "Nei") VAR a = CALCULATE(AVERAGE(Skolemiljo[andel_besvart]), Skolemiljo[question_key] = "EUSpoersmaal_Q13160", Skolemiljo[er_alle_svar] = "Nei", Skolemiljo[year_key] = y) RETURN IF(NOT ISBLANK(a), a / 100)
+		formatString: 0.0%
+		displayFolder: Skolemiljø og trygghet
+		lineageTag: 38903f25-34fd-561b-9ebe-82d3fe4a657c
+
+	measure 'Skoler med voldsdata' = VAR y = CALCULATE(MAX(Skolemiljo[year_key]), Skolemiljo[question_key] = "EUSpoersmaal_Q13159", Skolemiljo[svaralternativ_kode] = "5") RETURN COALESCE(CALCULATE(DISTINCTCOUNT(Skolemiljo[school_key]), Skolemiljo[question_key] = "EUSpoersmaal_Q13159", Skolemiljo[svaralternativ_kode] = "5", Skolemiljo[year_key] = y), 0)
+		formatString: #,##0
+		displayFolder: Skolemiljø og trygghet
+		lineageTag: 7bfd5992-fae1-5e96-bc83-ae2565d4b2ab
+
+	measure Skolemiljø-notat = "Merk: Utøver- og voldsandeler viser 100 % minus «Ikke i det hele tatt» (minst én gang) for siste år med tilgjengelige tall i utvalget. Trygt miljø (vold) er et valgfritt tema i Elevundersøkelsen uten kommune-/fylkestotaler hos Udir, og med sterk prikking i 2024–26 (velg 2021–24 for bredest dekning)."
+		displayFolder: Hjelp og forklaring
+		lineageTag: 2456e6ee-c962-5906-a524-67baf61b802d
+
 	column Dummy
 		dataType: string
 		isHidden

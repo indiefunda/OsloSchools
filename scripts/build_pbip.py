@@ -94,6 +94,9 @@ COLUMN_META = {
     ("Trivselstall", "school_key"): {"isHidden": True},
     ("Trivselstall", "year_key"): {"isHidden": True},
     ("Trivselstall", "question_key"): {"isHidden": True},
+    ("Skolemiljo", "school_key"): {"isHidden": True},
+    ("Skolemiljo", "year_key"): {"isHidden": True},
+    ("Skolemiljo", "question_key"): {"isHidden": True},
 }
 
 # ---------------------------------------------------------------------------
@@ -595,6 +598,100 @@ TABLES = [
                  'Trivselstall[question_key] = "EUIndeks_1379", Trivselstall[year_key] = y)',
              fmt="0.00"),
     ]),
+    dict(name="Skolemiljo", csv="Skolemiljo", cols=[
+        ("school_key", "text"), ("year_key", "int"), ("trinn", "int"),
+        ("kategori", "text"), ("question_key", "text"),
+        ("svaralternativ_kode", "text"), ("svaralternativ_navn", "text"),
+        ("er_alle_svar", "text"), ("score", "double"),
+        ("andel_besvart", "double"), ("antall_besvart", "int"),
+    ], measures=[
+        # Each indicator computes its own latest available year inside the
+        # active filter context and guards NOT ISBLANK(a) so blanks never turn
+        # into (100 - 0)/100 = 100%.
+        dict(name="Utøver mobbing (skole) %",
+             dax='VAR y = CALCULATE(MAX(Skolemiljo[year_key]), '
+                 'Skolemiljo[question_key] = "EUSpoersmaal_Q11819", '
+                 'Skolemiljo[svaralternativ_kode] = "5") '
+                 'VAR a = CALCULATE(AVERAGE(Skolemiljo[andel_besvart]), '
+                 'Skolemiljo[question_key] = "EUSpoersmaal_Q11819", '
+                 'Skolemiljo[svaralternativ_kode] = "5", Skolemiljo[year_key] = y) '
+                 'RETURN IF(NOT ISBLANK(a), (100 - a) / 100)',
+             fmt="0.0%"),
+        dict(name="Utøver digital mobbing %",
+             dax='VAR y = CALCULATE(MAX(Skolemiljo[year_key]), '
+                 'Skolemiljo[question_key] = "EUSpoersmaal_Q11821", '
+                 'Skolemiljo[svaralternativ_kode] = "5") '
+                 'VAR a = CALCULATE(AVERAGE(Skolemiljo[andel_besvart]), '
+                 'Skolemiljo[question_key] = "EUSpoersmaal_Q11821", '
+                 'Skolemiljo[svaralternativ_kode] = "5", Skolemiljo[year_key] = y) '
+                 'RETURN IF(NOT ISBLANK(a), (100 - a) / 100)',
+             fmt="0.0%"),
+        dict(name="Utsatt for vold %",
+             dax='VAR y = CALCULATE(MAX(Skolemiljo[year_key]), '
+                 'Skolemiljo[question_key] = "EUSpoersmaal_Q13159", '
+                 'Skolemiljo[svaralternativ_kode] = "5") '
+                 'VAR a = CALCULATE(AVERAGE(Skolemiljo[andel_besvart]), '
+                 'Skolemiljo[question_key] = "EUSpoersmaal_Q13159", '
+                 'Skolemiljo[svaralternativ_kode] = "5", Skolemiljo[year_key] = y) '
+                 'RETURN IF(NOT ISBLANK(a), (100 - a) / 100)',
+             fmt="0.0%"),
+        dict(name="Vitne til vold %",
+             dax='VAR y = CALCULATE(MAX(Skolemiljo[year_key]), '
+                 'Skolemiljo[question_key] = "EUSpoersmaal_Q13162", '
+                 'Skolemiljo[svaralternativ_kode] = "5") '
+                 'VAR a = CALCULATE(AVERAGE(Skolemiljo[andel_besvart]), '
+                 'Skolemiljo[question_key] = "EUSpoersmaal_Q13162", '
+                 'Skolemiljo[svaralternativ_kode] = "5", Skolemiljo[year_key] = y) '
+                 'RETURN IF(NOT ISBLANK(a), (100 - a) / 100)',
+             fmt="0.0%"),
+        dict(name="Utøvd vold %",
+             dax='VAR y = CALCULATE(MAX(Skolemiljo[year_key]), '
+                 'Skolemiljo[question_key] = "EUSpoersmaal_Q13164", '
+                 'Skolemiljo[svaralternativ_kode] = "5") '
+                 'VAR a = CALCULATE(AVERAGE(Skolemiljo[andel_besvart]), '
+                 'Skolemiljo[question_key] = "EUSpoersmaal_Q13164", '
+                 'Skolemiljo[svaralternativ_kode] = "5", Skolemiljo[year_key] = y) '
+                 'RETURN IF(NOT ISBLANK(a), (100 - a) / 100)',
+             fmt="0.0%"),
+        dict(name="Meldekultur (snitt)",
+             dax='VAR y = CALCULATE(MAX(Skolemiljo[year_key]), '
+                 'Skolemiljo[question_key] = "EUSpoersmaal_Q7100", '
+                 'Skolemiljo[er_alle_svar] = "Ja") '
+                 'RETURN CALCULATE(AVERAGE(Skolemiljo[score]), '
+                 'Skolemiljo[question_key] = "EUSpoersmaal_Q7100", '
+                 'Skolemiljo[er_alle_svar] = "Ja", Skolemiljo[year_key] = y)',
+             fmt="0.00"),
+        dict(name="Andel per mobbetype %",
+             dax='VAR y = CALCULATE(MAX(Skolemiljo[year_key]), '
+                 'Skolemiljo[kategori] = "Mobbing – typer", '
+                 'Skolemiljo[er_alle_svar] = "Nei") '
+                 'VAR a = CALCULATE(AVERAGE(Skolemiljo[andel_besvart]), '
+                 'Skolemiljo[kategori] = "Mobbing – typer", '
+                 'Skolemiljo[er_alle_svar] = "Nei", Skolemiljo[year_key] = y) '
+                 'RETURN IF(NOT ISBLANK(a), a / 100)',
+             fmt="0.0%"),
+        dict(name="Andel voldsform %",
+             dax='VAR y = CALCULATE(MAX(Skolemiljo[year_key]), '
+                 'Skolemiljo[question_key] = "EUSpoersmaal_Q13160", '
+                 'Skolemiljo[er_alle_svar] = "Nei") '
+                 'VAR a = CALCULATE(AVERAGE(Skolemiljo[andel_besvart]), '
+                 'Skolemiljo[question_key] = "EUSpoersmaal_Q13160", '
+                 'Skolemiljo[er_alle_svar] = "Nei", Skolemiljo[year_key] = y) '
+                 'RETURN IF(NOT ISBLANK(a), a / 100)',
+             fmt="0.0%"),
+        dict(name="Skoler med voldsdata",
+             dax='VAR y = CALCULATE(MAX(Skolemiljo[year_key]), '
+                 'Skolemiljo[question_key] = "EUSpoersmaal_Q13159", '
+                 'Skolemiljo[svaralternativ_kode] = "5") '
+                 'RETURN COALESCE(CALCULATE(DISTINCTCOUNT(Skolemiljo[school_key]), '
+                 'Skolemiljo[question_key] = "EUSpoersmaal_Q13159", '
+                 'Skolemiljo[svaralternativ_kode] = "5", Skolemiljo[year_key] = y), 0)',
+             fmt="#,##0"),
+        dict(name="Skolemiljø-notat",
+             dax='"Merk: Utøver- og voldsandeler viser 100 % minus «Ikke i det hele tatt» (minst én gang) for siste år med tilgjengelige tall i utvalget. '
+                 'Trygt miljø (vold) er et valgfritt tema i Elevundersøkelsen uten kommune-/fylkestotaler hos Udir, og med sterk prikking i 2024–26 (velg 2021–24 for bredest dekning)."',
+             fmt=None),
+    ]),
 ]
 
 MEASURE_FOLDERS = {
@@ -646,9 +743,19 @@ MEASURE_FOLDERS = {
     "Datadekning mobbing %": "Trivsel og mobbing",
     "Skoler med høy mobbing (>15 %)": "Trivsel og mobbing",
     "Trivsel (snitt)": "Trivsel og mobbing",
+    "Utøver mobbing (skole) %": "Skolemiljø og trygghet",
+    "Utøver digital mobbing %": "Skolemiljø og trygghet",
+    "Utsatt for vold %": "Skolemiljø og trygghet",
+    "Vitne til vold %": "Skolemiljø og trygghet",
+    "Utøvd vold %": "Skolemiljø og trygghet",
+    "Meldekultur (snitt)": "Skolemiljø og trygghet",
+    "Andel per mobbetype %": "Skolemiljø og trygghet",
+    "Andel voldsform %": "Skolemiljø og trygghet",
+    "Skoler med voldsdata": "Skolemiljø og trygghet",
     "Forklaring akademisk indeks": "Hjelp og forklaring",
     "Forklaring akademisk indeks detaljert": "Hjelp og forklaring",
     "Datakvalitet-notat": "Hjelp og forklaring",
+    "Skolemiljø-notat": "Hjelp og forklaring",
 }
 
 
@@ -688,6 +795,9 @@ RELATIONSHIPS = [
     ("Trivselstall", "school_key", "Skoler", "school_key"),
     ("Trivselstall", "year_key", "Dato", "year_key"),
     ("Trivselstall", "question_key", "Sporsmal", "question_key"),
+    ("Skolemiljo", "school_key", "Skoler", "school_key"),
+    ("Skolemiljo", "year_key", "Dato", "year_key"),
+    ("Skolemiljo", "question_key", "Sporsmal", "question_key"),
     ("Skoler", "kommunekode", "Kommuner", "kommunekode"),
 ]
 
@@ -1827,6 +1937,71 @@ def build_pages():
         footnote_card("note_sammenligning", 284, 1012, 1620, 52),
     ]
 
+    # ================ PAGE 5B: SKOLEMILJØ OG TRYGGHET ================
+    p_skolemiljo = [
+        header_banner(
+            "Skolemiljø, mobbeformer og trygghet",
+            "Dybdeanalyse fra Elevundersøkelsen: hvordan mobbing foregår, utøverandel, meldekultur og trygt miljø (vold)",
+        ),
+        *standard_rail(include_niva=True, include_aar=True),
+        *kpi_row([
+            dict(name="card_sm_utover", prop="Utøver mobbing (skole) %",
+                 title="Utøver mobbing (skole)", fmt="0.0%", color=AMBER),
+            dict(name="card_sm_digital", prop="Utøver digital mobbing %",
+                 title="Utøver digital mobbing", fmt="0.0%", color=SKY),
+            dict(name="card_sm_vold", prop="Utsatt for vold %",
+                 title="Utsatt for vold (siste år)", fmt="0.0%", color=CORAL),
+            dict(name="card_sm_vitne", prop="Vitne til vold %",
+                 title="Vitne til vold (siste år)", fmt="0.0%", color=NAVY),
+            dict(name="card_sm_melde", prop="Meldekultur (snitt)",
+                 title="Meldekultur (1–5)", fmt="0.00", color=TEAL),
+        ]),
+        bar_chart(
+            "bar_mobbing_typer", 284, 212, 796, 388,
+            "Skolemiljo", "svaralternativ_navn", "Andel per mobbetype %", fmt="0.0%",
+            title="Hvordan foregår mobbingen? (andel blant mobbede elever)",
+            subtitle="Fordeling på verbale, sosiale, fysiske og digitale former (siste år med tall)",
+            horizontal=True, color=NAVY,
+        ),
+        line_chart(
+            "line_skolemiljo_trend", 1096, 212, 808, 388,
+            "Dato", "skoleaar", "Utøver mobbing (skole) %",
+            title="Utvikling over tid: utøver mobbing og trygt miljø (2021-22 → 2025-26)",
+            subtitle="Andel elever som svarer minst én gang (100 % minus «Ikke i det hele tatt»)",
+            fmt="0.0%",
+            extra_measures=[
+                ("Utøver digital mobbing %", "0.0%"),
+                ("Utsatt for vold %", "0.0%"),
+                ("Vitne til vold %", "0.0%"),
+            ],
+        ),
+        bar_chart(
+            "bar_utover_kommune", 284, 616, 796, 388,
+            "Skoler", "kommunenavn", "Utøver mobbing (skole) %", fmt="0.0%",
+            title="Andel som har mobbet andre på skolen per kommune",
+            subtitle="Siste tilgjengelige år · Sammenligning på tvers av kommuner i Oslo og Akershus",
+            horizontal=True, color=AMBER,
+        ),
+        table_visual(
+            "table_skolemiljo", 1096, 616, 808, 388,
+            [
+                proj_col("Skoler", "navn_unik", display="Skole"),
+                proj_col("Skoler", "kommunenavn", display="Kommune"),
+                proj_meas(MEASURE_ENTITY, "Andel mobbet (sammensatt)", display="Mobbet %", fmt="0.0%"),
+                proj_meas(MEASURE_ENTITY, "Utøver mobbing (skole) %", display="Utøver skole", fmt="0.0%"),
+                proj_meas(MEASURE_ENTITY, "Utøver digital mobbing %", display="Utøver digitalt", fmt="0.0%"),
+                proj_meas(MEASURE_ENTITY, "Utsatt for vold %", display="Utsatt vold", fmt="0.0%"),
+                proj_meas(MEASURE_ENTITY, "Vitne til vold %", display="Vitne vold", fmt="0.0%"),
+                proj_meas(MEASURE_ENTITY, "Meldekultur (snitt)", display="Meldekultur", fmt="0.00"),
+            ],
+            proj_meas(MEASURE_ENTITY, "Utøver mobbing (skole) %", display="Utøver skole", fmt="0.0%"),
+            title="Skoleoversikt — mobbeutøvelse, vold og meldekultur",
+            subtitle="Sortert fra høyest utøverandel · Tomme celler skyldes Udirs prikking eller at temaet ikke ble valgt",
+        ),
+        footnote_card("note_skolemiljo", 284, 1016, 1620, 48,
+                      prop="Skolemiljø-notat", tooltip_page=None),
+    ]
+
     # ================ TOOLTIP PAGE: INDEKS-FORKLARING ================
     ptip = [
         kpi_card(
@@ -1842,6 +2017,7 @@ def build_pages():
         dict(name="prover", display="Nasjonale prøver", visuals=p_prover),
         dict(name="resultater", display="Ungdomsskole resultater", visuals=p_resultater),
         dict(name="trivsel", display="Trivsel og mobbing", visuals=p_trivsel),
+        dict(name="skolemiljo", display="Skolemiljø og trygghet", visuals=p_skolemiljo),
         dict(name="kompetanse", display="Kompetanse og lærernorm", visuals=p_kompetanse),
         dict(name="ansatte", display="Ansatte og bemanning", visuals=p_ansatte),
         dict(name="spesial", display="Spesialundervisning", visuals=p_spesial),

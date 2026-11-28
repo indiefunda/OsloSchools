@@ -23,6 +23,7 @@ checks = [
     ('Kompetanse', ['school_key', 'year_key'], None),
     ('Mobbetall', ['school_key', 'year_key', 'question_key'], None),
     ('Trivselstall', ['school_key', 'year_key', 'question_key'], None),
+    ('Skolemiljo', ['school_key', 'year_key', 'question_key'], None),
 ]
 ok = True
 for name, cols, subject_universe in checks:

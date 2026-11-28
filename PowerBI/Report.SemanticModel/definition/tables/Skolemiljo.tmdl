@@ -1,0 +1,78 @@
+table Skolemiljo
+	lineageTag: 2dc9d2f6-8ddc-5976-99fe-975c4296e686
+
+	column school_key
+		dataType: string
+		isHidden
+		lineageTag: dfc3c745-ca4d-5479-98a3-a56cc504d20d
+		summarizeBy: none
+		sourceColumn: school_key
+
+	column year_key
+		dataType: int64
+		isHidden
+		lineageTag: 00ded725-553f-5adc-8156-af92b7b5ec5d
+		summarizeBy: none
+		sourceColumn: year_key
+
+	column trinn
+		dataType: int64
+		lineageTag: 461d4b9d-545e-57ea-93d1-5dfca93b056c
+		summarizeBy: none
+		sourceColumn: trinn
+
+	column kategori
+		dataType: string
+		lineageTag: a3b576d2-505d-53a4-ac3b-2050d6e7be83
+		summarizeBy: none
+		sourceColumn: kategori
+
+	column question_key
+		dataType: string
+		isHidden
+		lineageTag: 32edf639-3dca-5313-8534-d244a695267b
+		summarizeBy: none
+		sourceColumn: question_key
+
+	column svaralternativ_kode
+		dataType: string
+		lineageTag: 22059fb8-ba16-57c6-a6cd-031c38a2dd9e
+		summarizeBy: none
+		sourceColumn: svaralternativ_kode
+
+	column svaralternativ_navn
+		dataType: string
+		lineageTag: 8ee2fcfe-bc5c-52f4-89c0-227db3de5034
+		summarizeBy: none
+		sourceColumn: svaralternativ_navn
+
+	column er_alle_svar
+		dataType: string
+		lineageTag: bc010595-5829-5065-987f-898acd31374c
+		summarizeBy: none
+		sourceColumn: er_alle_svar
+
+	column score
+		dataType: double
+		lineageTag: 6b30c652-e6fe-5ffc-8c92-c50e550882ff
+		summarizeBy: none
+		sourceColumn: score
+
+	column andel_besvart
+		dataType: double
+		lineageTag: 1ea4843a-5c1c-5e7a-a0de-3a780f0ee191
+		summarizeBy: none
+		sourceColumn: andel_besvart
+
+	column antall_besvart
+		dataType: int64
+		lineageTag: c0476874-ec0a-584c-b34c-9f153cd4ab06
+		summarizeBy: none
+		sourceColumn: antall_besvart
+
+	partition Skolemiljo = m
+		mode: import
+		source = Table.TransformColumnTypes(Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & "\Skolemiljo.csv"),[Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]), {{"school_key", type text}, {"year_key", Int64.Type}, {"trinn", Int64.Type}, {"kategori", type text}, {"question_key", type text}, {"svaralternativ_kode", type text}, {"svaralternativ_navn", type text}, {"er_alle_svar", type text}, {"score", type number}, {"andel_besvart", type number}, {"antall_besvart", Int64.Type}}, "en-US")
+
+		annotation PBI_ResultType = Table
+

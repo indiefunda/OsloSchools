@@ -11,7 +11,7 @@ annotation __PBI_TimeIntelligenceEnabled = 0
 
 annotation PBI_ProTooling = ["DevMode"]
 
-annotation PBI_QueryOrder = ["DataFolder","Skoler","Kommuner","Dato","Fag","Sporsmal","Karakterer","Grunnskolepoeng","NasjonaleProver","Elevtall","Ansatte","Kompetanse","Mobbetall","Trivselstall","MeasuresArchive"]
+annotation PBI_QueryOrder = ["DataFolder","Skoler","Kommuner","Dato","Fag","Sporsmal","Karakterer","Grunnskolepoeng","NasjonaleProver","Elevtall","Ansatte","Kompetanse","Mobbetall","Trivselstall","Skolemiljo","MeasuresArchive"]
 
 ref table Skoler
 ref table Kommuner
@@ -26,6 +26,7 @@ ref table Ansatte
 ref table Kompetanse
 ref table Mobbetall
 ref table Trivselstall
+ref table Skolemiljo
 ref table MeasuresArchive
 
 ref cultureInfo nb-NO

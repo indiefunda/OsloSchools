@@ -2,10 +2,10 @@
 
 A reproducible, file-based analytics pipeline and **Power BI** reporting solution covering primary and lower-secondary schools (*grunnskoler*) in **Oslo and Akershus**, built exclusively on open Norwegian public-sector APIs (Udir and SSB).
 
-- **Scope (Power BI model):** **455 primary & lower-secondary schools** across **22 municipalities** (160 Oslo, 295 Akershus; *barneskole 1–7*, *ungdomsskole 8–10*, *kombinert 1–10*, and *spesialskole*), all geocoded. *(The Bronze/Silver/Gold data layers cover all 604 school units, including upper-secondary schools.)*
+- **Scope (Power BI model):** **455 primary & lower-secondary schools** across **22 municipalities** (160 Oslo, 295 Akershus; *barneskole 1–7*, *ungdomsskole 8–10*, *kombinert 1–10*, and *spesialskole*), all geocoded. *(The Bronze/Silver/Gold data layers cover all 605 school units, including upper-secondary schools.)*
 - **Time horizon:** School years **2020–21 to 2026–27** (automatically discovers new school years when published by Udir).
-- **Power BI report:** 10 executive pages + 1 report-page tooltip, custom Nordic theme (`OsloSchoolsNordic.json`), 51 DAX measures, and 149 PBIR files validated against Microsoft's official Fabric JSON schemas.
-- **Automated quality assurance:** 97 Gold-layer integrity checks, 100% foreign-key verification across all 13 CSV tables, and an automated unit-test suite executed at the end of every pipeline run.
+- **Power BI report:** 11 executive pages + 1 report-page tooltip, custom Nordic theme (`OsloSchoolsNordic.json`), 61 DAX measures, and 166 PBIR files validated against Microsoft's official Fabric JSON schemas.
+- **Automated quality assurance:** 97 Gold-layer integrity checks, 100% foreign-key verification across all 14 CSV tables, and an automated unit-test suite executed at the end of every pipeline run.
 
 ---
 
@@ -22,7 +22,7 @@ Double-click **`start.bat`** (Windows) or run `python app.py` (cross-platform).
 
 ### 2. Open & Refresh in Power BI Desktop
 1. Open **`PowerBI/Report.pbip`** in Power BI Desktop.
-2. Click **Oppdater** (*Refresh*). All 13 CSV tables load via the portable **`DataFolder`** Power Query parameter with explicit `"en-US"` number parsing (safe on Norwegian `nb-NO` Windows installations).
+2. Click **Oppdater** (*Refresh*). All 14 CSV tables load via the portable **`DataFolder`** Power Query parameter with explicit `"en-US"` number parsing (safe on Norwegian `nb-NO` Windows installations).
    - If you move the repository folder, update `DataFolder` under *Transformer data → Rediger parametere* (or run `python scripts/build_pbip.py --data-dir "<path>"`).
 3. Save as **`PowerBI/Report.pbix`** when you want a single shareable file. Local-only Desktop caches (`.pbi/cache.abf`, `.pbi/localSettings.json`) are gitignored automatically.
 
@@ -39,11 +39,12 @@ For full table, column, and DAX measure definitions, see [`docs/data_dictionary.
 | 3 | **Nasjonale prøver** | Reading, Numeracy, and English (grades 5, 8, 9) — trends, municipality comparison, and 5th-grade mastery distribution (*Mestringsnivå 1–3*) |
 | 4 | **Ungdomsskole resultater** | Coursework vs. exam grades (*Karaktergap*), *grunnskolepoeng* trends, and subject breakdown (LK06/LK20 unified) |
 | 5 | **Trivsel og mobbing** | Composite bullying indicator (`EUIndeks_1398`), wellbeing (`EUIndeks_1379`), YoY delta, data coverage %, and follow-up table |
-| 6 | **Kompetanse og lærernorm** | Approved teacher competence (%), student/teacher ratio (*lærertetthet*) by grade band (1–4, 5–7, 8–10), and grade 1–4 teacher-norm compliance (`≤ 15`) |
-| 7 | **Ansatte og bemanning** | GSI staffing FTEs (*lærerårsverk*, *assistentårsverk*) and teachers/assistants per 100 students |
-| 8 | **Spesialundervisning** | Suppression-adjusted shares of special education and reinforced Norwegian (*forsterket norsk*), trends, and school scatter |
-| 9 | **Kvalitetsmatrise og risiko** | Multi-dimensional priority matrix combining academic index, bullying, competence, and staffing |
-| 10 | **Skolesammenligning** | Side-by-side multi-school benchmark view |
+| 6 | **Skolemiljø og trygghet** | Bullying types (verbal, social, physical, digital), perpetrator share (school & digital), reporting culture (*meldekultur*), and school safety / violence (*Trygt miljø*) |
+| 7 | **Kompetanse og lærernorm** | Approved teacher competence (%), student/teacher ratio (*lærertetthet*) by grade band (1–4, 5–7, 8–10), and grade 1–4 teacher-norm compliance (`≤ 15`) |
+| 8 | **Ansatte og bemanning** | GSI staffing FTEs (*lærerårsverk*, *assistentårsverk*) and teachers/assistants per 100 students |
+| 9 | **Spesialundervisning** | Suppression-adjusted shares of special education and reinforced Norwegian (*forsterket norsk*), trends, and school scatter |
+| 10 | **Kvalitetsmatrise og risiko** | Multi-dimensional priority matrix combining academic index, bullying, competence, and staffing |
+| 11 | **Skolesammenligning** | Side-by-side multi-school benchmark view |
 
 ---
 
@@ -62,7 +63,7 @@ Public APIs (NSR · Elevundersøkelsen · Udir Statistikkportalen · SSB Klass)
   gold/            5 dimensions + 11 fact tables
        │  Steps 11–12: Power BI CSV extract + read-only automated quality gate
        ▼
-  PowerBI/data/    13 CSVs loaded by PowerBI/Report.pbip (TMDL + 10-page PBIR)
+  PowerBI/data/    14 CSVs loaded by PowerBI/Report.pbip (TMDL + 11-page PBIR)
 ```
 
 ---
@@ -116,7 +117,7 @@ All sources are open Norwegian public datasets requiring no API keys.
 
 | Domain | Source | Coverage (Oslo + Akershus) | Years | In Power BI |
 |--------|--------|----------------------------|-------|-------------|
-| School master & coordinates | NSR | 455 grunnskoler (604 total units) | Current | Yes (`Skoler`) |
+| School master & coordinates | NSR | 455 grunnskoler (605 total units) | Current | Yes (`Skoler`) |
 | Counties & municipalities | SSB Klass | 2 counties, 22 municipalities | Current | Yes (`Kommuner`) |
 | Grades (standpunkt & exams) | USS (`ResultatFagG`) | ~155–163 ungdomsskoler | 2020–21 – 2025–26 | Yes (`Karakterer`) |
 | Grunnskolepoeng | USS (`ResultatG`) | ~155–162 ungdomsskoler | 2020–21 – 2025–26 | Yes (`Grunnskolepoeng`) |
@@ -126,8 +127,8 @@ All sources are open Norwegian public datasets requiring no API keys.
 | Teacher competence & *lærertetthet* | USS (`GSI`) | ~450 schools | 2020–21 – 2025–26 | Yes (`Kompetanse`) |
 | Bullying (composite + 3 core questions) | Elevundersøkelsen (`150`) | ~414–429 schools | 2021–22 – 2025–26 | Yes (`Mobbetall`) |
 | Wellbeing (*Trivsel*) | Elevundersøkelsen (`148`) | ~414–429 schools | 2021–22 – 2025–26 | Yes (`Trivselstall`) |
-| Bullying types, perpetrator, reporting & VGO bullying | Elevundersøkelsen (`149`, `153`) | ~405–429 GS; ~77–83 VGS | 2021–22 – 2025–26 | Gold only (`fact_tema`) |
-| School safety / violence (*Trygt miljø*) | Elevundersøkelsen (`149`) | Complete 2021–24; sparse 2024–26 due to upstream privacy suppression | 2021–22 – 2025–26 | Gold only (`fact_tema`) |
+| Bullying types, perpetrator, reporting & school safety (violence) | Elevundersøkelsen (`149`) | 422 schools (perpetrator), 242 (types), 183 (safety) | 2021–22 – 2025–26 | Yes (`Skolemiljo`) |
+| Upper-secondary (*VGO*) bullying | Elevundersøkelsen (`153`) | ~77–83 VGS schools | 2021–22 – 2025–26 | Gold only (`fact_tema`) |
 
 ### Pending / Future Extensions
 
@@ -135,7 +136,7 @@ All sources are open Norwegian public datasets requiring no API keys.
 |------|--------|-------|
 | **Upper-secondary (*videregående*) analytics** | Pending | VGO bullying is ingested into Bronze/Silver/Gold; VGO grades, absence, completion, and economy (`ResultatFagV`, `GjennomfoeringV`, `OekonomiV`) can be added via the same USS API. |
 | **Additional Elevundersøkelsen indicators** | Pending | Table `148` also provides *Støtte fra lærer*, *Mestring*, *Motivasjon*, *Læringskultur*, and *Elevdemokrati* at school level. |
-| **County/municipality-level violence series (2024–26)** | Pending | Following Udir's survey redesign, school-level violence cells are heavily suppressed from 2024–25 onward; county/municipality aggregates (`EnhetNivaa=2/3`) can be added for trend continuity. |
+| **County/municipality aggregates for *Trygt miljø* (violence)** | Not published by Udir | Because *Trygt miljø* is an optional survey theme, Udir only publishes school-level rows (`EnhetNivaa=4`) and leaves national/county/municipality cells blank (`None`); school-level cells are also heavily suppressed from 2024–25 onward. |
 | **Staff / parent surveys (*Lærer- og Foreldreundersøkelsen*)** | Not available in open APIs | Published by Udir only as national/county reports, not at individual school level. |
 | **Detailed minority-language counts** | Privacy-restricted | Open data provides GSI *forsterket opplæring i norsk* as a proxy; full counts require formal data access (*innsyn*) from Udir. |
 
@@ -146,7 +147,7 @@ All sources are open Norwegian public datasets requiring no API keys.
 - **Privacy suppression (`*`) preserved as `NULL`:** Suppressed cells are never converted to `0`. Ratio measures for *spesialundervisning* and *forsterket norsk* restrict the denominator strictly to schools with unsuppressed values, and *Datadekning mobbing %* makes suppression transparent directly in the report.
 - **Administrative reform normalization:** Historical Viken (`30`) county and municipality codes (2020–23) are mapped cleanly to current Akershus (`32`) and Oslo (`0301`) with zero duplicate keys.
 - **API safeguard checks:** `validate_bronze.py` verifies complete pagination (`RaderTotalt`) and detects silent API year-fallback contamination (e.g., cancelled COVID exam years).
-- **End-to-end automated quality gate (`scripts/quality_gate.py`):** Runs as Step 12 of every update — read-only verification of all Gold primary keys and domain bounds, 100% foreign-key coverage across all 13 Power BI CSVs, PBIR schema validity across all 149 report files, Desktop compatibility rules, and updater app health.
+- **End-to-end automated quality gate (`scripts/quality_gate.py`):** Runs as Step 12 of every update — read-only verification of all Gold primary keys and domain bounds, 100% foreign-key coverage across all 14 Power BI CSVs, PBIR schema validity across all 166 report files, Desktop compatibility rules, and updater app health.
 
 ---
 
@@ -162,10 +163,10 @@ OsloSchools/
 ├── PowerBI/
 │   ├── Report.pbip            # Power BI Project entry point (TMDL + PBIR)
 │   ├── Report.pbix            # Saved single-file Power BI bundle
-│   ├── Report.SemanticModel/  # TMDL model (13 CSV tables + MeasuresArchive)
-│   ├── Report.Report/         # Nordic theme + 10 executive pages + tooltip
+│   ├── Report.SemanticModel/  # TMDL model (14 CSV tables + MeasuresArchive)
+│   ├── Report.Report/         # Nordic theme + 11 executive pages + tooltip
 │   ├── _schemas/              # Official Microsoft Fabric PBIR schemas (offline validation)
-│   └── data/*.csv             # 13 UTF-8 CSV extracts loaded by Power BI
+│   └── data/*.csv             # 14 UTF-8 CSV extracts loaded by Power BI
 ├── scripts/
 │   ├── pipeline.py            # 12-step data-refresh orchestrator (--local for fast rebuild)
 │   ├── build_skole_fylke_mapping.py / build_uss_skole_id_mapping.py / build_school_details.py
