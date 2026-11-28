@@ -2,7 +2,7 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
   "name": "indeks_hjelp",
   "displayName": "Indeks – forklaring",
-  "displayOption": "FitToPage",
+  "displayOption": "ActualSize",
   "height": 280,
   "width": 400,
   "objects": {
@@ -48,5 +48,11 @@
       }
     ]
   },
-  "type": "Tooltip"
+  "type": "Tooltip",
+  "visibility": "HiddenInViewMode",
+  "pageBinding": {
+    "name": "indeks_hjelp_binding",
+    "type": "Tooltip",
+    "parameters": []
+  }
 }

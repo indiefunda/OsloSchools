@@ -3,38 +3,49 @@
   "name": "note_datakvalitet",
   "position": {
     "x": 16,
-    "y": 940,
+    "y": 924,
     "z": 1000,
     "width": 252,
-    "height": 124,
+    "height": 140,
     "tabOrder": 0
   },
   "visual": {
-    "visualType": "card",
-    "query": {
-      "queryState": {
-        "Values": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "MeasuresArchive"
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Datakvalitet",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontSize": "8.5pt",
+                      "color": "#1B365D",
+                      "fontWeight": "bold"
                     }
-                  },
-                  "Property": "Datakvalitet-notat"
-                }
+                  }
+                ]
               },
-              "queryRef": "MeasuresArchive.Datakvalitet-notat",
-              "nativeQueryRef": "Datakvalitet-notat",
-              "displayName": "Datakvalitet-notat"
-            }
-          ]
+              {
+                "textRuns": [
+                  {
+                    "value": "Prikking (*) håndteres som NULL (aldri 0). Andeler for spesialundervisning og forsterket norsk beregnes kun over skoler med uprikkede tall. Alle KPI-er viser siste tilgjengelige år i utvalget.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "8pt",
+                      "color": "#475569"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
         }
-      }
+      ]
     },
-    "drillFilterOtherVisuals": true,
     "visualContainerObjects": {
       "background": [
         {
@@ -143,59 +154,20 @@
           }
         }
       ],
-      "title": [
+      "padding": [
         {
           "properties": {
-            "show": {
+            "top": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
-                }
-              }
-            }
-          }
-        }
-      ]
-    },
-    "objects": {
-      "labels": [
-        {
-          "properties": {
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "9D"
+                  "Value": "8D"
                 }
               }
             },
-            "color": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#475569'"
-                    }
-                  }
-                }
-              }
-            },
-            "fontFamily": {
+            "left": {
               "expr": {
                 "Literal": {
-                  "Value": "'Segoe UI'"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "categoryLabels": [
-        {
-          "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
+                  "Value": "10D"
                 }
               }
             }

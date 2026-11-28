@@ -1108,6 +1108,49 @@ def header_banner(title, subtitle):
     }
 
 
+def textbox_card(name, x, y, w, h, paragraphs, bg=CARD_BG, border=True,
+                 shadow=False, pad_top=10, pad_left=12, z=1000):
+    """Left-aligned styled textbox (clean word-wrap, never clips like classic card)."""
+    return {
+        "$schema": SCHEMA_VC,
+        "name": name,
+        "position": {"x": x, "y": y, "z": z, "width": w, "height": h, "tabOrder": 0},
+        "visual": {
+            "visualType": "textbox",
+            "objects": {
+                "general": [{
+                    "properties": {
+                        "paragraphs": paragraphs,
+                    }
+                }]
+            },
+            "visualContainerObjects": {
+                "background": [{"properties": {
+                    "show": lit("true"),
+                    "color": solid(bg),
+                    "transparency": lit("0D"),
+                }}],
+                "border": [{"properties": {
+                    "show": lit("true" if border else "false"),
+                    "color": solid(BORDER_CLR),
+                    "radius": lit("10D"),
+                }}],
+                "dropShadow": [{"properties": {
+                    "show": lit("true" if shadow else "false"),
+                    "color": solid(TEXT_DARK),
+                    "position": lit("'Outer'"),
+                    "preset": lit("'BottomRight'"),
+                    "transparency": lit("90L"),
+                }}],
+                "padding": [{"properties": {
+                    "top": lit(f"{pad_top}D"),
+                    "left": lit(f"{pad_left}D"),
+                }}],
+            },
+        },
+    }
+
+
 def visual(name, vtype, x, y, w, h, query_state, sort_desc=None, sort_asc=None,
            title=None, subtitle=None, tooltip_page=None, objects=None,
            z=1000, border=True, shadow=True, title_size=11):
@@ -1124,9 +1167,10 @@ def visual(name, vtype, x, y, w, h, query_state, sort_desc=None, sort_asc=None,
     if objects:
         vis["objects"] = objects
     if tooltip_page:
-        # Report-page tooltips are a *container* setting. Power BI Desktop
-        # silently deletes the binding if it is written under visual.objects.
+        # Report-page tooltips are a *container* setting, and card/tableEx visuals
+        # default visualTooltip.show to FALSE in Power BI Desktop unless turned on.
         vis["visualContainerObjects"]["visualTooltip"] = [{"properties": {
+            "show": lit("true"),
             "type": lit("'ReportPage'"),
             "section": lit(f"'{tooltip_page}'"),
         }}]
@@ -1376,10 +1420,23 @@ def standard_rail(include_niva=True, include_fag=None, include_trinn=False,
     if include_aar:
         items.append(slicer("slicer_aar", 16, y, "Dato", "skoleaar", "Skoleår", h=86))
         y += 86 + gap
-    # Data-quality info box at bottom of left rail
-    if y + 120 <= 1064:
-        items.append(footnote_card("note_datakvalitet", 16, 940, 252, 124,
-                                   prop="Datakvalitet-notat", tooltip_page=None))
+    # Data-quality info box at bottom of left rail (left-aligned textbox so it never clips)
+    if y <= 912:
+        items.append(textbox_card(
+            "note_datakvalitet", 16, 924, 252, 140,
+            paragraphs=[
+                {"textRuns": [{
+                    "value": "Datakvalitet",
+                    "textStyle": {"fontFamily": "Segoe UI Semibold", "fontSize": "8.5pt",
+                                  "color": NAVY, "fontWeight": "bold"},
+                }]},
+                {"textRuns": [{
+                    "value": "Prikking (*) håndteres som NULL (aldri 0). Andeler for spesialundervisning og forsterket norsk beregnes kun over skoler med uprikkede tall. Alle KPI-er viser siste tilgjengelige år i utvalget.",
+                    "textStyle": {"fontFamily": "Segoe UI", "fontSize": "8pt", "color": TEXT_MUTED},
+                }]},
+            ],
+            pad_top=8, pad_left=10,
+        ))
     return items
 
 
@@ -2004,10 +2061,41 @@ def build_pages():
 
     # ================ TOOLTIP PAGE: INDEKS-FORKLARING ================
     ptip = [
-        kpi_card(
-            "tip_forklaring", 8, 8, "Forklaring akademisk indeks detaljert",
-            "Akademisk indeks — metode og vekting", fmt=None,
-            w=384, h=264, font=9, color=TEXT_DARK,
+        textbox_card(
+            "tip_forklaring", 8, 8, 384, 264,
+            paragraphs=[
+                {"textRuns": [{
+                    "value": "Akademisk indeks — metode og vekting",
+                    "textStyle": {"fontFamily": "Segoe UI Semibold", "fontSize": "11pt",
+                                  "color": NAVY, "fontWeight": "bold"},
+                }]},
+                {"textRuns": [{
+                    "value": "Vektet snitt av nasjonale prøver (skalapoeng, landssnitt = 50):",
+                    "textStyle": {"fontFamily": "Segoe UI", "fontSize": "9pt", "color": TEXT_DARK},
+                }]},
+                {"textRuns": [{
+                    "value": "• Regning 60 %   ·   Lesing 30 %   ·   Engelsk 10 %",
+                    "textStyle": {"fontFamily": "Segoe UI Semibold", "fontSize": "9pt",
+                                  "color": SKY, "fontWeight": "bold"},
+                }]},
+                {"textRuns": [{
+                    "value": "Vektene normaliseres til prøvene skolen faktisk har, slik at en skole uten engelsk ikke straffes.",
+                    "textStyle": {"fontFamily": "Segoe UI", "fontSize": "8.5pt", "color": TEXT_MUTED},
+                }]},
+                {"textRuns": [{
+                    "value": "• Barneskole (1–7): 5. trinn",
+                    "textStyle": {"fontFamily": "Segoe UI", "fontSize": "8.5pt", "color": TEXT_DARK},
+                }]},
+                {"textRuns": [{
+                    "value": "• Ungdomsskole (8–10): 8. og 9. trinn",
+                    "textStyle": {"fontFamily": "Segoe UI", "fontSize": "8.5pt", "color": TEXT_DARK},
+                }]},
+                {"textRuns": [{
+                    "value": "• Kombinert (1–10): gjennomsnitt av begge nivåindeksene",
+                    "textStyle": {"fontFamily": "Segoe UI", "fontSize": "8.5pt", "color": TEXT_DARK},
+                }]},
+            ],
+            border=True, shadow=False, pad_top=10, pad_left=12,
         ),
     ]
 
@@ -2281,8 +2369,16 @@ def disk_semantic_and_layout_checks(strict_layout_pages=None, warnings=None):
     page_types = {}
     for pdir in sorted(d for d in pages_dir.iterdir() if d.is_dir()):
         if (pdir / "page.json").exists():
-            page_types[pdir.name] = json.loads(
-                (pdir / "page.json").read_text(encoding="utf-8")).get("type")
+            pj = json.loads((pdir / "page.json").read_text(encoding="utf-8"))
+            page_types[pdir.name] = pj.get("type")
+            if pj.get("type") == "Tooltip":
+                pb = pj.get("pageBinding") or {}
+                if pb.get("type") != "Tooltip" or not pb.get("name"):
+                    errors.append(f"{pdir.name}/page.json: Tooltip page missing pageBinding(type='Tooltip')")
+                if pj.get("visibility") != "HiddenInViewMode":
+                    errors.append(f"{pdir.name}/page.json: Tooltip page should have visibility='HiddenInViewMode'")
+                if pj.get("displayOption") != "ActualSize":
+                    errors.append(f"{pdir.name}/page.json: Tooltip page should have displayOption='ActualSize'")
 
     def check_refs(obj, loc):
         hits = []
@@ -2325,6 +2421,9 @@ def disk_semantic_and_layout_checks(strict_layout_pages=None, warnings=None):
                     target = sec.strip("'")
                     if page_types.get(target) != "Tooltip":
                         errors.append(f"{loc}: tooltip page '{target}' missing or not a Tooltip page")
+                    show_val = props.get("show", {}).get("expr", {}).get("Literal", {}).get("Value")
+                    if show_val != "true":
+                        errors.append(f"{loc}: visualTooltip missing show=true (Desktop defaults card/table tooltips to OFF)")
             pos = vj.get("position", {})
             boxes.append((vd.name, pos["x"], pos["y"],
                           pos["x"] + pos["width"], pos["y"] + pos["height"]))
@@ -2486,7 +2585,7 @@ def main():
             "$schema": SCHEMA_PAGE,
             "name": pid,
             "displayName": page["display"],
-            "displayOption": "FitToPage",
+            "displayOption": "ActualSize" if page.get("type") == "Tooltip" else "FitToPage",
             "height": page.get("height", 1080),
             "width": page.get("width", 1920),
             "objects": {
@@ -2499,6 +2598,14 @@ def main():
         }
         if page.get("type"):
             page_obj["type"] = page["type"]
+        if page.get("type") == "Tooltip":
+            # PBIR requires pageBinding + HiddenInViewMode for report-page tooltips to bind cleanly.
+            page_obj["visibility"] = "HiddenInViewMode"
+            page_obj["pageBinding"] = {
+                "name": f"{pid}_binding",
+                "type": "Tooltip",
+                "parameters": [],
+            }
         (pdir / "page.json").write_text(
             json.dumps(page_obj, indent=2, ensure_ascii=False), encoding="utf-8")
         for v in page["visuals"]:
