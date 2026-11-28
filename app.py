@@ -3,7 +3,7 @@
 OsloSchools one-button updater — local web UI + live console progress.
 
 Serves a local web dashboard at http://127.0.0.1:8785 that runs the full
-pipeline (bronze -> silver -> gold -> Power BI CSV -> PBIP -> quality gate)
+data refresh (bronze -> silver -> gold -> Power BI CSV -> quality gate)
 while streaming real-time progress simultaneously to BOTH the browser UI and
 the console window. Uses only the Python standard library.
 
@@ -329,13 +329,13 @@ PAGE = r"""<!doctype html>
     <span id="elapsed"></span>
     <div class="actions">
       <button id="runFull" onclick="startRun('full')">▶ Kjør full oppdatering</button>
-      <button id="runLocal" onclick="startRun('local')" title="Hopp over API-nedlasting; bygg Silver, Gold, CSV, PBIP og kjør kvalitetstester på ~5 sek">⚡ Kun lokal rebuild</button>
+      <button id="runLocal" onclick="startRun('local')" title="Hopp over API-nedlasting; bygg Silver, Gold, CSV og kjør kvalitetstester på ~25 sek">⚡ Kun lokal rebuild</button>
     </div>
   </div>
 
   <div class="prog-wrap">
     <div class="prog-head">
-      <span id="progLabel">Venter på start (0 av 13 steg)</span>
+      <span id="progLabel">Venter på start (0 av 12 steg)</span>
       <span id="progPct">0 %</span>
     </div>
     <div class="prog-track"><div id="progBar"></div></div>
@@ -359,7 +359,7 @@ PAGE = r"""<!doctype html>
 
   <p class="note">
     <b>Full oppdatering</b> kjører steg 1–7 (API-innhenting fra Udir/NSR/SSB), steg 8–10 (validering, silver &amp; gold parquet),
-    steg 11–12 (Power BI CSV &amp; <code>PowerBI/Report.pbip</code>) og steg 13 (automatisk kvalitetssjekk).
+    steg 11 (<code>PowerBI/data/*.csv</code>) og steg 12 (automatisk kvalitetssjekk). Selve Power BI-rapporten (<code>Report.pbip</code>) røres ikke.
     <b>Kun lokal rebuild</b> hopper over steg 1–7 og bygger alt lokalt på sekunder.
   </p>
 </div>

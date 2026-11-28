@@ -233,8 +233,14 @@ class TestPBIPQuality(unittest.TestCase):
 
 class TestPipelineAndApp(unittest.TestCase):
     def test_pipeline_steps_and_unbuffered_config(self):
-        self.assertGreaterEqual(len(pipeline.STEPS), 13)
+        self.assertEqual(len(pipeline.STEPS), 12)
         self.assertIn("jsonschema", pipeline.REQUIREMENTS)
+        scripts = [script for _, script in pipeline.STEPS]
+        self.assertNotIn(
+            "build_pbip.py",
+            scripts,
+            "Routine data refreshes must NOT overwrite PowerBI/Report.pbip",
+        )
         for name, script in pipeline.STEPS:
             self.assertTrue((REPO / "scripts" / script).is_file(), f"Missing pipeline script: {script} ({name})")
         src = (REPO / "scripts" / "pipeline.py").read_text(encoding="utf-8")

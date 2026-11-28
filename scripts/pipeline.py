@@ -2,9 +2,14 @@
 """
 OsloSchools one-button pipeline.
 
-Runs the full update in order:
+Runs the full data refresh in order:
   bronze ingestion -> bronze validation -> silver -> gold -> Power BI CSV ->
-  Power BI PBIP (TMDL + PBIR) -> automated quality gate (CSV + schemas + tests).
+  automated quality gate (read-only verification of CSV, TMDL/PBIR & tests).
+
+The Power BI report definition (PowerBI/Report.pbip) is NOT modified by routine
+data refreshes — it stays locked so manual edits in Power BI Desktop are never
+overwritten. (Use `python scripts/build_pbip.py` manually only when intentionally
+changing the semantic model or regenerating pages from code.)
 
 Each step runs as an unbuffered subprocess (`python -u`); output lines stream
 live to the callback so both the console and the local web UI show real-time
@@ -12,13 +17,13 @@ progress.
 
 Usage:
   python scripts/pipeline.py            # full update (API ingest + local build + tests)
-  python scripts/pipeline.py --local    # skip API ingest; rebuild silver/gold/CSV/PBIP + tests
+  python scripts/pipeline.py --local    # skip API ingest; rebuild silver/gold/CSV + tests
 
 Programmatic:
   from pipeline import run_pipeline, ensure_dependencies
   run_pipeline(log=print, on_step=None, skip_ingest=False) -> bool
 
-Steps (13):
+Steps (12):
   1   School<->county mapping        build_skole_fylke_mapping.py
   2   USS skole_id join key          build_uss_skole_id_mapping.py
   3   School details + coordinates   build_school_details.py
@@ -30,8 +35,7 @@ Steps (13):
   9   Silver layer (parquet)         build_silver.py
   10  Gold star model (parquet)      build_gold.py
   11  Power BI CSV extract           export_powerbi_csv.py
-  12  Power BI project (PBIP)        build_pbip.py
-  13  Quality gate (CSV + tests)     quality_gate.py
+  12  Quality gate (CSV + tests)     quality_gate.py
 """
 
 import argparse
@@ -59,8 +63,7 @@ STEPS = [
     ("Silver-laget (renset parquet)", "build_silver.py"),
     ("Gold-laget (Power BI stjernemodell)", "build_gold.py"),
     ("Power BI CSV-uttrekk", "export_powerbi_csv.py"),
-    ("Power BI-prosjekt (PBIP)", "build_pbip.py"),
-    ("Kvalitetssjekk (CSV, PBIP & tester)", "quality_gate.py"),
+    ("Kvalitetssjekk (CSV, modell & tester)", "quality_gate.py"),
 ]
 
 REQUIREMENTS = ["pandas", "pyarrow", "jsonschema"]

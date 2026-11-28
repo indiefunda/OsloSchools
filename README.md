@@ -16,7 +16,7 @@ Double-click **`start.bat`** (Windows) or run `python app.py` (cross-platform).
 
 - Creates `.venv` and installs dependencies (`pandas`, `pyarrow`, `jsonschema`) automatically on first run.
 - Opens the local web dashboard at **`http://127.0.0.1:8785`** (automatically selects the next free port if occupied).
-- Click **▶ Kjør full oppdatering** for a full API + build + test run, or **⚡ Kun lokal rebuild** to rebuild Silver, Gold, CSV, PBIP, and run all quality checks locally in ~30 seconds.
+- Click **▶ Kjør full oppdatering** for a full API + data build + quality gate run, or **⚡ Kun lokal rebuild** to rebuild Silver, Gold, CSVs, and run all quality checks locally in ~25 seconds. Routine refreshes only update data (`PowerBI/data/*.csv`) and never touch `PowerBI/Report.pbip` or `Report.pbix`.
 - Live step-by-step progress streams simultaneously to both the browser dashboard and the console window.
 - CLI alternatives: `python scripts/pipeline.py` (full) or `python scripts/pipeline.py --local` (local rebuild + quality gate).
 
@@ -60,9 +60,9 @@ Public APIs (NSR · Elevundersøkelsen · Udir Statistikkportalen · SSB Klass)
        │  Step 10: Star-schema modeling + 97 integrity checks (Parquet)
        ▼
   gold/            5 dimensions + 11 fact tables
-       │  Steps 11–13: Power BI CSV extract + PBIP generation + automated quality gate
+       │  Steps 11–12: Power BI CSV extract + read-only automated quality gate
        ▼
-  PowerBI/         13 CSVs + TMDL semantic model (51 measures) + 10-page PBIR report
+  PowerBI/data/    13 CSVs loaded by PowerBI/Report.pbip (TMDL + 10-page PBIR)
 ```
 
 ---
@@ -146,7 +146,7 @@ All sources are open Norwegian public datasets requiring no API keys.
 - **Privacy suppression (`*`) preserved as `NULL`:** Suppressed cells are never converted to `0`. Ratio measures for *spesialundervisning* and *forsterket norsk* restrict the denominator strictly to schools with unsuppressed values, and *Datadekning mobbing %* makes suppression transparent directly in the report.
 - **Administrative reform normalization:** Historical Viken (`30`) county and municipality codes (2020–23) are mapped cleanly to current Akershus (`32`) and Oslo (`0301`) with zero duplicate keys.
 - **API safeguard checks:** `validate_bronze.py` verifies complete pagination (`RaderTotalt`) and detects silent API year-fallback contamination (e.g., cancelled COVID exam years).
-- **End-to-end automated quality gate (`scripts/quality_gate.py`):** Runs as Step 13 of every update — verifies all Gold primary keys and domain bounds, 100% foreign-key coverage across all 13 Power BI CSVs, PBIR schema validity across all 149 report files, Desktop compatibility rules, and updater app health.
+- **End-to-end automated quality gate (`scripts/quality_gate.py`):** Runs as Step 12 of every update — read-only verification of all Gold primary keys and domain bounds, 100% foreign-key coverage across all 13 Power BI CSVs, PBIR schema validity across all 149 report files, Desktop compatibility rules, and updater app health.
 
 ---
 
@@ -168,17 +168,17 @@ OsloSchools/
 │   ├── _schemas/              # Official Microsoft Fabric PBIR schemas (offline validation)
 │   └── data/*.csv             # 13 UTF-8 CSV extracts loaded by Power BI
 ├── scripts/
-│   ├── pipeline.py            # 13-step orchestrator (--local for fast rebuild)
+│   ├── pipeline.py            # 12-step data-refresh orchestrator (--local for fast rebuild)
 │   ├── build_skole_fylke_mapping.py / build_uss_skole_id_mapping.py / build_school_details.py
 │   ├── ingest_elevundersokelsen.py / ingest_karakterer.py / ingest_ressurser.py / ingest_geografi.py
 │   ├── validate_bronze.py     # Bronze data quality & completeness audit
 │   ├── build_silver.py        # Cleaned & typed Parquet tables
 │   ├── build_gold.py          # Star-schema Parquet + 97 integrity checks
 │   ├── export_powerbi_csv.py  # Compact grunnskole CSV export
-│   ├── build_pbip.py          # Desktop-canonical TMDL/PBIR generator & schema validator
 │   ├── check_powerbi_csv.py   # Standalone CSV referential-integrity check
-│   ├── fetch_pbir_schemas.py  # Offline Fabric PBIR schema downloader
-│   └── quality_gate.py        # Final validation step (CSV + unittest + freshness summary)
+│   ├── quality_gate.py        # Final read-only validation step (CSV + unittest + freshness)
+│   ├── build_pbip.py          # Developer tool: regenerate TMDL/PBIR from code (not run on refresh)
+│   └── fetch_pbir_schemas.py  # Developer tool: download official Fabric PBIR schemas offline
 ├── tests/
 │   └── test_data_quality.py   # Automated end-to-end test suite
 ├── bronze/                    # Raw API JSON archives

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Final automated quality gate for OsloSchools (Pipeline Step 13).
+Final automated quality gate for OsloSchools (Pipeline Step 12).
 
 Runs:
   1. Power BI CSV referential-integrity & schema check (scripts/check_powerbi_csv.py)

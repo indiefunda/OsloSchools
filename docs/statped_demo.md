@@ -107,7 +107,8 @@ Power BI-skjemaer.»
    mobbe-globben skiller offer-spørsmål fra indeks/typer/utøver, og
    GSI-kolonner er verifisert direkte mot Udirs live metadata.
 5. **Automatisk årlig oppdatering.** Nye skoleår oppdages automatisk i
-   API-ene, og hele løpet verifiseres i steg 13 (`scripts/quality_gate.py`).
+   API-ene, og hele dataløpet verifiseres i steg 12 (`scripts/quality_gate.py`)
+   uten å overskrive Power BI-rapporten.
 
 ---
 
@@ -116,10 +117,10 @@ Power BI-skjemaer.»
 - **Kilde-API-er:** `data-nsr.udir.no` (NSR), `api.statistikkbanken.udir.no`
   (Elevundersøkelsen), `statistikkportalen.udir.no` (USS: karakterer, poeng,
   nasjonale prøver, GSI), SSB Klass (geografi).
-- **Dataløp (13 steg):** `build_skole_fylke_mapping.py` →
+- **Dataløp (12 steg):** `build_skole_fylke_mapping.py` →
   `build_uss_skole_id_mapping.py` → `build_school_details.py` → `ingest_*` →
   `validate_bronze.py` → `build_silver.py` → `build_gold.py` →
-  `export_powerbi_csv.py` → `build_pbip.py` → `quality_gate.py`.
+  `export_powerbi_csv.py` → `quality_gate.py`.
 - **Semantisk modell:** Stjerneskjema med 5 dimensjoner (`Skoler`, `Kommuner`,
   `Dato`, `Fag`, `Sporsmal`), 8 faktatabeller (`Karakterer`,
   `Grunnskolepoeng`, `NasjonaleProver`, `Elevtall`, `Ansatte`, `Kompetanse`,
