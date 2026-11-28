@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
   "name": "scatter_komp_indeks",
   "position": {
     "x": 284,
     "y": 624,
     "z": 1000,
-    "height": 440,
     "width": 796,
+    "height": 440,
     "tabOrder": 0
   },
   "visual": {
@@ -28,28 +28,48 @@
               },
               "queryRef": "Skoler.navn_unik",
               "nativeQueryRef": "Skole",
-              "active": true,
-              "displayName": "Skole"
+              "displayName": "Skole",
+              "active": true
             }
           ]
         },
-        "Series": {
+        "X": {
           "projections": [
             {
               "field": {
-                "Column": {
+                "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Skoler"
+                      "Entity": "MeasuresArchive"
                     }
                   },
-                  "Property": "fylkesnavn"
+                  "Property": "Godkjent lærerkompetanse %"
                 }
               },
-              "queryRef": "Skoler.fylkesnavn",
-              "nativeQueryRef": "fylkesnavn",
-              "active": true,
-              "displayName": "fylkesnavn"
+              "queryRef": "MeasuresArchive.Godkjent lærerkompetanse %",
+              "nativeQueryRef": "Godkjent lærerkompetanse %",
+              "displayName": "Godkjent lærerkompetanse %",
+              "format": "0.0%"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MeasuresArchive"
+                    }
+                  },
+                  "Property": "Akademisk indeks"
+                }
+              },
+              "queryRef": "MeasuresArchive.Akademisk indeks",
+              "nativeQueryRef": "Akademisk indeks",
+              "displayName": "Akademisk indeks",
+              "format": "0.0"
             }
           ]
         },
@@ -70,6 +90,26 @@
               "nativeQueryRef": "Antall elever",
               "displayName": "Antall elever",
               "format": "#,##0"
+            }
+          ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Skoler"
+                    }
+                  },
+                  "Property": "fylkesnavn"
+                }
+              },
+              "queryRef": "Skoler.fylkesnavn",
+              "nativeQueryRef": "fylkesnavn",
+              "displayName": "fylkesnavn",
+              "active": true
             }
           ]
         },
@@ -108,134 +148,10 @@
               "format": "#,##0"
             }
           ]
-        },
-        "X": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "MeasuresArchive"
-                    }
-                  },
-                  "Property": "Godkjent lærerkompetanse %"
-                }
-              },
-              "queryRef": "MeasuresArchive.Godkjent lærerkompetanse %",
-              "nativeQueryRef": "Godkjent lærerkompetanse %",
-              "active": true,
-              "displayName": "Godkjent lærerkompetanse %",
-              "format": "0.0%"
-            }
-          ]
-        },
-        "Y": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "MeasuresArchive"
-                    }
-                  },
-                  "Property": "Akademisk indeks"
-                }
-              },
-              "queryRef": "MeasuresArchive.Akademisk indeks",
-              "nativeQueryRef": "Akademisk indeks",
-              "displayName": "Akademisk indeks",
-              "format": "0.0"
-            }
-          ]
         }
       }
     },
-    "objects": {
-      "categoryAxis": [
-        {
-          "properties": {
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "9D"
-                }
-              }
-            },
-            "gridlineShow": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "gridlineColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#F1F5F9'"
-                    }
-                  }
-                }
-              }
-            }
-          }
-        }
-      ],
-      "valueAxis": [
-        {
-          "properties": {
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "9D"
-                }
-              }
-            },
-            "gridlineShow": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "gridlineColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#F1F5F9'"
-                    }
-                  }
-                }
-              }
-            }
-          }
-        }
-      ],
-      "legend": [
-        {
-          "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "position": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Top'"
-                }
-              }
-            }
-          }
-        }
-      ]
-    },
+    "drillFilterOtherVisuals": true,
     "visualContainerObjects": {
       "background": [
         {
@@ -435,6 +351,89 @@
         }
       ]
     },
-    "drillFilterOtherVisuals": true
+    "objects": {
+      "categoryAxis": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            },
+            "gridlineShow": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "gridlineColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F1F5F9'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "valueAxis": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            },
+            "gridlineShow": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "gridlineColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F1F5F9'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "legend": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "position": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Top'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
   }
 }

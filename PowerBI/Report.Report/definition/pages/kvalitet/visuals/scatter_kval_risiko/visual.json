@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
   "name": "scatter_kval_risiko",
   "position": {
     "x": 284,
     "y": 212,
     "z": 1000,
-    "height": 408,
     "width": 796,
+    "height": 408,
     "tabOrder": 0
   },
   "visual": {
@@ -28,28 +28,48 @@
               },
               "queryRef": "Skoler.navn_unik",
               "nativeQueryRef": "Skole",
-              "active": true,
-              "displayName": "Skole"
+              "displayName": "Skole",
+              "active": true
             }
           ]
         },
-        "Series": {
+        "X": {
           "projections": [
             {
               "field": {
-                "Column": {
+                "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Skoler"
+                      "Entity": "MeasuresArchive"
                     }
                   },
-                  "Property": "skolekategori"
+                  "Property": "Akademisk indeks"
                 }
               },
-              "queryRef": "Skoler.skolekategori",
-              "nativeQueryRef": "skolekategori",
-              "active": true,
-              "displayName": "skolekategori"
+              "queryRef": "MeasuresArchive.Akademisk indeks",
+              "nativeQueryRef": "Akademisk indeks",
+              "displayName": "Akademisk indeks",
+              "format": "0.0"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MeasuresArchive"
+                    }
+                  },
+                  "Property": "Andel mobbet (sammensatt)"
+                }
+              },
+              "queryRef": "MeasuresArchive.Andel mobbet (sammensatt)",
+              "nativeQueryRef": "Andel mobbet (sammensatt)",
+              "displayName": "Andel mobbet (sammensatt)",
+              "format": "0.0%"
             }
           ]
         },
@@ -70,6 +90,26 @@
               "nativeQueryRef": "Antall elever",
               "displayName": "Antall elever",
               "format": "#,##0"
+            }
+          ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Skoler"
+                    }
+                  },
+                  "Property": "skolekategori"
+                }
+              },
+              "queryRef": "Skoler.skolekategori",
+              "nativeQueryRef": "skolekategori",
+              "displayName": "skolekategori",
+              "active": true
             }
           ]
         },
@@ -124,134 +164,10 @@
               "format": "0.0%"
             }
           ]
-        },
-        "X": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "MeasuresArchive"
-                    }
-                  },
-                  "Property": "Akademisk indeks"
-                }
-              },
-              "queryRef": "MeasuresArchive.Akademisk indeks",
-              "nativeQueryRef": "Akademisk indeks",
-              "active": true,
-              "displayName": "Akademisk indeks",
-              "format": "0.0"
-            }
-          ]
-        },
-        "Y": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "MeasuresArchive"
-                    }
-                  },
-                  "Property": "Andel mobbet (sammensatt)"
-                }
-              },
-              "queryRef": "MeasuresArchive.Andel mobbet (sammensatt)",
-              "nativeQueryRef": "Andel mobbet (sammensatt)",
-              "displayName": "Andel mobbet (sammensatt)",
-              "format": "0.0%"
-            }
-          ]
         }
       }
     },
-    "objects": {
-      "categoryAxis": [
-        {
-          "properties": {
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "9D"
-                }
-              }
-            },
-            "gridlineShow": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "gridlineColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#F1F5F9'"
-                    }
-                  }
-                }
-              }
-            }
-          }
-        }
-      ],
-      "valueAxis": [
-        {
-          "properties": {
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "9D"
-                }
-              }
-            },
-            "gridlineShow": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "gridlineColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#F1F5F9'"
-                    }
-                  }
-                }
-              }
-            }
-          }
-        }
-      ],
-      "legend": [
-        {
-          "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "position": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Top'"
-                }
-              }
-            }
-          }
-        }
-      ]
-    },
+    "drillFilterOtherVisuals": true,
     "visualContainerObjects": {
       "background": [
         {
@@ -451,6 +367,89 @@
         }
       ]
     },
-    "drillFilterOtherVisuals": true
+    "objects": {
+      "categoryAxis": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            },
+            "gridlineShow": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "gridlineColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F1F5F9'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "valueAxis": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            },
+            "gridlineShow": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "gridlineColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F1F5F9'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "legend": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "position": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Top'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
   }
 }

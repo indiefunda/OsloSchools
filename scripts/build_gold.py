@@ -5,9 +5,9 @@ GOLD LAYER builder — Power BI star schema for OsloSchools.
 Reads the silver parquet tables and writes the star model to /gold/:
 
   Dimensions:
-    dim_school      one row per school (578) - map coordinates, area keys
+    dim_school      one row per school/unit (604) - map coordinates, area keys
     dim_area        counties + municipalities (+ computed centroids for maps)
-    dim_date        school years (2020-21 .. 2025-26)
+    dim_date        school years (2020-21 .. 2026-27)
     dim_subject     grade subjects + national-test subjects
     dim_question    Elevundersøkelsen questions (mobbing/trivsel/tema)
 

@@ -11,7 +11,7 @@
       "type": "SharedResources"
     },
     "customTheme": {
-      "name": "OsloSchoolsNordic",
+      "name": "OsloSchoolsNordic.json",
       "reportVersionAtImport": {
         "visual": "2.12.0",
         "report": "3.4.0",
@@ -65,8 +65,8 @@
       "type": "RegisteredResources",
       "items": [
         {
-          "name": "OsloSchoolsNordic",
-          "path": "OsloSchoolsNordic",
+          "name": "OsloSchoolsNordic.json",
+          "path": "OsloSchoolsNordic.json",
           "type": "CustomTheme"
         }
       ]

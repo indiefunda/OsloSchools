@@ -12,6 +12,13 @@ venv/
 # and are never used by the Power BI pipeline - keep them out of git.
 bronze/nasjonale_prover/*.csv
 
+# Power BI Desktop (PBIP) local-only files (official Microsoft guidance)
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+**/.pbi/unappliedChanges.json
+PowerBI/.backup/
+
 # OS
 .DS_Store
 Thumbs.db
+

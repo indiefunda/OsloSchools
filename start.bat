@@ -3,10 +3,12 @@ rem ============================================================
 rem  OsloSchools - one-click updater (Windows)
 rem  Creates the Python environment on first run, installs the
 rem  dependencies, then opens the local web UI in your browser.
-rem  Double-click this file to start.
+rem  Double-click this file to start (or pass --autorun / --local).
 rem ============================================================
 setlocal
 cd /d "%~dp0"
+set PYTHONUTF8=1
+set PYTHONUNBUFFERED=1
 
 where python >nul 2>nul
 if errorlevel 1 (
@@ -28,7 +30,7 @@ if not exist ".venv\Scripts\python.exe" (
     )
 )
 
-echo [2/3] Installing dependencies (first run only)...
+echo [2/3] Checking/installing dependencies...
 ".venv\Scripts\python.exe" -m pip install -q --upgrade pip >nul 2>nul
 ".venv\Scripts\python.exe" -m pip install -q -r requirements.txt
 if errorlevel 1 (
@@ -37,14 +39,9 @@ if errorlevel 1 (
     exit /b 1
 )
 
-echo [3/3] Starting the updater...
+echo [3/3] Starting the OsloSchools updater...
+echo       Live progress will appear BOTH in your browser and in this window.
 echo.
-echo The web page will open in your browser:
-echo     http://127.0.0.1:8765
-echo.
-echo Keep this window open while the update runs.
-echo Close it (or press Ctrl+C) to stop the updater.
-echo.
-".venv\Scripts\python.exe" app.py
+".venv\Scripts\python.exe" -u app.py %*
 
 pause

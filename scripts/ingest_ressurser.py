@@ -103,6 +103,9 @@ def fetch_school_rows(enhet_id: str, rad_sti: str, table: str, report: int,
     return rows
 
 
+_STATS = {"fetched": 0, "skipped": 0}
+
+
 def save_if_missing(out_file: Path, fetch_fn) -> bool:
     """
     Write fetched rows to out_file ONLY if it does not already exist.
@@ -113,11 +116,13 @@ def save_if_missing(out_file: Path, fetch_fn) -> bool:
     hammering the API on every run for files that were going to be skipped).
     """
     if out_file.exists() and out_file.stat().st_size > 0:
+        _STATS["skipped"] += 1
         return False  # already present (incremental)
     rows = fetch_fn()
     os.makedirs(out_file.parent, exist_ok=True)
     with open(out_file, "w", encoding="utf-8") as f:
         json.dump(rows, f, ensure_ascii=False, indent=2)
+    _STATS["fetched"] += 1
     return True
 
 
@@ -513,20 +518,27 @@ def ingest_arsverk():
             print(f"  Akershus årsverk {year_label}")
 
 
+def _run_section(idx: int, total: int, title: str, fn):
+    print(f"[{idx}/{total}] === {title} ===", flush=True)
+    before_f, before_s = _STATS["fetched"], _STATS["skipped"]
+    fn()
+    df, ds = _STATS["fetched"] - before_f, _STATS["skipped"] - before_s
+    if df or ds:
+        print(f"  -> {df} nye filer hentet, {ds} allerede i bronze/", flush=True)
+
+
 def main():
-    print("=== Grunnskolepoeng ===")
-    ingest_grunnskolepoeng()
-    print("=== Nasjonale prøver ===")
-    ingest_nasjonale_proever()
-    print("=== Lærer kompetanse ===")
-    ingest_laerer_kompetanse()
-    print("=== GSI elever/ressurser (elevtall, spesialundervisning, forsterket norsk) ===")
-    ingest_gsi_elever()
-    print("=== GSI fakta (clean per-TG: spesialundervisning, forsterket norsk, kompetanse) ===")
-    ingest_gsi_fakta()
-    print("=== GSI årsverk (lærere, lærerårsverk, assistentårsverk) ===")
-    ingest_arsverk()
-    print("Complete.")
+    sections = [
+        ("Grunnskolepoeng", ingest_grunnskolepoeng),
+        ("Nasjonale prøver", ingest_nasjonale_proever),
+        ("Lærerkompetanse & lærertetthet (alle trinn)", ingest_laerer_kompetanse),
+        ("GSI elever/ressurser (elevtall, spesialundervisning, forsterket norsk)", ingest_gsi_elever),
+        ("GSI fakta (per trinngruppe: spesialundervisning, forsterket norsk, lærertetthet)", ingest_gsi_fakta),
+        ("GSI årsverk (lærere, lærerårsverk, assistentårsverk)", ingest_arsverk),
+    ]
+    for i, (title, fn) in enumerate(sections, 1):
+        _run_section(i, len(sections), title, fn)
+    print(f"Complete. Totalt: {_STATS['fetched']} nye filer, {_STATS['skipped']} allerede lastet ned.")
 
 
 if __name__ == "__main__":

@@ -724,104 +724,71 @@ python scripts/export_powerbi_csv.py
 
 # 12. Build the PBIP (TMDL semantic model + report pages), schema-validated
 python scripts/build_pbip.py
+
+# 13. Run the automated quality gate (CSV FK checks + schema/PBIP/data unit tests)
+python scripts/quality_gate.py
 ```
 
-The gold layer is the Power BI import: `gold/dim_*.parquet` + `gold/fact_*.parquet`
-(see `docs/data_dictionary.md` for the full model description, columns and
-relationships).
+Or run steps 8–13 locally in ~20 seconds without calling external APIs:
+```bash
+python scripts/pipeline.py --local
+```
 
-## 📊 Power BI demo (Statped interview)
+The gold layer (`gold/dim_*.parquet` + `gold/fact_*.parquet`) feeds the compact
+Power BI CSV extract (`PowerBI/data/*.csv`). See [`docs/data_dictionary.md`](docs/data_dictionary.md)
+for the full schema, columns, relationships, and quality guarantees.
 
-The repo ships a ready **Power BI Project (PBIP)** in `PowerBI/`:
-a TMDL semantic model (star schema: `Skoler`, `Kommuner`, `Dato`, `Fag`,
-`Sporsmal`, `Ansatte` + six fact tables) and six report pages, built on the CSV
-extract in `PowerBI/data/` (file-based, comma-separated, UTF-8).
+## 📊 Power BI report (Nordic Executive — Statped showcase)
 
-**Scope: grunnskole only** — 457 schools (251 barneskole 1-7, 106 ungdomsskole
-8-10, 73 combined 1-10, 27 special schools that teach grunnskole), 161 Oslo /
-296 Akershus. Pure videregående, combined grunnskole+VGS units, VGS-only
-special schools and administrative/adult-education units are excluded, so the
-dataset stays concentrated on the grunnskole types.
+The repo ships a complete **Power BI Project (PBIP)** in `PowerBI/`:
+- **TMDL semantic model** (`PowerBI/Report.SemanticModel/definition/`): star schema with 5 dimensions (`Skoler`, `Kommuner`, `Dato`, `Fag`, `Sporsmal`), 8 fact tables (`Karakterer`, `Grunnskolepoeng`, `NasjonaleProver`, `Elevtall`, `Ansatte`, `Kompetanse`, `Mobbetall`, `Trivselstall`), and `MeasuresArchive` (**51 DAX measures**), using a portable `DataFolder` Power Query parameter and explicit `"en-US"` CSV parsing for `nb-NO` Windows compatibility.
+- **Custom Nordic Executive Theme** (`OsloSchoolsNordic.json`) + **10 executive report pages + 1 report-page tooltip** (`indeks_hjelp`), all 149 PBIR JSON files validated against Microsoft's official Fabric PBIR JSON schemas (`PowerBI/_schemas/`).
 
-- **Skolekart** — map of the 430 schools (lat/long) with the filter rail on the
-  left (fylke, kommune, skolenivå, skoleår); hover shows school name, average
-  grade and number of students; a table lists the best schools per filter.
-- **Resultater** — grades (standpunkt) and grunnskolepoeng over time / per
-  municipality, plus number of students.
-- **Trivsel og mobbing** — composite mobbing indicator and wellbeing, over
-  time and per municipality, with a "highest bullying" school table.
-- **Nasjonale prøver** — Regning/Lesing/Engelsk per trinn (5/8/9), score over
-  time, per municipality and per school.
-- **Oversikt** — one row per school: students, teacher FTE, assistant FTE and
-  students per teacher FTE.
-- **Ansatte** — real staffing per school per year (GSI): lærere, lærerårsverk,
-  assistentårsverk and Udir's students-per-teacher-FTE ratio, 2020-21 → 2025-26.
+**Scope: grunnskole only** — **455 schools** (160 Oslo / 295 Akershus across 22 municipalities; barneskole 1–7, ungdomsskole 8–10, kombinert 1–10, and spesialskoler), all 455 with map coordinates (NSR GPS + municipality centroid fallback). Pure videregående, VGS-only special schools, and administrative/adult-education units are excluded from the Power BI extract.
 
-All pages except Skolekart share the same left-hand filter rail.
+| # | Page | Focus |
+|---|------|-------|
+| 1 | **Oversikt** | Executive KPI row (skoler, elever, akademisk indeks, mobbing, lærerkompetanse), municipality ranking, indeks vs. trivsel scatter, and full school overview table |
+| 2 | **Skolekart** | Interactive bubble map of all 455 schools (lat/lon), KPIs, and top-school leaderboard |
+| 3 | **Nasjonale prøver** | Regning / Lesing / Engelsk across grades 5, 8 and 9 — trend, municipality comparison, and 5th-grade mastery distribution (`Mestringsnivå 1–3`) |
+| 4 | **Ungdomsskole resultater** | Standpunkt vs. eksamen (`Karaktergap`), grunnskolepoeng trends, and subject breakdown |
+| 5 | **Trivsel og mobbing** | Composite bullying (`EUIndeks_1398`), wellbeing (`EUIndeks_1379`), YoY change, data coverage %, and highest-bullying watchlist |
+| 6 | **Kompetanse og lærernorm** | Approved teacher competence (`%`), student/teacher ratio (`lærertetthet`) per grade band (1–4, 5–7, 8–10), and lærernorm 1–4 compliance (`≤ 15`) |
+| 7 | **Ansatte og bemanning** | Real GSI staffing (`lærerårsverk`, `assistentårsverk`, teachers/assistants per 100 students) |
+| 8 | **Spesialundervisning** | Suppression-adjusted share of special education & reinforced Norwegian (`forsterket norsk`), trends, and school scatter |
+| 9 | **Kvalitetsmatrise og risiko** | Multi-factor school risk & priority matrix (akademisk indeks vs. bullying, competence, staffing) |
+| 10 | **Skolesammenligning** | Side-by-side multi-school benchmark table and comparison visuals |
 
-To open it: double-click `PowerBI/Report.pbip` in **Power BI Desktop**, then
-refresh (data source = `PowerBI/data/*.csv`). The full demo script (Norwegian)
-is in [`docs/statped_demo.md`](docs/statped_demo.md).
+**Daily / refresh workflow in Power BI Desktop:**
+1. Run `start.bat` (or `python scripts/pipeline.py --local`).
+2. Open `PowerBI/Report.pbip` in **Power BI Desktop** and click **Oppdater** (*Refresh*).
+   - If you moved the repository folder, update the **`DataFolder`** parameter under *Transformer data → Rediger parametere* (or run `python scripts/build_pbip.py --data-dir "<your-path>"`).
+3. Save as `PowerBI/Report.pbix` if you want a single shareable file, then commit and push.
+   - Local-only Desktop cache files (`.pbi/cache.abf`, `.pbi/localSettings.json`) are gitignored automatically, and `build_pbip.py` emits Desktop-canonical TMDL (zero formatting diffs on re-save) while preserving any measures or pages you add in Desktop.
 
-## 🖱️ One-button update (for non-programmers)
+The full Norwegian demo walkthrough is in [`docs/statped_demo.md`](docs/statped_demo.md).
 
-Double-click **`start.bat`**. It:
+## 🖱️ One-button updater (live console + browser progress)
+
+Double-click **`start.bat`** (or run `python app.py` — supports `--autorun` and `--local`). It:
 
 1. creates a Python virtual environment (`.venv`) on first run,
-2. installs the dependencies (pandas + pyarrow) automatically,
-3. starts a small local web app and opens your browser:
-   **http://127.0.0.1:8765**
+2. installs dependencies (`pandas`, `pyarrow`, `jsonschema`) automatically,
+3. starts the local web app and opens your browser at **http://127.0.0.1:8765**.
 
-On the page, click **▶ Kjør oppdatering**. The pipeline then runs step by step
-and streams the output into an integrated terminal:
+Click **▶ Kjør full oppdatering** (or **⚡ Kun lokal rebuild** to skip API calls and rebuild locally in seconds). Live progress — progress bar, per-step durations, and every streamed log line — appears **both in the browser AND in the console window**:
 
 ```
- 1 Skolekartlegging (NSR-mapping)     7 Geografi
- 2 USS nøkkelkart                     8 Validering av bronze
- 3 Skoledetaljer + kartkoordinater    9 Silver-laget (parquet)
- 4 Elevundersøkelsen                 10 Gold-laget (Power BI-modell)
- 5 Karakterer                        11 Power BI CSV-uttrekk
- 6 Poeng / prøver / kompetanse / GSI 12 Power BI-prosjekt (PBIP)
+ 1 Skolekartlegging (NSR-mapping)          8 Validering av bronze
+ 2 USS nøkkelkart (skole_id->orgnr)        9 Silver-laget (renset parquet)
+ 3 Skoledetaljer + kartkoordinater        10 Gold-laget (Power BI stjernemodell)
+ 4 Elevundersøkelsen                      11 Power BI CSV-uttrekk
+ 5 Karakterer (grunnskole)                12 Power BI-prosjekt (PBIP)
+ 6 Poeng / prøver / kompetanse / GSI      13 Kvalitetssjekk (CSV, PBIP & tester)
+ 7 Geografi (fylker/kommuner)
 ```
 
-Each step shows ✅/❌ as it finishes; the log is the same output you would get
-from the command line. New school years (e.g. 2026-27) are picked up
-automatically when the APIs publish them — **run it once a year, no code edits
-needed**. When it says "✅ Ferdig", open `PowerBI/Report.pbip` in Power BI
-Desktop (or import `gold/` for a fresh model).
-
-**Incremental behavior:** bronze re-runs skip everything already downloaded
-(only new years are fetched from the APIs), so the yearly run takes a couple of
-minutes, not hours. Silver/Gold rebuild locally in seconds.
-
-## Recommended ingestion approach
-
-### Step 1 — NSR school master (Python script `scripts/build_skole_fylke_mapping.py`)
-1. Call `GET /v4/enheter/fylke/03` and `/v4/enheter/fylke/32` (paginate with `antallperside=1000` and `sidenummer`).
-2. Keep only entries where `ErSkole == true AND (ErGrunnskole OR ErVideregaaendeSkole)` — this excludes the ~1000 junk units (gyms, companies). Real count: **578 schools**.
-3. For each school, call `GET /v4/enhet/{organisasjonsnummer}` to get `Koordinat`, `Elevtall`, `AntallAnsatte`, `Skoletrinn*`, address, etc.
-4. Save raw JSON to `/bronze/nsr/`.
-5. **Handle rate limits** — add a small delay between calls; there are 578 real schools in Oslo+Akershus.
-
-### Step 2 — Elevundersøkelsen (Python script `scripts/ingest_elevundersokelsen.py`)
-1. For each year (`202112` … `202512`) and each table (150 for mobbing; 149 for vold):
-2. Query `GET /Eksport/{id}/data?filter=TidID({year})_EnhetID(-12)_EnhetNivaa(4)_Fylkekode(03_30/32)_KjoennID(-10)` — get all schools in Oslo (03) and Akershus (30=Viken for 2021-23, 32 for 2023-26).
-3. Use `format=0` (JSON).
-4. Save raw output to `/bronze/elevundersokelsen/`.
-5. Note: `AndelMobbet` comes as comma-decimal string; `*` = suppressed. Deduplicate rows (the API returns duplicates).
-
-### Step 3 — Nasjonale prøver (Python script `scripts/ingest_ressurser.py`)
-1. Fetch school-level national tests via the **USS API** (`NasjonaleProever` table, Reports 1 & 2).
-2. Use `SkoleAarID` in 8-digit format (e.g. `20222023`), NOT the grade `TidID` format.
-3. Years available: 2022-23 to 2025-26.
-
-### Step 4 — Geografi reference (Python script `scripts/ingest_geografi.py`)
-1. Pull counties/municipalities from NXR fellestjeneste (SSB Klass).
-
-### Step 5 — Grades + grunnskolepoeng + competence (Python script `scripts/ingest_karakterer.py` + `ingest_ressurser.py`)
-1. **Grades** via USS API (`ResultatFagG` table). Uses `TidID` in `06` format.
-2. **Grunnskolepoeng** via USS API (`ResultatG` table). Uses `TidID` in `06` format.
-3. **Teacher competence** via USS API (`GSI` report 2, Q17). Uses `TidID` in `10` format (different from grades!).
+New school years (e.g. `2026-27`) are discovered automatically from the Udir APIs — **run it once a year, no code edits needed**. Bronze re-runs are incremental (existing files are skipped); Silver, Gold, CSV, PBIP, and the test suite rebuild locally in seconds.
 
 ---
 
@@ -830,25 +797,33 @@ minutes, not hours. Silver/Gold rebuild locally in seconds.
 ```
 OsloSchools/
 ├── README.md              ← this file
-├── start.bat              ← ONE-CLICK updater for non-programmers
-├── app.py                 ← local web UI (stdlib only, http://127.0.0.1:8765)
+├── requirements.txt       ← pandas, pyarrow, jsonschema
+├── start.bat              ← ONE-CLICK Windows updater (live browser + console progress)
+├── app.py                 ← local web UI + live console streamer (stdlib only, :8765)
 ├── docs/
-│   ├── data_dictionary.md ← full data dictionary + Power BI model doc
-│   └── statped_demo.md    ← Norwegian demo script + interview talking points
-├── PowerBI/               ← Power BI Project (PBIP): TMDL model + 3 report pages
+│   ├── data_dictionary.md ← full data dictionary + Power BI model & DAX documentation
+│   └── statped_demo.md    ← Norwegian demo script + Statped interview talking points
+├── tests/
+│   └── test_data_quality.py ← automated end-to-end test suite (Gold, CSV, PBIP, PBIX, app)
+├── PowerBI/               ← Power BI Project (PBIP): Nordic theme + 10 pages + tooltip
 │   ├── Report.pbip        ← open this in Power BI Desktop
-│   ├── Report.SemanticModel/definition/   ← tables/*.tmdl + relationships.tmdl
-│   ├── Report.Report/definition/pages/    ← kart / resultater / trivsel
-│   └── data/*.csv         ← compact CSV extract (imported by the model)
-├── bronze/                ← raw data (this phase)
+│   ├── Report.pbix        ← saved single-file Power BI bundle (optional/user-saved)
+│   ├── Report.SemanticModel/definition/   ← model.tmdl, expressions.tmdl, relationships.tmdl, tables/*.tmdl
+│   ├── Report.Report/
+│   │   ├── StaticResources/RegisteredResources/OsloSchoolsNordic.json
+│   │   └── definition/pages/              ← 10 executive pages + indeks_hjelp tooltip
+│   ├── _schemas/          ← official Microsoft Fabric PBIR JSON schemas (offline validation)
+│   └── data/*.csv         ← 13 compact UTF-8 CSV tables (imported via DataFolder parameter)
+├── bronze/                ← raw unmodified API data (source of truth)
 │   ├── nsr/               ← school master, mappings, coordinates
 │   ├── elevundersokelsen/ ← mobbing, mobbing_indeks, trivsel, vold, typer, utover, sierfra, VGO
 │   ├── karakterer/        ← grades (JSON)
 │   ├── grunnskolepoeng/   ← average grunnskolepoeng (JSON)
 │   ├── nasjonale_proever_skole/ ← school-level national tests (JSON)
-│   ├── laerer_kompetanse/ ← teacher competence (JSON)
+│   ├── laerer_kompetanse/ ← teacher competence + all-grade student/teacher ratio (JSON)
 │   ├── gsi_elever/        ← GSI raw arrays (JSON)
-│   ├── gsi_ressurs/       ← GSI clean per-school facts (decoded)
+│   ├── gsi_ressurs/       ← GSI decoded per-grade-band facts (JSON)
+│   ├── gsi_arsverk/       ← GSI teacher & assistant FTEs (JSON)
 │   ├── nasjonale_prover/  ← (unused: anonymous research CSVs, gitignored)
 │   └── geografi/          ← counties + municipalities from SSB Klass
 ├── scripts/
@@ -857,16 +832,21 @@ OsloSchools/
 │   ├── build_school_details.py        ← reproducible bronze/nsr/school_details.json
 │   ├── ingest_elevundersokelsen.py    ← mobbing, trivsel, vold, bullying module, VGO
 │   ├── ingest_karakterer.py           ← grades
-│   ├── ingest_ressurser.py            ← poeng + tests + competence + GSI facts
+│   ├── ingest_ressurser.py            ← poeng + tests + competence + GSI facts + årsverk
 │   ├── ingest_geografi.py             ← SSB Klass reference data
 │   ├── validate_bronze.py             ← AUDIT: catches truncated/contaminated data
-│   ├── pipeline.py                    ← one-button runner (bronze→silver→gold)
 │   ├── build_silver.py                ← silver/*.parquet (cleaned, typed, keyed)
-│   ├── build_gold.py                  ← gold/*.parquet (star schema, validated)
-│   ├── ingest_nsr.py                  ← (experimental; superseded by the build_* scripts)
+│   ├── build_gold.py                  ← gold/*.parquet (star schema, 97 integrity checks)
+│   ├── export_powerbi_csv.py          ← PowerBI/data/*.csv (13 grunnskole CSVs)
+│   ├── check_powerbi_csv.py           ← standalone CSV FK/PK verification
+│   ├── build_pbip.py                  ← generates & validates TMDL + PBIR (Desktop-canonical)
+│   ├── fetch_pbir_schemas.py          ← downloads official Fabric PBIR schemas offline
+│   ├── quality_gate.py                ← final pipeline check (CSV + unittest + freshness)
+│   ├── pipeline.py                    ← 13-step runner (--local for fast local rebuild)
+│   ├── ingest_nsr.py                  ← (legacy experimental; superseded by build_* scripts)
 │   └── ingest_nasjonale_prover.py     ← (unused; anonymous CSVs have no school ID)
 ├── silver/                ← cleaned parquet (build_silver.py)
-└── gold/                  ← Power BI star schema (build_gold.py)
+└── gold/                  ← Power BI star schema parquet (build_gold.py)
 ```
 
 ---
@@ -877,42 +857,23 @@ All ingestion scripts are designed to be **idempotent and incremental** — re-r
 
 | Source | Incremental mechanism |
 |--------|----------------------|
-| **NSR API** | `build_skole_fylke_mapping.py` fetches the county lists each run (2 quick calls); `build_school_details.py` skips entirely while `school_details.json` exists (delete to refresh). |
-| **Elevundersøkelsen** | Skips any `{skjema}_{table}_{year}.json` file that already exists on disk. Old school years never change, so once downloaded they are never re-fetched. New years (e.g. 2026-27) are picked up automatically when they appear in the `YEARS` list. Files are only written after the full paginated result is validated against `RaderTotalt` — a truncated result raises instead of caching partial data. |
+| **NSR API** | `build_skole_fylke_mapping.py` fetches the county lists each run (2 quick calls); `build_school_details.py` fetches only newly added org numbers incrementally (use `--force` to refresh all). |
+| **Elevundersøkelsen** | Skips any `{skjema}_{table}_{year}.json` file that already exists on disk. Old school years never change, so once downloaded they are never re-fetched. New years (e.g. 2026-27) are discovered automatically. Files are only written after the full paginated result is validated against `RaderTotalt` — a truncated result raises instead of caching partial data. |
 | **Karakterer (USS)** | Skips existing files. Exam grades for 2020-21/2021-22 are never fetched (COVID cancellation; written as `[]`). A fallback detector rewrites any earlier year whose content is byte-identical to a later year as `[]`. |
-| **Grunnskolepoeng / prøver / kompetanse** | Skips existing files — the API fetch is only performed when the file is missing (`save_if_missing`). |
-| **Geografi** | Static reference data; fetch rarely. |
+| **Grunnskolepoeng / prøver / kompetanse / GSI** | Skips existing files — the API fetch is only performed when the file is missing (`save_if_missing`). ⚠️ **Note:** Do not delete `bronze/gsi_ressurs/` unless you verify Udir's live `GSI/2/1` endpoint returns recent `TidID` values. |
+| **Geografi** | Static reference data; fetched quickly from SSB Klass. |
 
-**To force a full re-fetch** (e.g. after a schema change or bug fix), delete the relevant files in `/bronze/` and re-run the script.
-
-**After any re-run, execute `python scripts/validate_bronze.py`** — it checks every dataset for truncated results (rows vs `RaderTotalt`), year-fallback contamination (byte-identical grade files across years), missing questions, and school-coverage anomalies, and exits non-zero when errors are found.
+**After any change or refresh, run `python scripts/quality_gate.py`** (also executed automatically as step 13 of the pipeline) — it verifies every CSV foreign key, every Gold primary key and domain bound, all 149 PBIR JSON files against Microsoft's official Fabric schemas, Desktop compatibility rules, and the updater app endpoints.
 
 ---
 
-# DATA STRUCTURE DECISION (Bronze = JSON, Silver/Gold = Parquet)
+# DATA STRUCTURE DECISION (Bronze = JSON, Silver/Gold = Parquet, Power BI = CSV)
 
-## Bronze layer: raw JSON / CSV (as-is)
-- **Why:** The bronze layer is the **source of truth** — it stores exactly what the APIs return, with zero transformation. This lets you re-run silver/gold transformations with different logic without re-fetching from the network.
-- **Elevundersøkelsen + NSR** → the APIs return **JSON**, so we store JSON.
-- **Nasjonale prøver** → the source is **CSV**, so we store CSV.
-- **Geografi** → JSON from SSB Klass.
-
-## Silver layer: Parquet (cleaned + joined)
-- **Why:** Parquet is columnar, compressed, fast to query, and **natively readable by Power BI**.
-- This is where cleaning happens:
-  - Parse `AndelMobbet` from string `"12,1"` → numeric `12.1`
-  - Resolve `*` (suppressed/prikket values) → `NULL`
-  - Join `Organisasjonsnummer` to NSR school master data
-  - Convert school-year strings (`2022-23`) to proper date/period types
-- One Parquet file per fact/dimension table.
-
-## Gold layer: Parquet (star schema)
-- `dim_school`, `dim_date`, `dim_subject`, `dim_area`, `fact_bullying`, `fact_learning_env`, `fact_grades`, `fact_national_tests`
-- Ready for direct import into Power BI.
-
-## Why not a full data warehouse (SQL/Postgres/DuckDB)?
-- For a **Power BI dataset** scoped to Oslo+Akershus (~1300 schools), Parquet files are the simplest, most direct path — no server, no operational overhead.
-- **DuckDB** is a good optional addition if you later want: SQL querying, scheduled refresh, or a single-file warehouse. It reads Parquet directly, so it can be layered on top of the Silver/Gold Parquet without changing the pipeline.
+- **Bronze (`bronze/`):** Raw unmodified JSON from APIs — source of truth so Silver/Gold/Power BI can be rebuilt offline in seconds.
+- **Silver (`silver/*.parquet`):** Cleaned, deduplicated, typed Parquet (comma decimals parsed, `*` suppression → `NULL`, Viken → Akershus normalized, `skole_id` joined to `organisasjonsnummer`).
+- **Gold (`gold/*.parquet`):** Star schema (`dim_school`, `dim_area`, `dim_date`, `dim_subject`, `dim_question` + 11 fact tables) with 97 automated PK/FK/domain checks.
+- **Power BI (`PowerBI/data/*.csv`):** Compact UTF-8 CSV extract scoped to 455 grunnskoler, loaded into `PowerBI/Report.pbip` via the portable `DataFolder` parameter with explicit `"en-US"` culture.
+- **Why file-based instead of a database server?** For Oslo + Akershus (455 grunnskoler / 604 total units across 6 school years), file-based Parquet + CSV has zero server/ops overhead and opens anywhere. DuckDB or Fabric Lakehouse can be layered on top of the exact same Parquet files later without changing the model.
 
 ---
 
@@ -921,13 +882,13 @@ All Udir datasets are under **Norsk lisens for offentlig data (NLOD)** — free 
 
 ---
 
-# KEY GAPS / DECISIONS NEEDED
-1. **Videregående (VGO) data:** Partial — mobbing is done (`vgo_mobbing_*.json`). Still missing: VGO grades, absence, completion, economy (all available in the USS `VGO` scheme, e.g. `ResultatFagV`, `GjennomfoeringV`, `OekonomiV`). Medium effort.
-2. **Learning-environment indicators (elevundersøkelsen):** Only the Trivsel indicators are fetched. The rest of the `Indikator` table (148) — Støtte fra lærer, Støtte hjemmefra, Vurdering for læring, Læringskultur, Mestring, Motivasjon, Elevdemokrati, Felles regler, Faglig utfordring — is available and small (~500 rows/indicator/year). Re-add if needed.
-3. **Drugs data:** **NOT available in any source.** The Elevundersøkelsen survey does not ask about drugs/narcotics. This is a data-availability limitation, not a technical one.
-4. **`Elevtall`/`AntallAnsatte` timeliness:** NSR values reflect GSI as of 1 Oct, published late December — may lag the current school year.
-5. **National tests only 2022-2026:** The API has no national test data before 2022-23.
-6. **Violence at school level for 2024-25/2025-26:** Udir heavily suppresses school-level vold cells in the redesigned survey (~16 and 5 schools publish). For those years, either use county/kommune-level aggregates or accept sparse school-level data.
-7. **Teacher/staff survey (Lærerundersøkelsen):** ⚠️ **NOT available per school via any open API.** Udir runs the Lærer- og Foreldreundersøkelsen, but results are only published as county/national analyses (Samforsk reports) — there is no per-school endpoint (unlike Elevundersøkelsen), and the USS schemes only cover student data (GSK/VGO/BHG/OT). No open API can answer "do employees think the school is good" per school. The closest per-school quality signals that ARE available: student wellbeing/trivsel (have it), teacher competence (have it), and — via the USS VGO scheme — absence, completion and economy.
-8. **Minority-language figures:** School-level "minoritetsspråklige elever" counts are privacy-suppressed by Udir; the published proxy is GSI Q3 "forsterket opplæring i norsk" (in `gsi_elever/`, `*` where suppressed). Full access requires an innsyn request to Udir.
-9. **Silver/Gold layer:** The bronze layer is complete and validated, but no transform code exists yet — the next phase is `silver/` + `gold/` parquet + the Power BI model.
+# KNOWN DATA LIMITATIONS & FUTURE EXTENSIONS
+1. **Videregående (VGO) data:** VGO mobbing is in Bronze/Silver/Gold (`vgo_mobbing_*.json`). VGO grades, absence, completion, and economy are available in the USS `VGO` scheme if VGS reporting is added later.
+2. **Additional Elevundersøkelsen indicators:** Currently `Trivsel` (`EUIndeks_1379`) and `Mobbing` (`EUIndeks_1398` + detail tables) are ingested. Other table 148 indicators (Støtte fra lærer, Mestring, Motivasjon, Elevdemokrati, etc.) can be added cleanly.
+3. **Drugs data:** **NOT available in any open source.** Elevundersøkelsen does not ask about drugs/narcotics.
+4. **`Elevtall`/`AntallAnsatte` timeliness:** NSR snapshot values reflect GSI as of 1 Oct, published late December.
+5. **National tests only 2022-23 to 2025-26:** The Udir API has no earlier school-level national test years.
+6. **Violence at school level (2024-25 / 2025-26):** Heavily suppressed upstream in the redesigned survey (~5–16 schools publish); use county/municipality aggregates for those years.
+7. **Teacher/staff survey (Lærerundersøkelsen):** Not published per school in open APIs (county/national aggregates only). Closest per-school open proxies are teacher competence, student/teacher ratio (`lærertetthet`), staffing FTEs, and student wellbeing.
+8. **Minority-language figures:** Published per-school proxy is GSI Q3 *forsterket opplæring i norsk* (`*` where suppressed → `NULL`, and our DAX measure computes shares strictly over unsuppressed schools).
+

@@ -38,6 +38,7 @@ SM = PBIP / "Report.SemanticModel" / "definition"
 RP = PBIP / "Report.Report" / "definition"
 STATIC_REG = PBIP / "Report.Report" / "StaticResources" / "RegisteredResources"
 SCHEMAS = PBIP / "_schemas"
+THEME_FILE = "OsloSchoolsNordic.json"   # custom theme in StaticResources/RegisteredResources
 
 DEFAULT_WIN_DATA_DIR = r"F:\MyRepository\OsloSchools\PowerBI\data"
 
@@ -725,19 +726,21 @@ def detect_data_dir(cli_data_dir: str | None) -> str:
 
 
 def expressions_tmdl(data_dir: str) -> str:
+    # Layout mirrors what Power BI Desktop writes on save (blank line between
+    # annotations, trailing blank line) so a Desktop save produces no diff.
     safe_dir = data_dir.replace('"', '""')
     return (
         f'expression DataFolder = "{safe_dir}" '
         f'meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]\n'
         f'\tlineageTag: {uid("expr:DataFolder")}\n\n'
-        f'\tannotation PBI_NavigationStepName = Navigation\n'
-        f'\tannotation PBI_ResultType = Text\n'
+        f'\tannotation PBI_NavigationStepName = Navigation\n\n'
+        f'\tannotation PBI_ResultType = Text\n\n'
     )
 
 
 def model_tmdl() -> str:
-    csv_tables = [t["name"] for t in TABLES if t.get("csv")]
-    qorder = ",".join(f'"{name}"' for name in (["DataFolder"] + csv_tables))
+    # Desktop lists every query (incl. the MeasuresArchive dummy) in QueryOrder.
+    qorder = ",".join(f'"{name}"' for name in (["DataFolder"] + [t["name"] for t in TABLES]))
     lines = [
         "model Model",
         "\tculture: nb-NO",
@@ -760,10 +763,10 @@ def model_tmdl() -> str:
     lines.append("")
     lines.append("ref cultureInfo nb-NO")
     lines.append("")
-    return "\n".join(lines)
+    return "\n".join(lines) + "\n"
 
 
-def m_expression(csv_path: Path, cols: list) -> list:
+def m_expression(csv_path: Path, cols: list) -> str:
     header = csv_header(csv_path)
     if header != [c for c, _ in cols]:
         raise SystemExit(f"CSV header mismatch for {csv_path.name}: "
@@ -772,49 +775,73 @@ def m_expression(csv_path: Path, cols: list) -> list:
     fname = csv_path.name
     # Omit hardcoded Columns=N so Power Query never truncates added columns,
     # and enforce "en-US" culture so dot decimals parse identically on nb-NO Windows.
-    return [
+    return (
         f'Table.TransformColumnTypes(Table.PromoteHeaders('
         f'Csv.Document(File.Contents(DataFolder & "\\{fname}"),[Delimiter=",", '
         f'Encoding=65001, QuoteStyle=QuoteStyle.Csv]),'
         f' [PromoteAllScalars=true]), {{{m_pairs}}}, "en-US")'
-    ]
+    )
+
+
+_TMDL_PLAIN_NAME = re.compile(r"^[\w-]+$")
+
+
+def tmdl_name(name: str) -> str:
+    """Quote a TMDL object name exactly like Power BI Desktop does
+    (plain word characters incl. æøå and '-' stay unquoted)."""
+    if _TMDL_PLAIN_NAME.match(name):
+        return name
+    return "'" + name.replace("'", "''") + "'"
 
 
 def table_tmdl(spec) -> str:
+    """Emit one table in the canonical layout Power BI Desktop writes on save.
+
+    Property order per column: dataType, formatString, isHidden, lineageTag,
+    dataCategory, summarizeBy, sourceColumn, sortByColumn, then annotations.
+    Keeping this byte-identical to Desktop's serializer means running the
+    updater after a Desktop save produces zero formatting diffs in git.
+    """
     tname = spec["name"]
-    lines = [f"table {tname}", f"\tlineageTag: {uid(f'table:{tname}')}", ""]
+    lines = [f"table {tmdl_name(tname)}", f"\tlineageTag: {uid(f'table:{tname}')}", ""]
     for m in spec.get("measures", []):
-        lines.append(f"\tmeasure '{m['name']}' = {m['dax']}")
+        mname = m["name"]
+        lines.append(f"\tmeasure {tmdl_name(mname)} = {m['dax']}")
         if m.get("fmt"):
             lines.append(f"\t\tformatString: {m['fmt']}")
         if m.get("folder"):
             lines.append(f"\t\tdisplayFolder: {m['folder']}")
-        mname = m["name"]
         lines.append(f"\t\tlineageTag: {uid(f'measure:{tname}:{mname}')}")
         lines.append("")
     for name, t in spec["cols"]:
         meta = COLUMN_META.get((tname, name), {})
-        lines.append(f"\tcolumn {name}")
+        lines.append(f"\tcolumn {tmdl_name(name)}")
         lines.append(f"\t\tdataType: {TYPES[t][0]}")
+        if t == "date":
+            lines.append("\t\tformatString: Long Date")
         if meta.get("isHidden") or name == "Dummy":
             lines.append("\t\tisHidden")
+        lines.append(f"\t\tlineageTag: {uid(f'col:{tname}:{name}')}")
         if meta.get("dataCategory"):
             lines.append(f"\t\tdataCategory: {meta['dataCategory']}")
-        if meta.get("sortByColumn"):
-            lines.append(f"\t\tsortByColumn: {meta['sortByColumn']}")
-        lines.append(f"\t\tlineageTag: {uid(f'col:{tname}:{name}')}")
         lines.append("\t\tsummarizeBy: none")
         lines.append(f"\t\tsourceColumn: {name}")
+        if meta.get("sortByColumn"):
+            lines.append(f"\t\tsortByColumn: {meta['sortByColumn']}")
+        if t == "date":
+            lines.append("")
+            lines.append("\t\tannotation UnderlyingDateTimeDataType = Date")
         lines.append("")
-    lines.append(f"\tpartition {tname} = m")
-    lines.append("\t\tmode: import")
-    lines.append("\t\tsource =")
     if spec.get("csv"):
-        for mline in m_expression(DATA / f"{spec['csv']}.csv", spec["cols"]):
-            lines.append("\t" * 4 + mline)
+        source = m_expression(DATA / f"{spec['csv']}.csv", spec["cols"])
     else:
-        lines.append("\t" * 4 + "#table(type table [Dummy = text], {})")
+        source = "#table(type table [Dummy = text], {})"
+    lines.append(f"\tpartition {tmdl_name(tname)} = m")
+    lines.append("\t\tmode: import")
+    lines.append(f"\t\tsource = {source}")
+    lines.append("")
     lines.append("\t\tannotation PBI_ResultType = Table")
+    lines.append("")
     return "\n".join(lines) + "\n"
 
 
@@ -987,9 +1014,10 @@ def visual(name, vtype, x, y, w, h, query_state, sort_desc=None, sort_asc=None,
     if objects:
         vis["objects"] = objects
     if tooltip_page:
-        objs = vis.setdefault("objects", {})
-        objs["tooltip"] = [{"properties": {
-            "type": lit("'Page'"),
+        # Report-page tooltips are a *container* setting. Power BI Desktop
+        # silently deletes the binding if it is written under visual.objects.
+        vis["visualContainerObjects"]["visualTooltip"] = [{"properties": {
+            "type": lit("'ReportPage'"),
             "section": lit(f"'{tooltip_page}'"),
         }}]
     return {
@@ -1011,7 +1039,7 @@ def slicer(name, x, y, entity, prop, title, w=252, h=110, mode="Dropdown",
             "data": [{"properties": {"mode": lit(f"'{mode}'")}}],
             "items": [{"properties": {
                 "fontColor": solid(TEXT_DARK),
-                "fontSize": lit("9D"),
+                "textSize": lit("9D"),  # slicer items use textSize, not fontSize
             }}],
         },
     )
@@ -1842,7 +1870,10 @@ def report_json() -> dict:
                 "type": "SharedResources",
             },
             "customTheme": {
-                "name": "OsloSchoolsNordic",
+                # name == resource item name == path, all WITH .json (Desktop /
+                # Fabric convention; a bare name makes Desktop rewrite the path
+                # to a file that does not exist).
+                "name": THEME_FILE,
                 "reportVersionAtImport": {
                     "visual": "2.12.0",
                     "report": "3.4.0",
@@ -1856,7 +1887,14 @@ def report_json() -> dict:
                 "properties": {
                     "verticalAlignment": lit("'Top'"),
                 }
-            }]
+            }],
+            # Filter pane collapsed by default (cleaner executive canvas; this
+            # is also what Desktop writes back when the pane is collapsed).
+            "outspacePane": [{
+                "properties": {
+                    "expanded": lit("false"),
+                }
+            }],
         },
         "resourcePackages": [
             {
@@ -1872,8 +1910,8 @@ def report_json() -> dict:
                 "name": "RegisteredResources",
                 "type": "RegisteredResources",
                 "items": [{
-                    "name": "OsloSchoolsNordic",
-                    "path": "OsloSchoolsNordic.json",
+                    "name": THEME_FILE,
+                    "path": THEME_FILE,
                     "type": "CustomTheme",
                 }],
             },
@@ -1896,36 +1934,114 @@ def report_json() -> dict:
 # Validation: Fabric PBIR Schema + Disk-Level Semantic + Layout Overlap Audit
 # ---------------------------------------------------------------------------
 
+SCHEMA_FILE_RE = re.compile(r"^(?P<name>[A-Za-z]+)_(?P<ver>\d+\.\d+\.\d+)\.json$")
+_REGISTRY_CACHE = {}
+
+
 def validator_store():
-    files = {
-        "report/3.3.0/schema.json": "report_3.3.0",
-        "page/2.1.0/schema.json": "page_2.1.0",
-        "pagesMetadata/1.1.0/schema.json": "pagesMetadata_1.1.0",
-        "visualContainer/2.1.0/schema.json": "visualContainer_2.1.0",
-        "visualConfiguration/2.1.0/schema-embedded.json": "visualConfiguration_2.1.0",
-        "semanticQuery/1.3.0/schema.json": "semanticQuery_1.3.0",
-        "semanticQuery/1.4.0/schema.json": "semanticQuery_1.4.0",
-        "filterConfiguration/1.2.0/schema-embedded.json": "filterConfiguration_1.2.0",
-        "filterConfiguration/1.3.0/schema-embedded.json": "filterConfiguration_1.3.0",
-        "formattingObjectDefinitions/1.4.0/schema.json": "formattingObjectDefinitions_1.4.0",
-        "formattingObjectDefinitions/1.5.0/schema.json": "formattingObjectDefinitions_1.5.0",
-    }
+    """Auto-discover every official schema saved as <name>_<ver>.json in
+    PowerBI/_schemas (see scripts/fetch_pbir_schemas.py).
+
+    Returns (store, schemas): store maps absolute schema URIs -> schema,
+    schemas maps '<name>/<ver>/schema.json' -> schema. Each schema is
+    registered under every URI spelling Microsoft uses for it (schema.json,
+    schema-embedded.json, schema.embedded.json and its own $id)."""
     store, schemas = {}, {}
-    for rel, fname in files.items():
-        p = SCHEMAS / (fname + ".json")
-        if p.exists():
-            data = json.loads(p.read_text(encoding="utf-8"))
+    for p in sorted(SCHEMAS.glob("*_*.json")):
+        m = SCHEMA_FILE_RE.match(p.name)
+        if not m:
+            continue
+        data = json.loads(p.read_text(encoding="utf-8"))
+        for variant in ("schema.json", "schema-embedded.json", "schema.embedded.json"):
+            rel = f"{m['name']}/{m['ver']}/{variant}"
             store[SCHEMA_BASE + rel] = data
             schemas[rel] = data
+        if isinstance(data.get("$id"), str):
+            store[data["$id"]] = data
     return store, schemas
 
 
+def _registry(store):
+    from referencing import Registry, Resource
+    from referencing.jsonschema import DRAFT7
+    key = id(store)
+    if key not in _REGISTRY_CACHE:
+        _REGISTRY_CACHE[key] = Registry().with_resources(
+            (uri, Resource.from_contents(doc, default_specification=DRAFT7))
+            for uri, doc in store.items())
+    return _REGISTRY_CACHE[key]
+
+
 def validate_json(instance, schema_rel, store, schemas):
-    from jsonschema import Draft7Validator, RefResolver
-    schema = schemas[schema_rel]
-    resolver = RefResolver(base_uri=SCHEMA_BASE, referrer=schema, store=store)
-    return sorted(Draft7Validator(schema, resolver=resolver).iter_errors(instance),
-                  key=lambda e: list(e.path))
+    """Validate instance against SCHEMA_BASE + schema_rel; returns sorted errors."""
+    from jsonschema import Draft7Validator
+    if schema_rel not in schemas:
+        raise KeyError(f"schema not available offline: {schema_rel}")
+    try:
+        validator = Draft7Validator({"$ref": SCHEMA_BASE + schema_rel},
+                                    registry=_registry(store))
+    except ImportError:  # jsonschema < 4.18 (no 'referencing'): legacy resolver
+        import warnings
+        with warnings.catch_warnings():
+            warnings.simplefilter("ignore", DeprecationWarning)
+            from jsonschema import RefResolver
+            resolver = RefResolver(base_uri=SCHEMA_BASE + schema_rel,
+                                   referrer=schemas[schema_rel], store=store)
+            validator = Draft7Validator(schemas[schema_rel], resolver=resolver)
+    return sorted(validator.iter_errors(instance), key=lambda e: list(e.path))
+
+
+def declared_schema_rel(instance) -> str | None:
+    s = instance.get("$schema", "") if isinstance(instance, dict) else ""
+    return s[len(SCHEMA_BASE):] if s.startswith(SCHEMA_BASE) else None
+
+
+def report_json_files():
+    """Every PBIR JSON file on disk that declares a Fabric report schema."""
+    files = [RP / "report.json", RP / "version.json", RP / "pages" / "pages.json"]
+    pages_dir = RP / "pages"
+    if pages_dir.exists():
+        for pdir in sorted(d for d in pages_dir.iterdir() if d.is_dir()):
+            files.append(pdir / "page.json")
+            vdir = pdir / "visuals"
+            if vdir.exists():
+                files.extend(sorted(vd / "visual.json" for vd in vdir.iterdir() if vd.is_dir()))
+    return [f for f in files if f.exists()]
+
+
+def validate_all_on_disk(store=None, schemas=None, try_fetch=True):
+    """Schema-validate EVERY report file on disk against the exact schema
+    version it declares - including files Power BI Desktop upgraded on save
+    (e.g. visualContainer 2.12.0). Missing schema versions are downloaded once
+    if possible (network), otherwise reported as warnings.
+
+    Returns (errors, warnings, n_files)."""
+    if store is None:
+        store, schemas = validator_store()
+    errors, warnings, n = [], [], 0
+    for f in report_json_files():
+        label = str(f.relative_to(RP))
+        inst = json.loads(f.read_text(encoding="utf-8"))
+        rel = declared_schema_rel(inst)
+        if rel is None:
+            errors.append(f"{label}: missing/unknown $schema")
+            continue
+        if rel not in schemas and try_fetch:
+            try:
+                import fetch_pbir_schemas
+                fetch_pbir_schemas.fetch(rel, set())
+                store, schemas = validator_store()
+            except Exception as e:  # offline - do not fail the run for this
+                warnings.append(f"{label}: schema {rel} not cached and could not be "
+                                f"downloaded ({type(e).__name__}); skipped schema check")
+                continue
+        if rel not in schemas:
+            warnings.append(f"{label}: schema {rel} not cached; skipped schema check")
+            continue
+        n += 1
+        for e in validate_json(inst, rel, store, schemas)[:4]:
+            errors.append(f"{label}: {list(e.path)} {e.message[:160]}")
+    return errors, warnings, n
 
 
 def _walk_refs(obj, path, hits):
@@ -1945,12 +2061,39 @@ def _walk_refs(obj, path, hits):
             _walk_refs(v, f"{path}[{i}]", hits)
 
 
-def disk_semantic_and_layout_checks():
-    """Validate EVERY visual.json on disk (incl. filterConfig) & check overlaps."""
+_TMDL_OBJ_RE = re.compile(r"^\t(measure|column) ('(?:[^']|'')+'|[^\s=]+)", re.M)
+
+
+def _unquote(name: str) -> str:
+    return name[1:-1].replace("''", "'") if name.startswith("'") else name
+
+
+def model_objects_on_disk():
+    """(columns, measures) per table, parsed from the TMDL actually on disk
+    (so Desktop-authored measures count as valid references)."""
+    cols = {t["name"]: {c for c, _ in t["cols"]} for t in TABLES}
+    meas = {t["name"]: {m["name"] for m in t.get("measures", [])} for t in TABLES}
+    tdir = SM / "tables"
+    if tdir.exists():
+        for f in tdir.glob("*.tmdl"):
+            txt = f.read_text(encoding="utf-8")
+            first = txt.splitlines()[0] if txt else ""
+            tname = _unquote(first[len("table "):].strip()) if first.startswith("table ") else f.stem
+            for kind, name in _TMDL_OBJ_RE.findall(txt):
+                (meas if kind == "measure" else cols).setdefault(tname, set()).add(_unquote(name))
+    return cols, meas
+
+
+def disk_semantic_and_layout_checks(strict_layout_pages=None, warnings=None):
+    """Validate EVERY page.json/visual.json on disk (queryState, sort,
+    filterConfig, page filters) against the model, plus Desktop-compat lint
+    and bounding-box overlaps.
+
+    strict_layout_pages: page names whose overlaps are errors (None = all).
+    Overlaps on other pages (e.g. pages you edited in Desktop) are appended
+    to `warnings` instead, so a deliberate Desktop layout never fails a run."""
     errors = []
-    tables = {t["name"]: t for t in TABLES}
-    col_map = {t["name"]: {c for c, _ in t["cols"]} for t in TABLES}
-    meas_map = {t["name"]: {m["name"] for m in t.get("measures", [])} for t in TABLES}
+    col_map, meas_map = model_objects_on_disk()
 
     for from_t, from_c, to_t, to_c in RELATIONSHIPS:
         if from_c not in col_map.get(from_t, set()):
@@ -1959,33 +2102,126 @@ def disk_semantic_and_layout_checks():
             errors.append(f"relationship: {to_t}.{to_c} missing")
 
     pages_dir = RP / "pages"
+    page_types = {}
     for pdir in sorted(d for d in pages_dir.iterdir() if d.is_dir()):
+        if (pdir / "page.json").exists():
+            page_types[pdir.name] = json.loads(
+                (pdir / "page.json").read_text(encoding="utf-8")).get("type")
+
+    def check_refs(obj, loc):
+        hits = []
+        _walk_refs(obj, loc, hits)
+        for where, kind, ent, prop in hits:
+            if ent not in col_map and ent not in meas_map:
+                errors.append(f"{where}: unknown entity '{ent}'")
+            elif kind == "Column" and prop not in col_map.get(ent, set()):
+                errors.append(f"{where}: column {ent}.{prop} not found")
+            elif kind == "Measure" and prop not in meas_map.get(ent, set()):
+                errors.append(f"{where}: measure {ent}.{prop} not found")
+
+    for pdir in sorted(d for d in pages_dir.iterdir() if d.is_dir()):
+        if (pdir / "page.json").exists():
+            check_refs(json.loads((pdir / "page.json").read_text(encoding="utf-8")),
+                       f"{pdir.name}/page.json")
         vdir = pdir / "visuals"
         if not vdir.exists():
             continue
         boxes = []
         for vd in sorted(d for d in vdir.iterdir() if d.is_dir()):
+            loc = f"{pdir.name}/{vd.name}"
             vj = json.loads((vd / "visual.json").read_text(encoding="utf-8"))
-            hits = []
-            _walk_refs(vj, f"{pdir.name}/{vd.name}", hits)
-            for loc, kind, ent, prop in hits:
-                if ent not in tables:
-                    errors.append(f"{loc}: unknown entity '{ent}'")
-                elif kind == "Column" and prop not in col_map[ent]:
-                    errors.append(f"{loc}: column {ent}.{prop} not found")
-                elif kind == "Measure" and prop not in meas_map[ent]:
-                    errors.append(f"{loc}: measure {ent}.{prop} not found")
+            check_refs(vj, loc)
+            vis = vj.get("visual", {})
+            objs = vis.get("objects", {}) or {}
+            # Desktop-compat lint: properties Power BI Desktop silently deletes
+            if "tooltip" in objs:
+                errors.append(f"{loc}: objects.tooltip is dropped by Desktop - use "
+                              f"visualContainerObjects.visualTooltip")
+            if vis.get("visualType") == "slicer":
+                for item in objs.get("items", []):
+                    if "fontSize" in item.get("properties", {}):
+                        errors.append(f"{loc}: slicer items.fontSize is dropped by "
+                                      f"Desktop - use items.textSize")
+            for vt in (vis.get("visualContainerObjects", {}) or {}).get("visualTooltip", []):
+                props = vt.get("properties", {})
+                sec = props.get("section", {}).get("expr", {}).get("Literal", {}).get("Value")
+                if sec:
+                    target = sec.strip("'")
+                    if page_types.get(target) != "Tooltip":
+                        errors.append(f"{loc}: tooltip page '{target}' missing or not a Tooltip page")
             pos = vj.get("position", {})
             boxes.append((vd.name, pos["x"], pos["y"],
                           pos["x"] + pos["width"], pos["y"] + pos["height"]))
-        # Pairwise bounding-box overlap check
+        strict = strict_layout_pages is None or pdir.name in strict_layout_pages
         for i in range(len(boxes)):
             n1, x1, y1, r1, b1 = boxes[i]
             for j in range(i + 1, len(boxes)):
                 n2, x2, y2, r2, b2 = boxes[j]
                 if x1 < r2 and x2 < r1 and y1 < b2 and y2 < b1:
-                    errors.append(f"layout overlap on {pdir.name}: {n1} overlaps {n2}")
+                    msg = f"layout overlap on {pdir.name}: {n1} overlaps {n2}"
+                    if strict:
+                        errors.append(msg)
+                    elif warnings is not None:
+                        warnings.append(msg)
+
+    # Theme wiring: customTheme -> registered item -> file on disk
+    rep_path = RP / "report.json"
+    if rep_path.exists():
+        rep = json.loads(rep_path.read_text(encoding="utf-8"))
+        ct = rep.get("themeCollection", {}).get("customTheme")
+        if ct:
+            items = [it for pkg in rep.get("resourcePackages", [])
+                     if pkg.get("type") == "RegisteredResources" for it in pkg.get("items", [])]
+            match = [it for it in items if it.get("name") == ct.get("name")]
+            if not match:
+                errors.append(f"report.json: customTheme '{ct.get('name')}' not registered")
+            elif not (STATIC_REG / match[0].get("path", "")).is_file():
+                errors.append(f"report.json: theme file '{match[0].get('path')}' missing "
+                              f"in StaticResources/RegisteredResources")
     return errors
+
+
+# ---------------------------------------------------------------------------
+# Protecting work done in Power BI Desktop
+# ---------------------------------------------------------------------------
+
+def _tmdl_blocks(text: str, keyword: str) -> dict:
+    """Return {name: block_text} for every top-level `\\t<keyword> ...` block.
+    A block runs until the next line indented with exactly one tab."""
+    blocks, lines = {}, text.splitlines(keepends=True)
+    i = 0
+    while i < len(lines):
+        m = re.match(rf"^\t{keyword} ('(?:[^']|'')+'|[^\s=]+)", lines[i])
+        if not m:
+            i += 1
+            continue
+        j = i + 1
+        while j < len(lines) and not re.match(r"^\t[^\t\r\n]", lines[j]):
+            j += 1
+        blocks[_unquote(m.group(1))] = "".join(lines[i:j]).rstrip("\n") + "\n\n"
+        i = j
+    return blocks
+
+
+def desktop_measures_to_keep(spec, existing_text: str) -> list:
+    """Measures that exist in the on-disk TMDL (e.g. added in Power BI
+    Desktop) but are not part of the generator spec - kept on regeneration."""
+    known = {m["name"] for m in spec.get("measures", [])}
+    return [(n, b) for n, b in _tmdl_blocks(existing_text, "measure").items() if n not in known]
+
+
+def backup_semantic_model(keep: int = 5) -> Path | None:
+    """Copy SemanticModel/definition to PowerBI/.backup/<timestamp>/ (git-ignored)."""
+    import datetime
+    if not SM.exists():
+        return None
+    root = PBIP / ".backup"
+    dest = root / datetime.datetime.now().strftime("%Y%m%d-%H%M%S") / "definition"
+    shutil.copytree(SM, dest)
+    olds = sorted(d for d in root.iterdir() if d.is_dir())
+    for old in olds[:-keep]:
+        shutil.rmtree(old, ignore_errors=True)
+    return dest.parent
 
 
 def main():
@@ -1995,26 +2231,58 @@ def main():
     parser.add_argument("--data-dir", default=None,
                         help="override DataFolder Power Query parameter path")
     args = parser.parse_args()
+    warnings = []
 
     data_dir = detect_data_dir(args.data_dir)
     print(f"Building TMDL semantic model (DataFolder = {data_dir})...")
     tables_dir = SM / "tables"
     tables_dir.mkdir(parents=True, exist_ok=True)
-    for old in tables_dir.glob("*.tmdl"):
-        old.unlink()
+
+    # 1. Render everything in memory first, keeping Desktop-authored measures.
+    rendered = {}
+    kept_measures = {}
     for spec in TABLES:
-        (tables_dir / f"{spec['name']}.tmdl").write_text(
-            table_tmdl(spec), encoding="utf-8")
+        path = tables_dir / f"{spec['name']}.tmdl"
+        text = table_tmdl(spec)
+        if path.exists():
+            extra = desktop_measures_to_keep(spec, path.read_text(encoding="utf-8"))
+            if extra:
+                kept_measures[spec["name"]] = [n for n, _ in extra]
+                head, sep, tail = text.partition("\n\tcolumn ")
+                text = head.rstrip("\n") + "\n\n" + "".join(b for _, b in extra) + \
+                    sep.lstrip("\n") + tail if sep else text
+        rendered[path] = text
+    rendered[SM / "relationships.tmdl"] = relationships_tmdl()
+    rendered[SM / "expressions.tmdl"] = expressions_tmdl(data_dir)
+    rendered[SM / "model.tmdl"] = model_tmdl()
+    known_tables = {tables_dir / f"{t['name']}.tmdl" for t in TABLES}
+    unknown_tables = sorted(p.name for p in tables_dir.glob("*.tmdl") if p not in known_tables)
+
+    # 2. Only touch disk when something actually changes; back up first.
+    changed = [p for p, t in rendered.items()
+               if not p.exists() or p.read_text(encoding="utf-8") != t]
+    if changed or unknown_tables:
+        bdir = backup_semantic_model()
+        if bdir:
+            print(f"  backup of previous model: {bdir.relative_to(REPO)}")
+    for name in unknown_tables:
+        warnings.append(f"tables/{name} is not produced by this generator and was removed "
+                        f"(a copy is in PowerBI/.backup/)")
+        (tables_dir / name).unlink()
+    for p, t in rendered.items():
+        if p in changed:
+            p.write_text(t, encoding="utf-8")
+    for spec in TABLES:
+        extra = kept_measures.get(spec["name"])
+        note = f", kept {len(extra)} Desktop measure(s): {', '.join(extra)}" if extra else ""
         print(f"  tables/{spec['name']}.tmdl ({len(spec['cols'])} cols, "
-              f"{len(spec.get('measures', []))} measures)")
-    (SM / "relationships.tmdl").write_text(relationships_tmdl(), encoding="utf-8")
-    (SM / "expressions.tmdl").write_text(expressions_tmdl(data_dir), encoding="utf-8")
-    (SM / "model.tmdl").write_text(model_tmdl(), encoding="utf-8")
-    print("  relationships.tmdl + expressions.tmdl + model.tmdl")
+              f"{len(spec.get('measures', []))} measures{note})")
+    print(f"  relationships.tmdl + expressions.tmdl + model.tmdl "
+          f"({len(changed)} file(s) changed, Desktop-canonical format)")
 
     print("\nWriting Nordic Executive Theme + report.json...")
     STATIC_REG.mkdir(parents=True, exist_ok=True)
-    (STATIC_REG / "OsloSchoolsNordic.json").write_text(
+    (STATIC_REG / THEME_FILE).write_text(
         json.dumps(NORDIC_THEME, indent=2, ensure_ascii=False), encoding="utf-8")
     (RP / "report.json").write_text(
         json.dumps(report_json(), indent=2, ensure_ascii=False), encoding="utf-8")
@@ -2063,6 +2331,12 @@ def main():
                 json.dumps(v, indent=2, ensure_ascii=False), encoding="utf-8")
         print(f"  pages/{pid}: {len(page['visuals'])} visuals -> '{page['display']}'")
 
+    # Pages you added yourself in Power BI Desktop stay in the page order.
+    for pid in sorted(existing_pages - set(page_order)):
+        if (pages_dir / pid / "page.json").exists():
+            page_order.append(pid)
+            print(f"  pages/{pid}: Desktop-authored page kept")
+
     meta_path = pages_dir / "pages.json"
     meta_path.write_text(json.dumps({
         "$schema": SCHEMA_PAGES,
@@ -2070,46 +2344,30 @@ def main():
         "activePageName": "oversikt",
     }, indent=2), encoding="utf-8")
 
-    # ---- schema validation ----
-    store, schemas = validator_store()
-    total_errors = 0
+    # ---- validation of EVERYTHING on disk ----
+    print("\nValidating ALL report JSON on disk against official Fabric PBIR schemas...")
+    schema_errors, schema_warnings, n_files = validate_all_on_disk()
+    warnings.extend(schema_warnings)
+    for e in schema_errors[:12]:
+        print("  FAIL", e)
+    if not schema_errors:
+        print(f"  OK   {n_files} files (report, pages, {len(generated_pages)} regenerated + "
+              f"{len(page_order) - len(generated_pages)} kept pages, all visuals): 0 schema errors")
 
-    def check(path, schema_rel, label):
-        nonlocal total_errors
-        inst = json.loads(path.read_text(encoding="utf-8"))
-        errs = validate_json(inst, schema_rel, store, schemas)
-        if errs:
-            print(f"  FAIL {label}: {len(errs)} schema error(s)")
-            for e in errs[:4]:
-                print("      ", list(e.path), e.message[:160])
-            total_errors += len(errs)
-
-    print("\nValidating ALL authored JSON against official Fabric PBIR schemas...")
-    check(RP / "report.json", "report/3.3.0/schema.json", "report.json")
-    check(RP / "pages" / "pages.json", "pagesMetadata/1.1.0/schema.json", "pages.json")
-    v_checked = 0
-    for page in pages:
-        pdir = RP / "pages" / page["name"]
-        if page["name"] in generated_pages:
-            check(pdir / "page.json", "page/2.1.0/schema.json", f"{page['name']}/page.json")
-            for vd in sorted((pdir / "visuals").iterdir()):
-                check(vd / "visual.json", "visualContainer/2.1.0/schema.json",
-                      f"{page['name']}/visuals/{vd.name}")
-                v_checked += 1
-    if total_errors == 0:
-        print(f"  OK   report.json + pages.json + {len(generated_pages)} pages + "
-              f"{v_checked} visuals (0 schema errors)")
-
-    sem_errors = disk_semantic_and_layout_checks()
+    sem_errors = disk_semantic_and_layout_checks(
+        strict_layout_pages=generated_pages, warnings=warnings)
     if sem_errors:
-        print(f"  FAIL disk semantic/layout checks: {len(sem_errors)} error(s)")
+        print(f"  FAIL semantic/Desktop-compat/layout checks: {len(sem_errors)} error(s)")
         for e in sem_errors[:12]:
             print("      ", e)
-        total_errors += len(sem_errors)
     else:
-        print("  OK   disk semantic checks (0 broken refs across queryState/sort/filterConfig)")
-        print("  OK   layout overlap checks (0 overlapping visuals across all pages)")
+        print("  OK   0 broken column/measure refs (queryState, sort, filterConfig, page filters)")
+        print("  OK   Desktop-compat lint (tooltips, slicer text, theme wiring)")
+        print("  OK   0 overlapping visuals on regenerated pages")
 
+    for w in warnings:
+        print("  WARN", w)
+    total_errors = len(schema_errors) + len(sem_errors)
     if total_errors:
         print(f"\nVALIDATION FAILED: {total_errors} error(s)")
         return 1

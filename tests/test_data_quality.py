@@ -8,9 +8,10 @@ Covers:
      dim_area duplicate 0301, poeng skole_id recovery, kompetanse vs laerertetthet,
      nasjonaleprover usikkerhet & 5th-grade mastery sum)
   3. Power BI CSV extract integrity (13 tables, zero-padded postnummer, test_fag scope)
-  4. Power BI PBIP (TMDL + PBIR) integrity (schema validation, disk-level measure/column
-     resolution incl. filterConfig, layout non-overlap, custom theme, model.tmdl sync)
-  5. app.py updater UI regression tests
+  4. Power BI PBIP (TMDL + PBIR) integrity (schema validation across all versions on disk,
+     disk-level measure/column resolution incl. filterConfig & page filters,
+     Desktop-compat lint, layout non-overlap, custom theme wiring, Report.pbix sanity)
+  5. Pipeline & app.py updater regression + HTTP smoke tests
 
 Run:
   python -m unittest discover -s tests -v
@@ -18,7 +19,11 @@ Run:
 
 import json
 import sys
+import threading
 import unittest
+import urllib.request
+import zipfile
+from http.server import ThreadingHTTPServer
 from pathlib import Path
 
 import pandas as pd
@@ -31,7 +36,9 @@ SM = PBI / "Report.SemanticModel" / "definition"
 RP = PBI / "Report.Report" / "definition"
 
 sys.path.insert(0, str(REPO / "scripts"))
+sys.path.insert(0, str(REPO))
 import build_pbip  # noqa: E402
+import pipeline  # noqa: E402
 
 
 class TestGoldQuality(unittest.TestCase):
@@ -169,10 +176,6 @@ class TestPBIPQuality(unittest.TestCase):
             self.assertTrue((SM / "tables" / f"{t['name']}.tmdl").exists())
         expr_txt = (SM / "expressions.tmdl").read_text(encoding="utf-8")
         self.assertIn("expression DataFolder =", expr_txt)
-        self.assertFalse(
-            (PBI / "Report.pbix").exists(),
-            "Stale binary PowerBI/Report.pbix should not coexist with Report.pbip",
-        )
 
     def test_m_queries_match_csv_and_en_us_culture(self):
         """Every TMDL M partition must match its CSV header, enforce en-US, and have clean Int64 values."""
@@ -196,41 +199,78 @@ class TestPBIPQuality(unittest.TestCase):
                     self.assertFalse(bad.any(), f"{tname}.{col} has decimal '.' in int column")
 
     def test_pbir_schemas_semantics_and_layout(self):
-        store, schemas = build_pbip.validator_store()
+        schema_errors, schema_warnings, n_files = build_pbip.validate_all_on_disk(try_fetch=False)
+        self.assertGreaterEqual(n_files, 140)
+        self.assertEqual(schema_errors, [], f"PBIR schema errors: {schema_errors}")
+        self.assertEqual(schema_warnings, [], f"PBIR schema warnings: {schema_warnings}")
+
         rep = json.loads((RP / "report.json").read_text(encoding="utf-8"))
-        self.assertEqual(build_pbip.validate_json(rep, "report/3.3.0/schema.json", store, schemas), [])
-        self.assertEqual(rep["themeCollection"]["customTheme"]["name"], "OsloSchoolsNordic")
-        self.assertTrue((PBI / "Report.Report" / "StaticResources" / "RegisteredResources" / "OsloSchoolsNordic.json").exists())
+        self.assertEqual(rep["themeCollection"]["customTheme"]["name"], build_pbip.THEME_FILE)
+        self.assertTrue((PBI / "Report.Report" / "StaticResources" / "RegisteredResources" / build_pbip.THEME_FILE).exists())
 
         pmeta = json.loads((RP / "pages" / "pages.json").read_text(encoding="utf-8"))
-        self.assertEqual(build_pbip.validate_json(pmeta, "pagesMetadata/1.1.0/schema.json", store, schemas), [])
         self.assertEqual(pmeta["activePageName"], "oversikt")
         self.assertIn("kompetanse", pmeta["pageOrder"])
         self.assertIn("kvalitet", pmeta["pageOrder"])
 
-        for pdir in sorted((RP / "pages").iterdir()):
-            if not pdir.is_dir():
-                continue
-            pj = json.loads((pdir / "page.json").read_text(encoding="utf-8"))
-            self.assertEqual(build_pbip.validate_json(pj, "page/2.1.0/schema.json", store, schemas), [], pdir.name)
-            for vd in sorted((pdir / "visuals").iterdir()):
-                vj = json.loads((vd / "visual.json").read_text(encoding="utf-8"))
-                self.assertEqual(
-                    build_pbip.validate_json(vj, "visualContainer/2.1.0/schema.json", store, schemas),
-                    [],
-                    f"{pdir.name}/{vd.name}",
-                )
-
         sem_errors = build_pbip.disk_semantic_and_layout_checks()
-        self.assertEqual(sem_errors, [], f"Semantic/layout errors: {sem_errors}")
+        self.assertEqual(sem_errors, [], f"Semantic/Desktop-compat/layout errors: {sem_errors}")
+
+    def test_pbix_bundle_valid_if_present(self):
+        """If PowerBI/Report.pbix was saved from Desktop, verify it is a fresh valid PBIX bundle."""
+        pbix = PBI / "Report.pbix"
+        if not pbix.exists():
+            return
+        self.assertTrue(zipfile.is_zipfile(pbix), "PowerBI/Report.pbix is not a valid ZIP archive")
+        with zipfile.ZipFile(pbix) as zf:
+            names = set(zf.namelist())
+        self.assertIn("DataModel", names)
+        self.assertIn("Report/StaticResources/RegisteredResources/OsloSchoolsNordic.json", names)
+        for page in ("oversikt", "kart", "prover", "resultater", "trivsel",
+                     "kompetanse", "ansatte", "spesial", "kvalitet", "sammenligning"):
+            self.assertIn(f"Report/definition/pages/{page}/page.json", names, f"PBIX missing page {page}")
 
 
-class TestAppRegression(unittest.TestCase):
-    def test_app_log_append_and_state_reset(self):
+class TestPipelineAndApp(unittest.TestCase):
+    def test_pipeline_steps_and_unbuffered_config(self):
+        self.assertGreaterEqual(len(pipeline.STEPS), 13)
+        self.assertIn("jsonschema", pipeline.REQUIREMENTS)
+        for name, script in pipeline.STEPS:
+            self.assertTrue((REPO / "scripts" / script).is_file(), f"Missing pipeline script: {script} ({name})")
+        src = (REPO / "scripts" / "pipeline.py").read_text(encoding="utf-8")
+        self.assertIn('"-u"', src)
+        self.assertIn("PYTHONUNBUFFERED", src)
+
+    def test_app_endpoints_and_console_streaming(self):
+        import app
         src = (REPO / "app.py").read_text(encoding="utf-8")
         self.assertIn("function appendTerm(", src)
         self.assertIn("LOG.clear()", src)
         self.assertIn('"finished_at"', src)
+        self.assertIn("_console_print(", src)
+
+        srv = ThreadingHTTPServer(("127.0.0.1", 0), app.Handler)
+        port = srv.server_address[1]
+        t = threading.Thread(target=srv.serve_forever, daemon=True)
+        t.start()
+        try:
+            with urllib.request.urlopen(f"http://127.0.0.1:{port}/", timeout=5) as r:
+                self.assertEqual(r.status, 200)
+                html = r.read().decode("utf-8")
+                self.assertIn("OsloSchools", html)
+                self.assertIn("progBar", html)
+            with urllib.request.urlopen(f"http://127.0.0.1:{port}/api/state", timeout=5) as r:
+                st = json.loads(r.read().decode("utf-8"))
+                self.assertEqual(st["total_steps"], len(pipeline.STEPS))
+                self.assertIn("progress_pct", st)
+            with urllib.request.urlopen(f"http://127.0.0.1:{port}/api/summary", timeout=5) as r:
+                sm = json.loads(r.read().decode("utf-8"))
+                self.assertEqual(sm["schools"], 455)
+                self.assertEqual(sm["municipalities"], 22)
+                self.assertEqual(sm["report_pages"], 10)
+        finally:
+            srv.shutdown()
+            srv.server_close()
 
 
 if __name__ == "__main__":

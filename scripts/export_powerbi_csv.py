@@ -14,7 +14,9 @@ Output (PowerBI/data/):
   Karakterer.csv        average grades (school x year x gradetype x subject)
   Grunnskolepoeng.csv   average grunnskolepoeng
   NasjonaleProver.csv   national test scores
-  Elevtall.csv          per-year student counts
+  Elevtall.csv          per-year student counts, spesialundervisning, forsterket norsk
+  Ansatte.csv           per-year teacher & assistant FTEs (GSI årsverk)
+  Kompetanse.csv        teacher competence % + student/teacher ratio per grade band
   Mobbetall.csv         bullying (3 questions + composite) - curated
   Trivselstall.csv      wellbeing (composite + question) - curated
 
