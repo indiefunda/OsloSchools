@@ -189,6 +189,19 @@
             "width": 234
           },
           "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2517.8366660657443,
+            "y": 473.55669689136505
+          },
+          "nodeIndex": "Skolemiljo",
+          "nodeLineageTag": "2dc9d2f6-8ddc-5976-99fe-975c4296e686",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
         }
       ],
       "name": "Alle tabeller",

@@ -11,13 +11,13 @@
       "type": "SharedResources"
     },
     "customTheme": {
-      "name": "OsloSchoolsNordic.json",
+      "name": "Frontier",
       "reportVersionAtImport": {
         "visual": "2.12.0",
         "report": "3.4.0",
         "page": "2.3.1"
       },
-      "type": "RegisteredResources"
+      "type": "SharedResources"
     }
   },
   "objects": {
@@ -57,16 +57,10 @@
           "name": "Fluent2-CY26SU08",
           "path": "BaseThemes/Fluent2-CY26SU08.json",
           "type": "BaseTheme"
-        }
-      ]
-    },
-    {
-      "name": "RegisteredResources",
-      "type": "RegisteredResources",
-      "items": [
+        },
         {
-          "name": "OsloSchoolsNordic.json",
-          "path": "OsloSchoolsNordic.json",
+          "name": "Frontier",
+          "path": "BuiltInThemes/Frontier.json",
           "type": "CustomTheme"
         }
       ]

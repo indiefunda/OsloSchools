@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
   "name": "note_datakvalitet",
   "position": {
-    "x": 16,
-    "y": 924,
+    "x": 15.414120690424156,
+    "y": 894.01900004460106,
     "z": 1000,
-    "width": 252,
-    "height": 140,
+    "height": 169.5553275946657,
+    "width": 252.79157932295615,
     "tabOrder": 0
   },
   "visual": {
@@ -21,10 +21,10 @@
                   {
                     "value": "Datakvalitet",
                     "textStyle": {
+                      "fontWeight": "bold",
                       "fontFamily": "Segoe UI Semibold",
-                      "fontSize": "8.5pt",
-                      "color": "#1B365D",
-                      "fontWeight": "bold"
+                      "fontSize": "12pt",
+                      "color": "#1b365d"
                     }
                   }
                 ]
@@ -35,8 +35,7 @@
                     "value": "Prikking (*) håndteres som NULL (aldri 0). Andeler for spesialundervisning og forsterket norsk beregnes kun over skoler med uprikkede tall. Alle KPI-er viser siste tilgjengelige år i utvalget.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
-                      "fontSize": "8pt",
-                      "color": "#475569"
+                      "color": "#000000"
                     }
                   }
                 ]

@@ -622,6 +622,16 @@ cultureInfo nb-NO
 			            },
 			            "Weight": 0.9
 			          }
+			        },
+			        {
+			          "Mobbet %": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -663,19 +673,7 @@ cultureInfo nb-NO
 			          "ConceptualProperty": "Datakvalitet-notat"
 			        }
 			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "Datakvalitet-notat": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        }
-			      ]
+			      "State": "Generated"
 			    },
 			    "measuresarchive.forklaring_akademisk_indeks": {
 			      "Definition": {
@@ -1628,10 +1626,216 @@ cultureInfo nb-NO
 			          "ConceptualProperty": "Forklaring akademisk indeks detaljert"
 			        }
 			      },
+			      "State": "Generated"
+			    },
+			    "measuresarchive.andel_per_mobbetype_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Andel per mobbetype %"
+			        }
+			      },
 			      "State": "Generated",
 			      "Terms": [
 			        {
-			          "Forklaring akademisk indeks detaljert": {
+			          "Andel per mobbetype %": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measuresarchive.utøver_mobbing_skole_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Utøver mobbing (skole) %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Utøver mobbing (skole) %": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Utøver skole": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measuresarchive.utøver_digital_mobbing_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Utøver digital mobbing %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Utøver digital mobbing %": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Utøver digitalt": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measuresarchive.meldekultur_snitt": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Meldekultur (snitt)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Meldekultur (snitt)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Meldekultur": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measuresarchive.vitne_til_vold_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Vitne til vold %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Vitne til vold %": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Vitne vold": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measuresarchive.utsatt_for_vold_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Utsatt for vold %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Utsatt for vold %": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Utsatt vold": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measuresarchive.skolemiljønotat": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresArchive",
+			          "ConceptualProperty": "Skolemiljø-notat"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Skolemiljø-notat": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "skolemiljo.svaralternativ_navn": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Skolemiljo",
+			          "ConceptualProperty": "svaralternativ_navn"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "svaralternativ_navn": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
