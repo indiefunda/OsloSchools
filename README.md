@@ -774,7 +774,7 @@ Double-click **`start.bat`** (or run `python app.py` — supports `--autorun` an
 
 1. creates a Python virtual environment (`.venv`) on first run,
 2. installs dependencies (`pandas`, `pyarrow`, `jsonschema`) automatically,
-3. starts the local web app and opens your browser at **http://127.0.0.1:8765**.
+3. starts the local web app and opens your browser at **http://127.0.0.1:8785**.
 
 Click **▶ Kjør full oppdatering** (or **⚡ Kun lokal rebuild** to skip API calls and rebuild locally in seconds). Live progress — progress bar, per-step durations, and every streamed log line — appears **both in the browser AND in the console window**:
 
@@ -799,7 +799,7 @@ OsloSchools/
 ├── README.md              ← this file
 ├── requirements.txt       ← pandas, pyarrow, jsonschema
 ├── start.bat              ← ONE-CLICK Windows updater (live browser + console progress)
-├── app.py                 ← local web UI + live console streamer (stdlib only, :8765)
+├── app.py                 ← local web UI + live console streamer (stdlib only, :8785)
 ├── docs/
 │   ├── data_dictionary.md ← full data dictionary + Power BI model & DAX documentation
 │   └── statped_demo.md    ← Norwegian demo script + Statped interview talking points

@@ -272,6 +272,23 @@ class TestPipelineAndApp(unittest.TestCase):
             srv.shutdown()
             srv.server_close()
 
+    def test_bind_server_skips_occupied_port(self):
+        """Regression guard: bind_server must detect an occupied port and pick the next free one."""
+        import socket
+        import app
+        blocker = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+        blocker.bind(("127.0.0.1", 0))
+        blocker.listen(1)
+        busy_port = blocker.getsockname()[1]
+        try:
+            srv, chosen = app.bind_server(start_port=busy_port, host="127.0.0.1", max_tries=10)
+            self.assertIsNotNone(srv)
+            self.assertNotEqual(chosen, busy_port)
+            self.assertGreater(chosen, busy_port)
+            srv.server_close()
+        finally:
+            blocker.close()
+
 
 if __name__ == "__main__":
     unittest.main()

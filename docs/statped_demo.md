@@ -22,7 +22,7 @@ Power BI-skjemaer.»
 ## 2. Slik åpner og oppdaterer du rapporten (2 minutter)
 
 1. **Kjør oppdateringen (valgfritt før demo):**
-   - Dobbelklikk `start.bat` (åpner `http://127.0.0.1:8765`).
+   - Dobbelklikk `start.bat` (åpner `http://127.0.0.1:8785`).
    - Klikk **▶ Kjør full oppdatering** (eller **⚡ Kun lokal rebuild** for
      rask lokal regenerering + kvalitetssjekk på ca. 30 sekunder).
    - Fremdrift vises live med fremdriftslinje i nettleseren **og** fortløpende

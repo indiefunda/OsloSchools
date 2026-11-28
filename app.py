@@ -2,13 +2,13 @@
 """
 OsloSchools one-button updater — local web UI + live console progress.
 
-Serves a local web dashboard at http://127.0.0.1:8765 that runs the full
+Serves a local web dashboard at http://127.0.0.1:8785 that runs the full
 pipeline (bronze -> silver -> gold -> Power BI CSV -> PBIP -> quality gate)
 while streaming real-time progress simultaneously to BOTH the browser UI and
 the console window. Uses only the Python standard library.
 
 Run:
-  python app.py [--port 8765] [--no-browser] [--autorun] [--local]
+  python app.py [--port 8785] [--no-browser] [--autorun] [--local]
 
 API:
   POST /api/run[?mode=local]   start the pipeline (full or local rebuild)
@@ -21,6 +21,8 @@ import argparse
 import csv
 import datetime
 import json
+import os
+import socket
 import sys
 import threading
 import time
@@ -34,6 +36,7 @@ sys.path.insert(0, str(REPO_ROOT / "scripts"))
 import pipeline  # noqa: E402
 
 HOST = "127.0.0.1"
+DEFAULT_PORT = 8785
 CSV_DIR = REPO_ROOT / "PowerBI" / "data"
 PBI_DIR = REPO_ROOT / "PowerBI"
 
@@ -528,10 +531,49 @@ class Handler(BaseHTTPRequestHandler):
         return self._send(404, b'{"error":"not found"}')
 
 
+class ExclusiveHTTPServer(ThreadingHTTPServer):
+    """ThreadingHTTPServer that NEVER silently shares an occupied port on Windows.
+
+    Python's default HTTPServer sets allow_reuse_address = True (SO_REUSEADDR).
+    On Windows, SO_REUSEADDR lets a second process bind the exact same IP:port
+    without raising OSError while the first process keeps receiving browser
+    requests! Setting SO_EXCLUSIVEADDRUSE + disabling allow_reuse_address on
+    Windows prevents that silent hijack completely.
+    """
+    allow_reuse_address = (os.name != "nt")
+
+    def server_bind(self):
+        if os.name == "nt" and hasattr(socket, "SO_EXCLUSIVEADDRUSE"):
+            self.socket.setsockopt(socket.SOL_SOCKET, socket.SO_EXCLUSIVEADDRUSE, 1)
+        super().server_bind()
+
+
+def _is_port_in_use(host: str, port: int) -> bool:
+    """Active TCP probe — detects any app already listening on host:port."""
+    try:
+        with socket.create_connection((host, port), timeout=0.15):
+            return True
+    except OSError:
+        return False
+
+
+def bind_server(start_port: int = DEFAULT_PORT, host: str = HOST, max_tries: int = 50):
+    """Bind ExclusiveHTTPServer to the first genuinely free port >= start_port."""
+    for port in range(start_port, start_port + max_tries):
+        if _is_port_in_use(host, port):
+            continue
+        try:
+            srv = ExclusiveHTTPServer((host, port), Handler)
+            return srv, srv.server_address[1]
+        except OSError:
+            continue
+    return None, None
+
+
 def main():
     _configure_console_utf8()
     parser = argparse.ArgumentParser(description="OsloSchools updater UI")
-    parser.add_argument("--port", type=int, default=8765)
+    parser.add_argument("--port", type=int, default=DEFAULT_PORT)
     parser.add_argument("--no-browser", action="store_true")
     parser.add_argument("--autorun", action="store_true",
                         help="start the update immediately without waiting for a button click")
@@ -539,17 +581,13 @@ def main():
                         help="with --autorun, run fast local rebuild (skip API downloads)")
     args = parser.parse_args()
 
-    port = args.port
-    server = None
-    for _ in range(10):  # pick first free port
-        try:
-            server = ThreadingHTTPServer((HOST, port), Handler)
-            break
-        except OSError:
-            port += 1
+    server, port = bind_server(args.port, HOST)
     if server is None:
-        _console_print(f"ERROR: Could not bind any port starting at {args.port}")
+        _console_print(f"ERROR: Could not bind any free port starting at {args.port}")
         sys.exit(1)
+
+    if port != args.port:
+        _console_print(f"[info] Port {args.port} var allerede i bruk av en annen app — bruker port {port}.")
 
     url = f"http://{HOST}:{port}"
     _console_print("=" * 68)
