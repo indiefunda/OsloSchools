@@ -148,18 +148,18 @@ class IncompleteDataError(RuntimeError):
     """Raised when the API returns fewer rows than RaderTotalt advertises."""
 
 
-def fetch_json(url: str, timeout: int = 120) -> list:
-    """GET a data URL, returning the parsed JSON list of rows."""
+def fetch_json(url: str, timeout: int = 120, expect_list: bool = True):
+    """GET a JSON URL. Validates list responses unless expect_list=False."""
     req = Request(url, headers={"User-Agent": "OsloSchools-bronze/1.0"})
     with urlopen(req, timeout=timeout) as resp:
         raw = resp.read()
     try:
-        rows = json.loads(raw.decode("utf-8"))
+        data = json.loads(raw.decode("utf-8"))
     except json.JSONDecodeError as e:
         raise RuntimeError(f"non-JSON response from {url[:120]}: {e}") from e
-    if not isinstance(rows, list):
-        raise RuntimeError(f"unexpected response type from {url[:120]}: {type(rows).__name__}")
-    return rows
+    if expect_list and not isinstance(data, list):
+        raise RuntimeError(f"unexpected response type from {url[:120]}: {type(data).__name__}")
+    return data
 
 
 def get_vgo_akershus_orgs() -> set:
@@ -301,7 +301,9 @@ def discover_new_years() -> list:
     yearly update needs no code edits.
     """
     try:
-        obj = fetch_json(f"{API_BASE}/150/filterVerdier")
+        obj = fetch_json(f"{API_BASE}/150/filterVerdier", expect_list=False)
+        if not isinstance(obj, dict):
+            raise RuntimeError(f"unexpected filterVerdier type: {type(obj).__name__}")
         known = {y[0] for y in YEARS}
         new = []
         for v in obj.get("TidID", []):
@@ -327,6 +329,7 @@ def main():
 
     os.makedirs(BRONZE_ELEV, exist_ok=True)
     years = discover_new_years()
+    errors = 0
 
     for eksport_id, table_name, skjema, questions, enhet_nivaa, is_vgo in TABLES:
         for year_id, year_label, akershus_fk in years:
@@ -356,10 +359,12 @@ def main():
                     json.dump(rows, f, ensure_ascii=False, indent=2)
                 print(f"  saved {len(rows)} rows")
             except Exception as e:
+                errors += 1
                 print(f"  ERROR: {e} (existing file, if any, was NOT overwritten)")
             time.sleep(0.5)  # rate limiting
 
     print("Elevundersøkelsen bronze ingestion complete.")
+    return 1 if errors else 0
 
 
 if __name__ == "__main__":

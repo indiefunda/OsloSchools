@@ -248,6 +248,7 @@ def main():
 
     # results[(county, grade_name)][year_id] = rows (fetched or loaded from disk)
     results: dict[tuple[str, str], dict[str, list]] = {}
+    errors = 0
 
     for year_id, year_label, akershus_enhet, akershus_path in years:
         for grade_type, grade_name in GRADE_TYPES:
@@ -284,16 +285,19 @@ def main():
                     write_rows(rows, out_file)
                     print(f"{len(rows)} rows")
                 except Exception as e:
+                    errors += 1
                     print(f"ERROR: {e}")
                 time.sleep(0.3)
 
     # --- Year-fallback detection -------------------------------------------
     # The USS API silently returns the latest year's data when the requested
-    # TidID has no data. If two years produced byte-identical content, the
-    # earlier year is a fallback artifact: rewrite it as [] (no data).
+    # TidID has no data. If two non-empty years produced byte-identical content,
+    # the earlier year is a fallback artifact: rewrite it as [] (no data).
     for (county, grade_name), by_year in results.items():
         by_content: dict[str, list[str]] = {}
         for year_id, rows in by_year.items():
+            if not rows:
+                continue  # legitimately empty (e.g. cancelled exams)
             by_content.setdefault(serialize(rows), []).append(year_id)
         for content, years in by_content.items():
             if len(years) > 1:
@@ -307,6 +311,7 @@ def main():
                               f"-> fallback). Rewrote file as [].")
 
     print("Karakterer (grades) bronze ingestion complete.")
+    return 1 if errors else 0
 
 
 if __name__ == "__main__":

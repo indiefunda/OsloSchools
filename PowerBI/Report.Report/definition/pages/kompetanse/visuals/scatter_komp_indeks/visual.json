@@ -90,22 +90,6 @@
               "nativeQueryRef": "Lærertetthet (alle trinn)",
               "displayName": "Lærertetthet (alle trinn)",
               "format": "0.0"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "MeasuresArchive"
-                    }
-                  },
-                  "Property": "Antall elever"
-                }
-              },
-              "queryRef": "MeasuresArchive.Antall elever",
-              "nativeQueryRef": "Antall elever",
-              "displayName": "Antall elever",
-              "format": "#,##0"
             }
           ]
         },

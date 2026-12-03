@@ -166,7 +166,7 @@ def run_pipeline(log=print, on_step=None, skip_ingest: bool = False) -> bool:
 def main() -> int:
     parser = argparse.ArgumentParser(description="OsloSchools data pipeline")
     parser.add_argument("--local", action="store_true",
-                        help="skip API ingestion; rebuild silver, gold, CSV, PBIP and run quality gate")
+                        help="skip API ingestion; rebuild silver, gold, Power BI CSVs and run quality gate")
     args = parser.parse_args()
     ok = run_pipeline(print, skip_ingest=args.local)
     return 0 if ok else 1

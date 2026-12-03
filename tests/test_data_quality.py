@@ -377,6 +377,105 @@ class TestPipelineAndApp(unittest.TestCase):
         self.assertEqual(len(calls), 1)
         self.assertEqual(len(out), 1500)
 
+    def test_mestringsnivaa_measures_do_not_force_trinn_5(self):
+        """Regression guard: Mestringsnivå 1/2/3 % must NOT hardcode trinn = 5 (would stamp 5th-grade % onto 8th/9th rows)."""
+        tmdl = (REPO / "PowerBI" / "Report.SemanticModel" / "definition"
+                / "tables" / "MeasuresArchive.tmdl").read_text(encoding="utf-8")
+        for line in tmdl.splitlines():
+            if "measure 'Mestringsnivå " in line:
+                self.assertNotIn("NasjonaleProver[trinn] = 5", line,
+                                 f"Hardcoded trinn=5 found in {line}")
+
+    def test_skoler_scope_excludes_abroad_and_adult_ed_and_clean_strings(self):
+        """Regression guard: Skoler.csv excludes Den Norske skolen i Kenya & voksenopplæring, and clean_str never emits 'nan'."""
+        import export_powerbi_csv as exp
+        df = pd.read_csv(CSV_DIR / "Skoler.csv", dtype=str)
+        names = df["navn"].fillna("")
+        self.assertFalse(names.str.contains(r"skolen i kenya|voksenopplæring", case=False, regex=True).any(),
+                         "Out-of-scope abroad or voksenopplæring unit leaked into Skoler.csv")
+        for col in df.columns:
+            vals = df[col].dropna()
+            self.assertFalse((vals == "nan").any(), f"Literal 'nan' string found in Skoler.{col}")
+            self.assertFalse((vals != vals.str.strip()).any(), f"Untrimmed whitespace in Skoler.{col}")
+        # Unit check clean_str directly on both object and StringDtype Series with NAs
+        for dtype in ("object", "string"):
+            s = pd.Series(["  Oslo  ", None, "Bærum "], dtype=dtype)
+            cleaned = exp.clean_str(s)
+            self.assertEqual(cleaned.iloc[0], "Oslo")
+            self.assertTrue(pd.isna(cleaned.iloc[1]))
+            self.assertEqual(cleaned.iloc[2], "Bærum")
+
+    def test_elevundersokelsen_discover_new_years_accepts_dict(self):
+        """Regression guard: discover_new_years() calls filterVerdier (dict) with expect_list=False."""
+        from unittest.mock import patch
+        import io
+        import ingest_elevundersokelsen as elev
+
+        payload = json.dumps({"TidID": [
+            {"id": 202512, "navn": "2025-26"},
+            {"id": 202612, "navn": "2026-27"},
+        ]}).encode("utf-8")
+
+        class _FakeResp(io.BytesIO):
+            def __enter__(self): return self
+            def __exit__(self, *a): return False
+
+        with patch.object(elev, "urlopen", return_value=_FakeResp(payload)):
+            years = elev.discover_new_years()
+        self.assertIn("202612", [y[0] for y in years])
+
+    def test_uss_mapping_never_overwrites_on_total_failure(self):
+        """Regression guard: build_uss_skole_id_mapping.main() must exit 1 and preserve existing file when API is unreachable."""
+        import tempfile
+        from unittest.mock import patch
+        import build_uss_skole_id_mapping as uss
+
+        with tempfile.TemporaryDirectory() as td:
+            fake_out = Path(td) / "uss_skole_id_mapping.json"
+            original = {"1234": {"orgnr": "999999999", "navn": "Test skole", "kommune_id": 1}}
+            fake_out.write_text(json.dumps(original), encoding="utf-8")
+            with patch.object(uss, "OUT_FILE", fake_out), \
+                 patch.object(uss, "fetch_json", side_effect=OSError("network down")):
+                rc = uss.main()
+            self.assertEqual(rc, 1)
+            self.assertEqual(json.loads(fake_out.read_text(encoding="utf-8")), original)
+
+    def test_app_worker_resets_running_on_exception_and_log_since_clamp(self):
+        """Regression guard: app.worker() resets STATE['running'] even if run_pipeline raises; /api/log clamps negative/stale since."""
+        from unittest.mock import patch
+        import app
+
+        with app.LOCK:
+            app.STATE["running"] = True
+            app.STATE["started_at"] = 0.0
+            app.LOG.clear()
+            app.LOG.extend(["line0", "line1"])
+
+        with patch.object(app.pipeline, "run_pipeline", side_effect=RuntimeError("boom")):
+            app.worker(skip_ingest=True)
+
+        with app.LOCK:
+            self.assertFalse(app.STATE["running"])
+            self.assertTrue(app.STATE["done"])
+            self.assertFalse(app.STATE["success"])
+
+        srv = ThreadingHTTPServer(("127.0.0.1", 0), app.Handler)
+        port = srv.server_address[1]
+        t = threading.Thread(target=srv.serve_forever, daemon=True)
+        t.start()
+        try:
+            with urllib.request.urlopen(f"http://127.0.0.1:{port}/api/log?since=-5", timeout=5) as r:
+                d = json.loads(r.read().decode("utf-8"))
+                self.assertGreaterEqual(len(d["lines"]), 2)
+                self.assertEqual(d["since"], len(d["lines"]))
+            with urllib.request.urlopen(f"http://127.0.0.1:{port}/api/log?since=999999", timeout=5) as r:
+                d = json.loads(r.read().decode("utf-8"))
+                self.assertGreaterEqual(len(d["lines"]), 2)
+                self.assertEqual(d["since"], len(d["lines"]))
+        finally:
+            srv.shutdown()
+            srv.server_close()
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -386,6 +386,7 @@ def ingest_gsi_fakta():
         ):
             out_file = out_dir / f"{county}_{tidid}.json"
             if out_file.exists() and out_file.stat().st_size > 0:
+                _STATS["skipped"] += 1
                 continue  # incremental
             print(f"  GSI fakta {county} {year_label}...", flush=True)
 
@@ -436,6 +437,7 @@ def ingest_gsi_fakta():
             os.makedirs(out_dir, exist_ok=True)
             with open(out_file, "w", encoding="utf-8") as f:
                 json.dump(list(totals.values()), f, ensure_ascii=False, indent=2)
+            _STATS["fetched"] += 1
             print(f"    saved {len(totals)} schools -> {out_file.name}")
 
 

@@ -262,7 +262,6 @@ school_key,year_key,gradetype,subject_key,snittkarakter
 975272621,2022,Muntlig eksamen,fag:31664,
 875272632,2022,Muntlig eksamen,fag:31664,4.1
 975290557,2022,Muntlig eksamen,fag:31664,3.3
-999038182,2022,Muntlig eksamen,fag:31664,
 975272206,2022,Muntlig eksamen,fag:31664,4.2
 975272354,2022,Muntlig eksamen,fag:31664,4.6
 975272435,2022,Muntlig eksamen,fag:31664,4.3
@@ -406,7 +405,6 @@ school_key,year_key,gradetype,subject_key,snittkarakter
 875272632,2022,Muntlig eksamen,fag:31672,4.3
 975290557,2022,Muntlig eksamen,fag:31672,
 981668383,2022,Muntlig eksamen,fag:31672,
-999038182,2022,Muntlig eksamen,fag:31672,
 975272206,2022,Muntlig eksamen,fag:31672,4.1
 975272354,2022,Muntlig eksamen,fag:31672,4.0
 975272435,2022,Muntlig eksamen,fag:31672,4.2
@@ -2621,7 +2619,6 @@ school_key,year_key,gradetype,subject_key,snittkarakter
 975272621,2022,Skriftlig eksamen,fag:31663,4.4
 875272632,2022,Skriftlig eksamen,fag:31663,3.2
 975290557,2022,Skriftlig eksamen,fag:31663,
-999038182,2022,Skriftlig eksamen,fag:31663,
 975272206,2022,Skriftlig eksamen,fag:31663,3.3
 912374076,2022,Skriftlig eksamen,fag:31663,
 975272354,2022,Skriftlig eksamen,fag:31663,3.4
@@ -2700,7 +2697,6 @@ school_key,year_key,gradetype,subject_key,snittkarakter
 875272632,2022,Skriftlig eksamen,fag:31670,3.1
 975290557,2022,Skriftlig eksamen,fag:31670,3.0
 981668383,2022,Skriftlig eksamen,fag:31670,4.0
-999038182,2022,Skriftlig eksamen,fag:31670,
 975272206,2022,Skriftlig eksamen,fag:31670,2.8
 975272354,2022,Skriftlig eksamen,fag:31670,2.7
 975272435,2022,Skriftlig eksamen,fag:31670,3.1
@@ -6450,7 +6446,6 @@ school_key,year_key,gradetype,subject_key,snittkarakter
 875272632,2021,Standpunkt,fag:31650,4.5
 975290557,2021,Standpunkt,fag:31650,4.4
 981668383,2021,Standpunkt,fag:31650,4.3
-999038182,2021,Standpunkt,fag:31650,3.3
 975272206,2021,Standpunkt,fag:31650,4.5
 912374076,2021,Standpunkt,fag:31650,
 975272354,2021,Standpunkt,fag:31650,4.1
@@ -6476,7 +6471,6 @@ school_key,year_key,gradetype,subject_key,snittkarakter
 912493881,2021,Standpunkt,fag:31650,4.2
 975272516,2021,Standpunkt,fag:31650,
 975289613,2021,Standpunkt,fag:31650,4.3
-976638840,2021,Standpunkt,fag:31650,
 986236856,2021,Standpunkt,fag:31650,4.4
 975297462,2021,Standpunkt,fag:31650,4.5
 974603276,2021,Standpunkt,fag:31650,4.4
@@ -6847,7 +6841,6 @@ school_key,year_key,gradetype,subject_key,snittkarakter
 875272632,2021,Standpunkt,fag:39016,5.2
 975290557,2021,Standpunkt,fag:39016,4.7
 981668383,2021,Standpunkt,fag:39016,4.6
-999038182,2021,Standpunkt,fag:39016,4.3
 975272206,2021,Standpunkt,fag:39016,4.4
 912374076,2021,Standpunkt,fag:39016,
 975272354,2021,Standpunkt,fag:39016,4.8
@@ -6873,7 +6866,6 @@ school_key,year_key,gradetype,subject_key,snittkarakter
 912493881,2021,Standpunkt,fag:39016,4.6
 975272516,2021,Standpunkt,fag:39016,
 975289613,2021,Standpunkt,fag:39016,4.3
-976638840,2021,Standpunkt,fag:39016,
 986236856,2021,Standpunkt,fag:39016,4.9
 975297462,2021,Standpunkt,fag:39016,4.3
 974603276,2021,Standpunkt,fag:39016,4.6
@@ -6939,7 +6931,6 @@ school_key,year_key,gradetype,subject_key,snittkarakter
 875272632,2021,Standpunkt,fag:31663,4.1
 975290557,2021,Standpunkt,fag:31663,3.4
 981668383,2021,Standpunkt,fag:31663,2.9
-999038182,2021,Standpunkt,fag:31663,3.7
 975272206,2021,Standpunkt,fag:31663,3.5
 912374076,2021,Standpunkt,fag:31663,
 975272354,2021,Standpunkt,fag:31663,3.6
@@ -6965,7 +6956,6 @@ school_key,year_key,gradetype,subject_key,snittkarakter
 912493881,2021,Standpunkt,fag:31663,4.1
 975272516,2021,Standpunkt,fag:31663,
 975289613,2021,Standpunkt,fag:31663,3.6
-976638840,2021,Standpunkt,fag:31663,
 986236856,2021,Standpunkt,fag:31663,4.0
 975297462,2021,Standpunkt,fag:31663,3.8
 974603276,2021,Standpunkt,fag:31663,3.6
@@ -7205,7 +7195,6 @@ school_key,year_key,gradetype,subject_key,snittkarakter
 875272632,2021,Standpunkt,fag:31668,4.4
 975290557,2021,Standpunkt,fag:31668,3.9
 981668383,2021,Standpunkt,fag:31668,3.4
-999038182,2021,Standpunkt,fag:31668,3.6
 975272206,2021,Standpunkt,fag:31668,4.3
 912374076,2021,Standpunkt,fag:31668,
 975272354,2021,Standpunkt,fag:31668,4.1
@@ -7231,7 +7220,6 @@ school_key,year_key,gradetype,subject_key,snittkarakter
 912493881,2021,Standpunkt,fag:31668,4.2
 975272516,2021,Standpunkt,fag:31668,
 975289613,2021,Standpunkt,fag:31668,3.9
-976638840,2021,Standpunkt,fag:31668,
 986236856,2021,Standpunkt,fag:31668,4.5
 975297462,2021,Standpunkt,fag:31668,4.0
 974603276,2021,Standpunkt,fag:31668,4.2
@@ -7300,7 +7288,6 @@ school_key,year_key,gradetype,subject_key,snittkarakter
 875272632,2021,Standpunkt,fag:31670,4.1
 975290557,2021,Standpunkt,fag:31670,3.9
 981668383,2021,Standpunkt,fag:31670,4.0
-999038182,2021,Standpunkt,fag:31670,3.6
 975272206,2021,Standpunkt,fag:31670,4.1
 912374076,2021,Standpunkt,fag:31670,
 975272354,2021,Standpunkt,fag:31670,3.7
@@ -7326,7 +7313,6 @@ school_key,year_key,gradetype,subject_key,snittkarakter
 912493881,2021,Standpunkt,fag:31670,4.0
 975272516,2021,Standpunkt,fag:31670,
 975289613,2021,Standpunkt,fag:31670,4.0
-976638840,2021,Standpunkt,fag:31670,
 986236856,2021,Standpunkt,fag:31670,4.2
 975297462,2021,Standpunkt,fag:31670,3.9
 974603276,2021,Standpunkt,fag:31670,3.8
@@ -7471,7 +7457,6 @@ school_key,year_key,gradetype,subject_key,snittkarakter
 875272632,2021,Standpunkt,fag:31672,4.4
 975290557,2021,Standpunkt,fag:31672,4.4
 981668383,2021,Standpunkt,fag:31672,4.2
-999038182,2021,Standpunkt,fag:31672,3.9
 975272206,2021,Standpunkt,fag:31672,4.4
 912374076,2021,Standpunkt,fag:31672,
 975272354,2021,Standpunkt,fag:31672,3.9
@@ -7497,7 +7482,6 @@ school_key,year_key,gradetype,subject_key,snittkarakter
 912493881,2021,Standpunkt,fag:31672,4.5
 975272516,2021,Standpunkt,fag:31672,
 975289613,2021,Standpunkt,fag:31672,4.3
-976638840,2021,Standpunkt,fag:31672,
 986236856,2021,Standpunkt,fag:31672,4.5
 975297462,2021,Standpunkt,fag:31672,4.2
 974603276,2021,Standpunkt,fag:31672,4.1
@@ -7640,7 +7624,6 @@ school_key,year_key,gradetype,subject_key,snittkarakter
 875272632,2021,Standpunkt,fag:39370,4.5
 975290557,2021,Standpunkt,fag:39370,4.2
 981668383,2021,Standpunkt,fag:39370,4.4
-999038182,2021,Standpunkt,fag:39370,4.1
 975272206,2021,Standpunkt,fag:39370,4.5
 912374076,2021,Standpunkt,fag:39370,
 975272354,2021,Standpunkt,fag:39370,4.0
@@ -7666,7 +7649,6 @@ school_key,year_key,gradetype,subject_key,snittkarakter
 912493881,2021,Standpunkt,fag:39370,4.4
 975272516,2021,Standpunkt,fag:39370,
 975289613,2021,Standpunkt,fag:39370,4.2
-976638840,2021,Standpunkt,fag:39370,
 986236856,2021,Standpunkt,fag:39370,4.8
 975297462,2021,Standpunkt,fag:39370,4.5
 974603276,2021,Standpunkt,fag:39370,4.2
@@ -8892,7 +8874,6 @@ school_key,year_key,gradetype,subject_key,snittkarakter
 875272632,2022,Standpunkt,fag:31650,4.4
 975290557,2022,Standpunkt,fag:31650,
 981668383,2022,Standpunkt,fag:31650,4.4
-999038182,2022,Standpunkt,fag:31650,
 975272206,2022,Standpunkt,fag:31650,4.5
 912374076,2022,Standpunkt,fag:31650,
 975272354,2022,Standpunkt,fag:31650,3.9
@@ -9286,7 +9267,6 @@ school_key,year_key,gradetype,subject_key,snittkarakter
 875272632,2022,Standpunkt,fag:39016,4.9
 975290557,2022,Standpunkt,fag:39016,
 981668383,2022,Standpunkt,fag:39016,4.9
-999038182,2022,Standpunkt,fag:39016,
 975272206,2022,Standpunkt,fag:39016,4.3
 912374076,2022,Standpunkt,fag:39016,
 975272354,2022,Standpunkt,fag:39016,4.5
@@ -9372,7 +9352,6 @@ school_key,year_key,gradetype,subject_key,snittkarakter
 875272632,2022,Standpunkt,fag:31663,3.3
 975290557,2022,Standpunkt,fag:31663,
 981668383,2022,Standpunkt,fag:31663,3.9
-999038182,2022,Standpunkt,fag:31663,
 975272206,2022,Standpunkt,fag:31663,3.5
 912374076,2022,Standpunkt,fag:31663,
 975272354,2022,Standpunkt,fag:31663,3.5
@@ -9633,7 +9612,6 @@ school_key,year_key,gradetype,subject_key,snittkarakter
 875272632,2022,Standpunkt,fag:31668,3.9
 975290557,2022,Standpunkt,fag:31668,
 981668383,2022,Standpunkt,fag:31668,3.8
-999038182,2022,Standpunkt,fag:31668,
 975272206,2022,Standpunkt,fag:31668,4.2
 912374076,2022,Standpunkt,fag:31668,
 975272354,2022,Standpunkt,fag:31668,3.8
@@ -9727,7 +9705,6 @@ school_key,year_key,gradetype,subject_key,snittkarakter
 875272632,2022,Standpunkt,fag:31670,3.9
 975290557,2022,Standpunkt,fag:31670,
 981668383,2022,Standpunkt,fag:31670,4.2
-999038182,2022,Standpunkt,fag:31670,
 975272206,2022,Standpunkt,fag:31670,3.9
 912374076,2022,Standpunkt,fag:31670,
 975272354,2022,Standpunkt,fag:31670,3.7
@@ -9897,7 +9874,6 @@ school_key,year_key,gradetype,subject_key,snittkarakter
 875272632,2022,Standpunkt,fag:31672,4.4
 975290557,2022,Standpunkt,fag:31672,
 981668383,2022,Standpunkt,fag:31672,4.4
-999038182,2022,Standpunkt,fag:31672,
 975272206,2022,Standpunkt,fag:31672,4.4
 912374076,2022,Standpunkt,fag:31672,
 975272354,2022,Standpunkt,fag:31672,4.2
@@ -10065,7 +10041,6 @@ school_key,year_key,gradetype,subject_key,snittkarakter
 875272632,2022,Standpunkt,fag:39370,4.3
 975290557,2022,Standpunkt,fag:39370,
 981668383,2022,Standpunkt,fag:39370,3.7
-999038182,2022,Standpunkt,fag:39370,
 975272206,2022,Standpunkt,fag:39370,4.2
 912374076,2022,Standpunkt,fag:39370,
 975272354,2022,Standpunkt,fag:39370,4.3

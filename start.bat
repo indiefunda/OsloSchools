@@ -6,6 +6,7 @@ rem  dependencies, then opens the local web UI in your browser.
 rem  Double-click this file to start (or pass --autorun / --local).
 rem ============================================================
 setlocal
+chcp 65001 >nul
 cd /d "%~dp0"
 set PYTHONUTF8=1
 set PYTHONUNBUFFERED=1

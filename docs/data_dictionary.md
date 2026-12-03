@@ -79,7 +79,7 @@ Every fact row carries `organisasjonsnummer` (join to `schools`) and
 
 ### Dimensions
 
-**dim_school** (604 rows in Gold; 455 grunnskoler in `PowerBI/data/Skoler.csv`)
+**dim_school** (605 rows in Gold; 452 grunnskoler in `PowerBI/data/Skoler.csv`)
 `school_key` (= organisasjonsnummer), `navn`, `navn_unik` (disambiguates duplicate names across municipalities, e.g. `Smestad skole (Oslo)` vs `Smestad skole (Rælingen)`), `skoletype` (`Grunnskole` / `Videregående` / `Grunnskole og videregående` / `Spesialskole` / `Annen`), `fylkeskode`, `fylkesnavn`, `area_key`, `kommunenavn`, `elevtall`, `antall_ansatte`, `adresse`, `postnummer`, `poststed`, `latitude`, `longitude`, `har_koordinater`.
 
 **dim_area** (358 deduplicated rows in Gold; 22 Oslo/Akershus rows in `PowerBI/data/Kommuner.csv`)

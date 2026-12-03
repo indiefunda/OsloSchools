@@ -56,17 +56,17 @@ table MeasuresArchive
 		displayFolder: Nasjonale prøver
 		lineageTag: 72019cc8-1bdf-5968-baa9-a5ab933b7aaf
 
-	measure 'Mestringsnivå 1 % (lavest)' = VAR y = MAX(NasjonaleProver[year_key]) RETURN CALCULATE(AVERAGE(NasjonaleProver[mestringsnivaa_1_pct]), NasjonaleProver[year_key] = y, NasjonaleProver[trinn] = 5) / 100
+	measure 'Mestringsnivå 1 % (lavest)' = VAR y = MAX(NasjonaleProver[year_key]) RETURN CALCULATE(AVERAGE(NasjonaleProver[mestringsnivaa_1_pct]), NasjonaleProver[year_key] = y) / 100
 		formatString: 0.0%
 		displayFolder: Nasjonale prøver
 		lineageTag: 3878b529-c225-51f2-b91f-99e29f94048c
 
-	measure 'Mestringsnivå 2 % (middels)' = VAR y = MAX(NasjonaleProver[year_key]) RETURN CALCULATE(AVERAGE(NasjonaleProver[mestringsnivaa_2_pct]), NasjonaleProver[year_key] = y, NasjonaleProver[trinn] = 5) / 100
+	measure 'Mestringsnivå 2 % (middels)' = VAR y = MAX(NasjonaleProver[year_key]) RETURN CALCULATE(AVERAGE(NasjonaleProver[mestringsnivaa_2_pct]), NasjonaleProver[year_key] = y) / 100
 		formatString: 0.0%
 		displayFolder: Nasjonale prøver
 		lineageTag: 10e587f9-6a2e-523b-a1ce-5e7f396ab067
 
-	measure 'Mestringsnivå 3 % (høyest)' = VAR y = MAX(NasjonaleProver[year_key]) RETURN CALCULATE(AVERAGE(NasjonaleProver[mestringsnivaa_3_pct]), NasjonaleProver[year_key] = y, NasjonaleProver[trinn] = 5) / 100
+	measure 'Mestringsnivå 3 % (høyest)' = VAR y = MAX(NasjonaleProver[year_key]) RETURN CALCULATE(AVERAGE(NasjonaleProver[mestringsnivaa_3_pct]), NasjonaleProver[year_key] = y) / 100
 		formatString: 0.0%
 		displayFolder: Nasjonale prøver
 		lineageTag: c99a736b-8783-5799-a951-594c0880d7b7

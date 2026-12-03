@@ -2,7 +2,7 @@
 
 A reproducible, file-based analytics pipeline and **Power BI** reporting solution covering primary and lower-secondary schools (*grunnskoler*) in **Oslo and Akershus**, built exclusively on open Norwegian public-sector APIs (Udir and SSB).
 
-- **Scope (Power BI model):** **455 primary & lower-secondary schools** across **22 municipalities** (160 Oslo, 295 Akershus; *barneskole 1–7*, *ungdomsskole 8–10*, *kombinert 1–10*, and *spesialskole*), all geocoded. *(The Bronze/Silver/Gold data layers cover all 605 school units, including upper-secondary schools.)*
+- **Scope (Power BI model):** **452 primary & lower-secondary schools** across **22 municipalities** (159 Oslo, 293 Akershus; *barneskole 1–7*, *ungdomsskole 8–10*, *kombinert 1–10*, and *spesialskole*), all geocoded. *(The Bronze/Silver/Gold data layers cover all 605 school units, including upper-secondary schools.)*
 - **Time horizon:** School years **2020–21 to 2026–27** (automatically discovers new school years when published by Udir).
 - **Power BI report:** 11 executive pages + 1 report-page tooltip, **Frontier** theme, 61 DAX measures, and 166 PBIR files validated against Microsoft's official Fabric JSON schemas.
 - **Automated quality assurance:** 97 Gold-layer integrity checks, 100% foreign-key verification across all 14 CSV tables, and an automated unit-test suite executed at the end of every pipeline run.
@@ -35,7 +35,7 @@ For full table, column, and DAX measure definitions, see [`docs/data_dictionary.
 | # | Page | Key Indicators & Visuals |
 |---|------|--------------------------|
 | 1 | **Oversikt** | Executive KPIs (schools, students, academic index with hover tooltip, bullying rate, approved teacher competence), municipality ranking, index vs. wellbeing scatter, school overview table |
-| 2 | **Skolekart** | Interactive bubble map of all 455 geocoded schools, summary KPIs, and top-school table |
+| 2 | **Skolekart** | Interactive bubble map of all 452 geocoded schools, summary KPIs, and top-school table |
 | 3 | **Nasjonale prøver** | Reading, Numeracy, and English (grades 5, 8, 9) — trends, municipality comparison, and 5th-grade mastery distribution (*Mestringsnivå 1–3*) |
 | 4 | **Ungdomsskole resultater** | Coursework vs. exam grades (*Karaktergap*), *grunnskolepoeng* trends, and subject breakdown (LK06/LK20 unified) |
 | 5 | **Trivsel og mobbing** | Composite bullying indicator (`EUIndeks_1398`), wellbeing (`EUIndeks_1379`), YoY delta, data coverage %, and follow-up table |
@@ -77,7 +77,7 @@ All sources are open Norwegian public datasets requiring no API keys.
 - **Endpoints used:**
   - `GET /v4/enheter/fylke/{03|32}?antallperside=1000&sidenummer={n}` — county school listings (Oslo `03`, Akershus `32`)
   - `GET /v4/enhet/{organisasjonsnummer}` — detailed school profile (address, postcode, GPS coordinates, school levels, student and employee counts)
-- **What we extract:** Authoritative master list of schools filtered to active educational units (excluding non-school administrative entities), disambiguated display names (`navn_unik`), coordinates (431 exact school GPS + 24 municipality-centroid fallbacks in the Power BI scope), and school categories.
+- **What we extract:** Authoritative master list of schools filtered to active educational units (excluding non-school administrative entities), disambiguated display names (`navn_unik`), coordinates (428 exact school GPS + 24 municipality-centroid fallbacks in the Power BI scope), and school categories.
 
 ### 2. Elevundersøkelsen — Udir Statistikkbanken (Wellbeing, Bullying & School Safety)
 - **Base URL:** `https://api.statistikkbanken.udir.no/api/rest/v2/Eksport`
@@ -117,7 +117,7 @@ All sources are open Norwegian public datasets requiring no API keys.
 
 | Domain | Source | Coverage (Oslo + Akershus) | Years | In Power BI |
 |--------|--------|----------------------------|-------|-------------|
-| School master & coordinates | NSR | 455 grunnskoler (605 total units) | Current | Yes (`Skoler`) |
+| School master & coordinates | NSR | 452 grunnskoler (605 total units) | Current | Yes (`Skoler`) |
 | Counties & municipalities | SSB Klass | 2 counties, 22 municipalities | Current | Yes (`Kommuner`) |
 | Grades (standpunkt & exams) | USS (`ResultatFagG`) | ~155–163 ungdomsskoler | 2020–21 – 2025–26 | Yes (`Karakterer`) |
 | Grunnskolepoeng | USS (`ResultatG`) | ~155–162 ungdomsskoler | 2020–21 – 2025–26 | Yes (`Grunnskolepoeng`) |

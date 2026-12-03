@@ -32,7 +32,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Alle 455 grunnskoler i Oslo og Akershus plottet på NSR-koordinater · Farge = skolenivå, boble = elevtall",
+                    "value": "Alle grunnskoler i Oslo og Akershus plottet på NSR-koordinater · Farge = skolenivå, boble = elevtall",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "9.5pt",

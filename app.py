@@ -191,17 +191,22 @@ def worker(skip_ingest: bool = False) -> None:
     def log(line):
         append_log(line, echo=True)
 
-    ok = pipeline.run_pipeline(log, on_step, skip_ingest=skip_ingest)
-    with LOCK:
-        STATE["running"] = False
-        STATE["done"] = True
-        STATE["success"] = ok
-        STATE["finished_at"] = time.time()
-        elapsed = STATE["finished_at"] - (STATE["started_at"] or STATE["finished_at"])
-    append_log(
-        f"\n[app] Pipeline {'ferdig OK' if ok else 'FEILET'} på {elapsed:.1f}s.",
-        echo=True,
-    )
+    ok = False
+    try:
+        ok = bool(pipeline.run_pipeline(log, on_step, skip_ingest=skip_ingest))
+    except Exception as exc:
+        append_log(f"\n[app] Uventet feil i pipeline: {exc!r}", echo=True)
+    finally:
+        with LOCK:
+            STATE["running"] = False
+            STATE["done"] = True
+            STATE["success"] = ok
+            STATE["finished_at"] = time.time()
+            elapsed = STATE["finished_at"] - (STATE["started_at"] or STATE["finished_at"])
+        append_log(
+            f"\n[app] Pipeline {'ferdig OK' if ok else 'FEILET'} på {elapsed:.1f}s.",
+            echo=True,
+        )
 
 
 def start_pipeline(skip_ingest: bool = False) -> bool:
@@ -482,10 +487,29 @@ async function startRun(mode){
   }
 }
 function copyLog(){
-  navigator.clipboard.writeText($('term').innerText).then(() => {
+  const text = $('term').innerText;
+  const done = () => {
     $('copyLog').textContent = '✓ Kopiert';
     setTimeout(() => $('copyLog').textContent = '📋 Kopier logg', 1500);
-  });
+  };
+  const fallback = () => {
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      done();
+    } catch (_) {}
+  };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(done).catch(fallback);
+  } else {
+    fallback();
+  }
 }
 loadSummary();
 poll();
@@ -529,7 +553,11 @@ class Handler(BaseHTTPRequestHandler):
                 since = int(qs.get("since", ["0"])[0])
             except Exception:
                 since = 0
+            if since < 0:
+                since = 0
             with LOCK:
+                if since > len(LOG):
+                    since = 0
                 lines = list(LOG[since:])
             body = json.dumps({"since": since + len(lines), "lines": lines})
             return self._send(200, body.encode("utf-8"))

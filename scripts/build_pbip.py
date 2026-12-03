@@ -333,17 +333,17 @@ TABLES = [
         dict(name="Mestringsnivå 1 % (lavest)",
              dax="VAR y = MAX(NasjonaleProver[year_key]) RETURN "
                  "CALCULATE(AVERAGE(NasjonaleProver[mestringsnivaa_1_pct]), "
-                 "NasjonaleProver[year_key] = y, NasjonaleProver[trinn] = 5) / 100",
+                 "NasjonaleProver[year_key] = y) / 100",
              fmt="0.0%"),
         dict(name="Mestringsnivå 2 % (middels)",
              dax="VAR y = MAX(NasjonaleProver[year_key]) RETURN "
                  "CALCULATE(AVERAGE(NasjonaleProver[mestringsnivaa_2_pct]), "
-                 "NasjonaleProver[year_key] = y, NasjonaleProver[trinn] = 5) / 100",
+                 "NasjonaleProver[year_key] = y) / 100",
              fmt="0.0%"),
         dict(name="Mestringsnivå 3 % (høyest)",
              dax="VAR y = MAX(NasjonaleProver[year_key]) RETURN "
                  "CALCULATE(AVERAGE(NasjonaleProver[mestringsnivaa_3_pct]), "
-                 "NasjonaleProver[year_key] = y, NasjonaleProver[trinn] = 5) / 100",
+                 "NasjonaleProver[year_key] = y) / 100",
              fmt="0.0%"),
         # Akademisk indeks*: 60% Regning, 30% Lesing, 10% Engelsk (re-normalized)
         dict(name="Indeks barnetrinn",
@@ -1511,7 +1511,7 @@ def build_pages():
     p_kart = [
         header_banner(
             "OsloSchools — Geografisk skolekart",
-            "Alle 455 grunnskoler i Oslo og Akershus plottet på NSR-koordinater · Farge = skolenivå, boble = elevtall",
+            "Alle grunnskoler i Oslo og Akershus plottet på NSR-koordinater · Farge = skolenivå, boble = elevtall",
         ),
         *standard_rail(include_niva=True, include_aar=True),
         *kpi_row([
@@ -1703,7 +1703,7 @@ def build_pages():
             title="Sammenheng mellom trivsel og mobbing per skole",
             subtitle="Øverst til venstre: lav trivsel og høy mobbing (høyest oppfølgingsbehov)",
             x_fmt="0.00", y_fmt="0.0%",
-            tooltips=[("Akademisk indeks", "0.0"), ("Antall elever", "#,##0")],
+            tooltips=[("Akademisk indeks", "0.0")],
         ),
         table_visual(
             "table_mobbet", 284, 624, 1620, 440,
@@ -1766,7 +1766,7 @@ def build_pages():
             title="Lærerkompetanse vs. Akademisk indeks*",
             subtitle="Viser om høy andel kvalifiserte lærere henger sammen med skoleresultater",
             x_fmt="0.0%", y_fmt="0.0",
-            tooltips=[("Lærertetthet (alle trinn)", "0.0"), ("Antall elever", "#,##0")],
+            tooltips=[("Lærertetthet (alle trinn)", "0.0")],
         ),
         table_visual(
             "table_kompetanse", 1096, 624, 808, 440,

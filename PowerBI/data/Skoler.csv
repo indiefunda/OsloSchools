@@ -20,7 +20,6 @@ school_key,navn,navn_unik,skoletype,skolekategori,fylkesnavn,kommunekode,kommune
 916513968,Brynseng skole,Brynseng skole,Grunnskole,Kombinert 1-10,Oslo,0301,Oslo,Brynsengfaret 10,0667,OSLO,59.90889,10.81164,334,72,skole
 974589729,Bygdøy skole,Bygdøy skole,Grunnskole,Barneskole 1-7,Oslo,0301,Oslo,Strømsborgveien 12,0287,OSLO,59.90501,10.67636,276,39,skole
 974589737,Bøler skole,Bøler skole,Grunnskole,Kombinert 1-10,Oslo,0301,Oslo,Utmarkveien 4,0689,OSLO,59.88375,10.84927,769,131,skole
-996639924,Den Norske skolen i Kenya,Den Norske skolen i Kenya,Grunnskole,Barneskole 1-7,Oslo,0301,Oslo,Sinsenveien 25,0572,OSLO,59.93109,10.78537,,13,skole
 879128072,Disen skole,Disen skole,Grunnskole,Barneskole 1-7,Oslo,0301,Oslo,Kjelsåsveien 49,0488,OSLO,59.94842,10.79451,498,65,skole
 974589745,Ekeberg skole,Ekeberg skole,Grunnskole,Barneskole 1-7,Oslo,0301,Oslo,Stamhusveien 79,1181,OSLO,59.8954,10.785,825,104,skole
 974590530,Ellingsrud skole,Ellingsrud skole,Grunnskole,Ungdomsskole 8-10,Oslo,0301,Oslo,Karolinerveien 7,1061,OSLO,59.921861,10.782853,280,43,kommune-sentroid
@@ -298,7 +297,6 @@ school_key,navn,navn_unik,skoletype,skolekategori,fylkesnavn,kommunekode,kommune
 979932634,Løkeberg skole,Løkeberg skole,Grunnskole,Barneskole 1-7,Akershus,3201,Bærum,Bærumsveien 340,1344,HASLUM,59.90972,10.54743,488,98,skole
 975290557,Løkenåsen skole,Løkenåsen skole,Grunnskole,Ungdomsskole 8-10,Akershus,3222,Lørenskog,Nordlifaret 41,1473,LØRENSKOG,59.92254,10.9663,326,68,skole
 981668383,Lørenskog friskole,Lørenskog friskole,Grunnskole,Kombinert 1-10,Akershus,3222,Lørenskog,Industriveien 7A,1461,LØRENSKOG,59.927908,10.965468,163,39,kommune-sentroid
-999038182,Lørenskog voksenopplæring,Lørenskog voksenopplæring,Grunnskole,Ungdomsskole 8-10,Akershus,3222,Lørenskog,Rastastubben 1,1476,RASTA,59.9236,10.93744,84,27,skole
 974586509,Løvenstad skole,Løvenstad skole,Grunnskole,Barneskole 1-7,Akershus,3224,Rælingen,Løvenstadvegen 7,2006,LØVENSTAD,59.93631,11.02732,272,53,skole
 974593564,Magasinparken ungdomsskole,Magasinparken ungdomsskole,Grunnskole,Ungdomsskole 8-10,Akershus,3207,Nordre Follo,Magasinveien 31,1423,SKI,59.71498,10.82614,618,104,skole
 974586517,Marikollen ungdomsskole,Marikollen ungdomsskole,Grunnskole,Kombinert 1-10,Akershus,3224,Rælingen,Øvre Rælingsveg 201,2008,FJERDINGBY,59.9238,11.06303,444,68,skole
@@ -411,7 +409,6 @@ school_key,navn,navn_unik,skoletype,skolekategori,fylkesnavn,kommunekode,kommune
 973609033,Vigernes skole,Vigernes skole,Grunnskole,Barneskole 1-7,Akershus,3205,Lillestrøm,Vigernesgata 1,2004,LILLESTRØM,59.95535,11.07158,516,91,skole
 975272303,Vilberg skole,Vilberg skole,Grunnskole,Barneskole 1-7,Akershus,3240,Eidsvoll,Tynsåkvegen 40,2080,EIDSVOLL,60.33744,11.2716,377,65,skole
 975272257,Vilberg ungdomsskole,Vilberg ungdomsskole,Grunnskole,Ungdomsskole 8-10,Akershus,3240,Eidsvoll,Vilbergvegen 3,2080,EIDSVOLL,60.33475,11.25974,365,70,skole
-976638840,Voksenopplæringen for Øvre Romerike,Voksenopplæringen for Øvre Romerike,Grunnskole,Ungdomsskole 8-10,Akershus,3209,Ullensaker,Energivegen 4C,2069,JESSHEIM,60.14879,11.18623,160,54,skole
 973609041,Volla skole,Volla skole,Grunnskole,Barneskole 1-7,Akershus,3205,Lillestrøm,Nittedalsgata 29,2000,LILLESTRØM,59.95712,11.04688,253,61,skole
 984577311,Vollen ungdomsskole,Vollen ungdomsskole,Grunnskole,Ungdomsskole 8-10,Akershus,3203,Asker,Håkavikveien 45,1390,VOLLEN,59.80071,10.48965,268,62,skole
 975272435,Vormsund ungdomsskole,Vormsund ungdomsskole,Grunnskole,Ungdomsskole 8-10,Akershus,3228,Nes,Doktorbakken 6,2160,VORMSUND,60.15893,11.42759,430,78,skole

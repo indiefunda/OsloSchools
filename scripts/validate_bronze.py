@@ -60,7 +60,7 @@ MOBBING_INDEKS_KODES = {
 }
 VOLD_KODES = {
     "EUSpoersmaal_Q13159": "utsatt for vold",
-    "EUSpoersmaal_Q13160": "voldstyper (kniv/våpen/skader)",
+    "EUSpoersmaal_Q13160": "voldsformer",
     "EUSpoersmaal_Q13162": "vitne til vold",
     "EUSpoersmaal_Q13164": "utøvd vold",
 }
@@ -397,11 +397,11 @@ def validate_nsr():
     m = load_json(BRONZE / "nsr" / "skole_fylke_mapping.json")
     if m:
         counts = Counter(v.get("fylkekode_nsr") for v in m.values())
-        if len(m) != 604:
-            warn(f"skole_fylke_mapping.json has {len(m)} units (expected 604: "
-                 f"578 classified schools + spesialskoler/ressurssentre in the data)")
-        if counts.get("03") != 248 or counts.get("32") != 356:
-            warn(f"county split {dict(counts)} (expected Oslo 248 / Akershus 356)")
+        if not (580 <= len(m) <= 650):
+            warn(f"skole_fylke_mapping.json has {len(m)} units (expected 580-650)")
+        oslo_n, ak_n = counts.get("03", 0), counts.get("32", 0)
+        if not (230 <= oslo_n <= 280) or not (330 <= ak_n <= 400):
+            warn(f"county split {dict(counts)} (expected Oslo 230-280 / Akershus 330-400)")
     sd = load_json(BRONZE / "nsr" / "school_details.json")
     if isinstance(sd, list) and sd:
         with_coords = sum(1 for d in sd

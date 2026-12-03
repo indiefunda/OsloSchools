@@ -482,12 +482,13 @@ def build_gsi_ressurs():
     #             data[1] = Laerertetthet i ordinaer undervisning (elever per laerer)
     #   TG=15/16/14 -> data[0] = Laerertetthet i ordinaer undervisning per trinngruppe
     #   (the bronze gsi_ressurs keys kompetanse_tg* actually store laerertetthet!)
+    uss_map = _load_uss_skole_id_map()
     tetthet_alle = {}
     for p in sorted((BRONZE / "laerer_kompetanse").glob("*.json")):
         tidid = p.stem.split("_")[-1]
         yk = year_key_from_tidid(tidid)
         for r in load_json(p):
-            orgnr = r.get("organisasjonsnummer")
+            orgnr = r.get("organisasjonsnummer") or uss_map.get(str(r.get("skole_id", "")), {}).get("orgnr")
             verdier = r.get("verdier") or []
             if orgnr and len(verdier) > 1:
                 val = parse_num(verdier[1])
@@ -504,7 +505,7 @@ def build_gsi_ressurs():
         tidid = p.stem.split("_")[-1]
         yk = year_key_from_tidid(tidid)
         for r in load_json(p):
-            orgnr = r.get("organisasjonsnummer")
+            orgnr = r.get("organisasjonsnummer") or uss_map.get(str(r.get("skole_id", "")), {}).get("orgnr")
             row = {
                 "organisasjonsnummer": orgnr,
                 "year_key": yk,

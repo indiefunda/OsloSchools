@@ -55,8 +55,10 @@ def g(name):
 
 
 def clean_str(s):
-    """Strip surrounding whitespace (NSR names carry trailing spaces)."""
-    return s.astype(str).str.strip() if s.dtype == object else s
+    """Strip surrounding whitespace (NSR names carry trailing spaces) while preserving nulls."""
+    if pd.api.types.is_string_dtype(s) or s.dtype == object:
+        return s.where(s.isna(), s.astype(str).str.strip())
+    return s
 
 
 def write(df, name):
@@ -141,13 +143,13 @@ def main():
     excluded = school[~school["skolekategori"].isin(GRUNNSKOLE_KATEGORIER)]
     school = school[school["skolekategori"].isin(GRUNNSKOLE_KATEGORIER)].copy()
 
-    # second pass: some units carry "videregående" in their name while their
-    # NSR flags say grunnskole (a VGS campus' grunnskole department). They are
-    # private/administrative VGS units, so drop them too.
+    # second pass: drop non-grunnskole / out-of-geography units whose NSR flags
+    # still say grunnskole: VGS departments, adult education (voksenopplæring),
+    # and Norwegian schools abroad registered to Oslo municipality (Kenya).
     by_name = school["navn"].astype(str).str.contains(
-        r"videregående|vgs", case=False, na=False)
+        r"videregående|vgs|voksenopplæring|skolen i kenya", case=False, na=False)
     if by_name.any():
-        print("  dropped (VGS name):", school.loc[by_name, "navn"].tolist())
+        print("  dropped (non-grunnskole/abroad name):", school.loc[by_name, "navn"].tolist())
     school = school[~by_name].copy()
 
     print(f"  scope: grunnskole only -> {len(school)} of {before} units")

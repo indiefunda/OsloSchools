@@ -336,12 +336,13 @@ def main():
     poeng = load_silver("poeng")
     np_ = load_silver("nasjonaleprover")
     gsi = load_silver("gsi_ressurs")
+    ars = load_silver("arsverk")
 
     print("\nDimensions:")
     dim_school = write_gold(build_dim_school(schools), "dim_school")
     dim_area = write_gold(build_dim_area(geografi, schools), "dim_area")
     dim_date = write_gold(build_dim_date(bullying, bullying_indeks, trivsel,
-                                         tema, grades, poeng, np_, gsi), "dim_date")
+                                         tema, grades, poeng, np_, gsi, ars), "dim_date")
     dim_subject = write_gold(build_dim_subject(grades, np_), "dim_subject")
     dim_question = write_gold(build_dim_question(bullying, trivsel, tema),
                               "dim_question")
@@ -401,7 +402,6 @@ def main():
     # staffing per school per year (GSI report 1): teachers, teacher FTE,
     # assistant FTE - this is the real "ansatte" series, unlike the
     # single NSR snapshot.
-    ars = load_silver("arsverk")
     fact(ars, "fact_ansatte", [d_school, d_year], renames=R,
          measures=("laerere", "laererarsverk", "laererarsverk_undervisning",
                    "assistentarsverk", "elever_per_laererarsverk"),

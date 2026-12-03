@@ -50,12 +50,14 @@ def fetch_json(url: str, timeout: int = 120):
 
 def main():
     merged = {}
+    failed_sources = 0
     for skjema, table, report, version in SOURCES:
         url = (f"{API_BASE}/Statistikk/{skjema}/{table}/{report}/{version}"
                f"/filterVerdier")
         try:
             obj = fetch_json(url)
         except Exception as e:
+            failed_sources += 1
             print(f"WARN: could not fetch {table}/{report}/{version}: {e}")
             continue
         n = 0
@@ -72,6 +74,27 @@ def main():
         print(f"  {table}/{report}/{version}: added {n} new schools "
               f"(total {len(merged)})")
 
+    if not merged:
+        print(f"ERROR: failed to fetch any school mappings ({failed_sources}/{len(SOURCES)} "
+              f"sources failed); existing {OUT_FILE.name} was NOT overwritten.")
+        return 1
+
+    if failed_sources and OUT_FILE.exists():
+        try:
+            with open(OUT_FILE, encoding="utf-8") as f:
+                existing = json.load(f)
+            if isinstance(existing, dict):
+                preserved = 0
+                for sid, entry in existing.items():
+                    if sid not in merged:
+                        merged[sid] = entry
+                        preserved += 1
+                if preserved:
+                    print(f"  preserved {preserved} existing school mappings after "
+                          f"{failed_sources} partial source failure(s)")
+        except Exception as e:
+            print(f"WARN: could not read existing {OUT_FILE.name} to merge: {e}")
+
     os.makedirs(OUT_FILE.parent, exist_ok=True)
     with open(OUT_FILE, "w", encoding="utf-8") as f:
         json.dump(merged, f, ensure_ascii=False, indent=2)
@@ -79,6 +102,7 @@ def main():
     with_org = sum(1 for v in merged.values() if v.get("orgnr"))
     print(f"Saved {len(merged)} school mappings ({with_org} with org number) "
           f"-> {OUT_FILE}")
+    return 0
 
 
 if __name__ == "__main__":
